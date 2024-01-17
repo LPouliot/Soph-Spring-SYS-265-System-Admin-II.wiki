@@ -18,3 +18,4 @@
 
 ### [Deafult Passwords](https://docs.google.com/spreadsheets/d/1L4N057hCUkjMVfifvgy6nnLH_pOb6QzWZOMbQbUyYFk/edit#gid=0)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d353ea98-2c58-4f97-84b3-d4aac6198540)
