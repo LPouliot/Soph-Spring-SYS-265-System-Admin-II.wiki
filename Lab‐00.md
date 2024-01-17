@@ -85,6 +85,159 @@ To find the MAC Addresses of the WAN and LAN
 
 To check and make sure that the MAC Addresses Match. For due diligence, double-check the MAC addresses to match what vSphere displays above.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ce165509-11ee-4e73-806b-1b6111717e00)
+
+Now assigning em0 to WAN and em1 to LAN
+* Make sure to say no to VLAN since we are not using it
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0c673526-7694-47bb-942c-36faf3fff259)
+
+### `Set interface IP address`
+
+The first interface em0 will be assigned to a WAN address that is set to your assigned IP - 10.0.17.114
+* Choose option 2 - Set interface(s) IP address
+* Say no to configuring IPv4 address WAN interface via DHCP 
+* Using a 24-bit subnet mask For the WAN
+* WAN Upstream gateway is 10.0.17.2
+* Use the gateway as your IPv4 name server 
+* Not be using IPv6, respond no when asked about DHCP. 
+* Press enter to bypass IPv6 configuration
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2ebb91c1-ea93-476e-bfc0-94ef10124e83)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7ab276e0-ce9a-43f1-9b74-d7893d29f4f8)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e0dc3d69-9ed4-42b5-af02-2ae28fb883eb)
+
+
+The first interface em1 will be assigned to a LAN address that is set to your assigned IP - 10.0.5.2 /24
+* Choose option 2 - Set interface(s) IP address
+* Say no to configuring IPv4 address LAN interface via DHCP 
+* Using a 24-bit subnet mask For the LAN
+* Not be using IPv6, respond no when asked about DHCP. 
+* Press enter to bypass IPv6 configuration
+* Do not revert to HTTP
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2bab6981-97f4-453c-8832-1b47e705e618)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2166e862-d92c-44ff-b1d5-0eab38f2be14)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9f057471-d50f-458b-ada4-eef23426f8e4)
+
+
+When done, your console should look similar to this:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b5f3182f-b167-45f7-96d5-2011cc48d011)
+
+`We will complete our configuration using the web interface from our Windows 10 system (wks01)`
+
+You should also be able to enter a shell (8) and ping google.com
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a157cd72-5d46-413a-a0a9-c7e139040f02)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cfa346f8-ac39-4135-870e-35273a301e4b)
+
+***
+
+## `WKS-01`
+
+### `Virtual Networking`
+
+Make sure WKS01 is connected to Lily LAN network | And press OK to make sure it saves
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3bca77c6-8ed1-4aa7-af73-dc8cd908e86e)
+
+### `OS Configuration:`
+
+The Windows 10 desktop system (wks01) will display the champuser username, which is our deployer account. 
+* You will need to set up a new Local Named Administrator account, which you will use for the rest of the term.
+* Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new Local Named Administrator account.
+
+Go through the normal configuration steps:
+* During 1st boot, the setup asks to “Connect Now to Save Time Later” > Select No
+* Username: yourname (you may need to add a new local administrative user)
+* Adjust your privacy settings by turning everything off when prompted
+* Give wks01 a static `IP address of 10.0.5.100`, `netmask of 255.255.255.0` and a `gateway and DNS of 10.0.5.2` (your fw01 LAN interface).  
+* Give your system a hostname of `wks01-yourname`.
+
+Notes from past Github that cane help - [Windows 10 - wks01 section](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_01)
+
+Original User: champuser
+
+Orginal Pass: Ch@mpl@1n!22
+
+Right-click on “This PC” when typing it into the search bar, Click “Properties” Click on “Change Settings” Click “Change” next to “To rename this computer…”
+* Hostname -  wks01-lily
+* Hit apply and OK
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bba99fd4-6a47-4110-b327-e847b7a5f29b)
+
+### `Set up a new local administrator account, which you will use for the rest of the term.`
+* Add a new local user and don’t forget those password reminders
+* `NEW USER - Lily-Admin`
+* `NEW PASS - Lily`
+* Password Never Expires
+* Hit create
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/371a808f-8b1c-4a59-b78e-8936bd9bddac)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/99ccf7bb-6ced-4885-a417-def8c3fad5e9)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/211f99fc-6731-4fdc-bdb3-792c170c5ee2)
+
+### `Add this new user to the local administrator's group`
+* Click on properties on the new user
+* Go to Member Of
+* Pick Add
+* IT IS \ NOT / FOR SOME REASON
+* Hit check name and it should underline
+* Hit OK and then Apply and then OK again
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/83c90f9f-676a-4b8a-85a3-83134e722297)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a5def4dc-3057-4cdf-a766-600d291ccf24)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4894d2dd-4617-455c-aaba-4a1223d022de)
+
+### `Logout and Login again`
+* User - Lily-Admin
+* Pass - Lily
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e16484fb-3982-4fdd-a29e-af4245bdb56d)
+
+### `Give wks01 a static `IP address of 10.0.5.100`, `netmask of 255.255.255.0` and a `gateway and DNS of 10.0.5.2` (your fw01 LAN interface).`
+* Go to the control panel 
+* Network and Internet
+* Network and Sharing Center
+* Change Adapter Settings
+* Ethernet0
+* Properties
+* pick Internet Protocol Version 4 (TCP/IP) Properties
+* Fill everything and hit OK
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d548772e-a75a-425a-ad4b-12ca28404f84)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c533981c-5a60-4751-9046-e12efffd9b41)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b198f897-cbbe-4c6a-a937-8e7119c8bd6e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d958cdb2-b8e3-4c29-bf76-2f9aa3b2e300)
+
+
+
+
+
+
+
+
+
+
+Pro Tip:
+* Find the  Ethernet0 in network connections, (maybe look up network connections in the search bar), and then place it out on display for a shortcut
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c8d97dee-2016-4b3c-8db5-cc94c8ed4352)
+
+
 
 
 
