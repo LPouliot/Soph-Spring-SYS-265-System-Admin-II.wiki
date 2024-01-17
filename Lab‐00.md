@@ -4,6 +4,6 @@
 
 ***
 
-## `Notes and Instructions`
+# `Notes and Instructions`
 
 ## Lab:
