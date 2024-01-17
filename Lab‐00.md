@@ -288,7 +288,8 @@ _**This is important, renaming your server after AD installation is a recipe for
 
 `Then do sconfig`
 * Select 2 for the Computer name
-* Select 8 for Network Settings
+* Selecting 8 (Network Settings) out of the sconfig options and then 1
+* 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebc2e4f7-03dd-4b87-8ef1-1b320934916a)
 
@@ -296,9 +297,12 @@ _**This is important, renaming your server after AD installation is a recipe for
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c281c25d-4d8d-41b3-943e-e690c8546102)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/be772bfd-3472-41cd-be24-9b8095eccb22)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/991e8530-6b00-4459-a7e3-6c252fc51ac4)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e3ea2044-3103-487c-96ad-1ec8e89b556d)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1ed064e8-e5de-42d3-a9c4-297ea36045a9)
+
+
+
 
 
 
