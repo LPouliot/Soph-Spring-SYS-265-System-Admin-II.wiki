@@ -1,8 +1,10 @@
-## Week 1: 
+## Week 1: Overview
 
-> Notes[(Lecture 01)]()
+> In this action packed week, we are going to build our student vSphere environment which you will rely on and extend for during the course of this semester.  The majority of this lab requirements will be review from SYS 255.  Once the groundwork is completed, you will have wide latitude in configuring your systems.
 >
-> [Lab 01]()
+> Notes[(Lecture 00)]()
+>
+> [Lab 00]()
 
 ***
 
