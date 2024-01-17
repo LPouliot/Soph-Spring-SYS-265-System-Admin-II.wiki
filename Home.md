@@ -12,3 +12,9 @@
 
 ### [Cyber Guide](https://cybersecurityguide.org/)
 
+***
+
+### [SYS255 Network Assignments](https://docs.google.com/spreadsheets/d/149XTeqtLQdMtmP1au6YVF6qfoJvHJUYTngPMDShUJ3U/edit#gid=0)
+
+### [Deafult Passwords](https://docs.google.com/spreadsheets/d/1L4N057hCUkjMVfifvgy6nnLH_pOb6QzWZOMbQbUyYFk/edit#gid=0)
+
