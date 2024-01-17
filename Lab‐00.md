@@ -65,7 +65,11 @@ The following screenshot shows the appropriate virtual network configuration for
 
 ### `OS Configuration`
 
-Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX).  A couple pointers:
+Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX). 
+
+[Notes from my old Github](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_01)
+
+A couple pointers:
 * It will take a minute or so for a timeout to occur when configuring interfaces.  It is waiting for a dhcp server that just does not exist.
 * We are not using VLANs
 * VMX0/em0 and VMX1/em1 are WAN and LAN respectively
