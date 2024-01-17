@@ -4,7 +4,7 @@
 
 ###
 
-## And more from the Fall Semester 
+## And more from the Spring Semester 
 
 ### [ViewPortal](https://elearning.champlain.edu/kb/virtual-desktop-infrastructure-vdi/)
 
