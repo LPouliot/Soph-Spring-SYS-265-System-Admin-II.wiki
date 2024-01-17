@@ -221,23 +221,49 @@ Right-click on “This PC” when typing it into the search bar, Click “Proper
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b198f897-cbbe-4c6a-a937-8e7119c8bd6e)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d958cdb2-b8e3-4c29-bf76-2f9aa3b2e300)
-
-
-
-
-
-
-
-
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/58a44840-282f-4d19-839f-c4befb1c2aae)
 
 Pro Tip:
-* Find the  Ethernet0 in network connections, (maybe look up network connections in the search bar), and then place it out on display for a shortcut
+* Get the Ethernet0 in network connections and then place it out on display for a shortcut
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c8d97dee-2016-4b3c-8db5-cc94c8ed4352)
 
 
+### `pfsense`
+
+Navigate to https://10.0.5.2 and login using admin/pfsense
+* Proceed anyway even if it says there are security problems
+
+Default Stuff
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/06ec4719-33c3-47d7-8cca-d31a8b65a261)
+
+Follow the FW wizard and make the following changes:
+* hostname  -  `fw01-lily`
+* Domain  -   `lily.local`
+* Primary DNS Server  -  `8.8.8.8`
+* Uncheck block RFC1918 Private Networks (Step 4)
+* If you change the password, take steps to remember it
+* ADMIN PASS - `Lily`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5c760e3a-7872-43f2-83c4-16d9d6d31278)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/532e49b1-91a4-4b4a-8b81-562d629c6c37)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a46eee04-8c36-4e20-b772-4f9096fabc77)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/64f67ecb-7144-41af-9257-be97d40a7401)
+
+
+Your Windows 10 system, WKS01, should be able to ping your LAN's default gateway 10.0.5.2 and resolve and ping google.com
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8ab2836a-d89a-4ea7-8663-a866fdf983f0)
+
+***
+
+## `AD01 - Server Core`
+
+### `Make sure AD01 is on your SYS265-LAN network`
 
 
 
