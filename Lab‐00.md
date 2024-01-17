@@ -1,6 +1,6 @@
 # SYS265-Lab00 / 
 
-## `Notes and Instructions:`
+## `Notes and Instructions`
 
 ## [Google Lab00]()
 
