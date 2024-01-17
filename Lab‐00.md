@@ -364,17 +364,7 @@ Things to do:
 
 Entering the command prompt and using sconfig
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/961bf412-7780-4120-af0b-ca9787fa8f6f)
-
-
-
-
-
-
-After rebooting mgmt01, make sure you login to the domain and not the local host.
-
-
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f3535f87-dbab-4c16-8e0e-71eeef419627)
 
 
 
