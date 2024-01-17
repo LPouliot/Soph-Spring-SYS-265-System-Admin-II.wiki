@@ -36,6 +36,7 @@ The figure below shows your lab architecture after Parts 1 and Parts 2 of the la
 * In part 1, you will establish routing and concentrate on the Windows portions of the Architecture.
 
 (This is an example of the lab architecture after this lab is complete)
+
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/48c3d3d9-a799-4ff3-8a9e-30c9849a73a7)
 
 
