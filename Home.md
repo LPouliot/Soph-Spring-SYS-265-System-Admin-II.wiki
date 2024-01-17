@@ -1,4 +1,4 @@
-Welcome to the Sophomore-Spring-SYS-265-03-System-Admin-2 wiki!
+# Welcome to the Sophomore-Spring-SYS-265-03-System-Admin-2 wiki!
 
 # [Weeks](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/1Weeks)
 
