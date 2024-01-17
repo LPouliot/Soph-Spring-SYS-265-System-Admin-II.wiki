@@ -43,6 +43,26 @@ The figure below shows your lab architecture after Parts 1 and Parts 2 of the la
 
 ## `Requirements`
 
+### `FW01`
+
+Firewall is a pfSense router + firewall + gateway that you will need to configure in order to route traffic between your private network and your public network. 
+* As in SYS-255, FW has two network interfaces.
+
+You will have your unique public IP address assigned via on the Canvas home page
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b10e6ac7-b984-4771-bd0f-b73c902375d9)
+
+WAN IP - 10.0.17.114
+
+### `Virtual Networking`
+
+The following screenshot shows the appropriate virtual network configuration for fw01.
+* Had to add new device 
+* Pick new network adapter 
+* And select the one that says Lily 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/676c50e6-8a59-4cc3-9377-c6c5cbcc68c5)
+
 
 
 
