@@ -26,10 +26,17 @@ _Every VM SHOULD HAVE A SNAPSHOT. It is labeled as BEFORE CHAOS_
 
 ***
 
-This lab will rely on some of the skills you have already learned in Systems Administration 1 and Network Protocols.  You will build a simple network that will serve as the foundation for future labs.  It is important that you make this a reliable build that you have total familiarity with because subsequent activities will use this architecture as a point of departure.
+This lab will rely on some of the skills you have already learned in Systems Administration 1 and Network Protocols.  
+* You will build a simple network that will serve as the foundation for future labs. 
+* It is important that you make this a reliable build that you have total familiarity with because subsequent activities will use this architecture as a point of departure.
 
 Our goal is to build a realistic server environment consisting of a routed network (LAN and WAN) as well as introduce Server 2019 Desktop and Core and the systems required to manage them.
 
+The figure below shows your lab architecture after Parts 1 and Parts 2 of the lab are complete.  
+* In part 1, you will establish routing and concentrate on the Windows portions of the Architecture.
+
+(This is an example of the lab architecture after this lab is complete)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/48c3d3d9-a799-4ff3-8a9e-30c9849a73a7)
 
 
 
