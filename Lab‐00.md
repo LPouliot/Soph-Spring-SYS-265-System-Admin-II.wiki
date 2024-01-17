@@ -22,4 +22,6 @@ VMs are powered up
 
 If you do not take a snapshot, then you have to troubleshoot in order to win. There will be no VM swapping/switching.
 
+_Every VM SHOULD HAVE A SNAPSHOT. It is labeled as BEFORE CHAO_S
+
 ***
