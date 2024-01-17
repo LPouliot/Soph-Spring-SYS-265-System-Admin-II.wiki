@@ -323,7 +323,7 @@ On AD01, invoke Powershell and use the CLI to install Active Directory and creat
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7814f8e-2932-4136-8156-a7089a8bb107)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/59813d2b-3d93-4af2-b069-d673ba1134c7)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/991ed420-b7fe-427c-9fff-1b63b6a50dd6)
 
 Install the Forest with the following command:
 * PASS - Gu!nea(ove22
