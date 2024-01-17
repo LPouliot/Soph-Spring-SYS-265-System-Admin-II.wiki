@@ -61,7 +61,19 @@ The following screenshot shows the appropriate virtual network configuration for
 * Pick new network adapter 
 * And select the one that says Lily 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/676c50e6-8a59-4cc3-9377-c6c5cbcc68c5)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/dff6bde7-c60b-45d4-993d-8f909286d660)
+
+### `OS Configuration`
+
+Configure pfSense similarly as you did during SYS255.  If you run into trouble, here's the link to the [SYS255 Lab that covers pfSense](https://drive.google.com/open?id=1a-Kwc611NmL5LO5RuOpHpx0TWYslicZX).  A couple pointers:
+* It will take a minute or so for a timeout to occur when configuring interfaces.  It is waiting for a dhcp server that just does not exist.
+* We are not using VLANs
+* VMX0/em0 and VMX1/em1 are WAN and LAN respectively
+* Your WAN interface will be set to your assigned IP, while the LAN IP will be set to 10.0.5.2/24
+* Your WAN upstream gateway address is 10.0.17.2
+* We are not using IPv6 on WAN nor LAN
+* We are not using the firewall for DHCP on the LAN
+
 
 
 
