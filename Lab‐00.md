@@ -319,6 +319,64 @@ When rebooted, the sconfig screen should look similar to:
 In previous courses, you have relied on the GUI to install AD.  This time, we will use PowerShell.
 
 On AD01, invoke Powershell and use the CLI to install Active Directory and create a new Forest with a Domain Name of yourfirstname.local (not hermione.local…)
+* Just exit the command line and type powershell
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7814f8e-2932-4136-8156-a7089a8bb107)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/59813d2b-3d93-4af2-b069-d673ba1134c7)
+
+Install the Forest with the following command:
+* PASS - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc513634-3f06-4233-8e0c-4dddabc11387)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/449c7aac-0981-4970-a4b2-0b77d347f30e)
+
+Read through the install prompts, and it will take some moments & of course an auto reboot.
+
+When complete, you should be able to show that you are the Domain Admin account of yourname.local, and NOT the Local Admin Pre-AD account
+* (this Local Admin account is suppressed on Domain Controllers, but not on Member Servers or Clients):
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8794539f-0192-471a-a0dc-ec659954b554)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f5687f37-b6cf-4d37-a700-9b4b2162ce3a)
+
+***
+
+## `Configure MGMT01`
+
+MGMT01 is a Server 2019 with GUI. Its job will be to remotely manage any server core systems. 
+
+It should be configured with Network Adapter 1 on SYS265-LAN-your.name just like the other LAN-based VMs.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51ff461f-3949-451c-9f2c-3216878787e7)
+
+If you are asked for an activation key, skip that option.
+* PASSWORD - `Gu!nea(ove22`
+
+Things to do:
+* Using sconfig from command prompt, make updates manual
+* MGMT01 should have the `IP address of 10.0.5.10`
+* `gateway of 10.0.5.2`
+* DNS should be set to the `IP of ad01(10.0.5.5)`
+* Hostname should be `mgmt01-lily`
+* Join it to `lily.local`
+
+Entering the command prompt and using sconfig
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/961bf412-7780-4120-af0b-ca9787fa8f6f)
+
+
+
+
+
+
+After rebooting mgmt01, make sure you login to the domain and not the local host.
+
+
+
+
+
 
 
 
