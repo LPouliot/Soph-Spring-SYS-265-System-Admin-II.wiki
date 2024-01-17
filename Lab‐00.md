@@ -265,6 +265,26 @@ Your Windows 10 system, WKS01, should be able to ping your LAN's default gateway
 
 ### `Make sure AD01 is on your SYS265-LAN network`
 
+[Old Github notes to help out with this section](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_02)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/13dc962f-c10d-4b60-94de-93140855dfd9)
+
+`Change and record the new administrator password for the Server Core machine. Using sconfig, configure the following:`
+* NEW PASS - `Lily`
+
+Network Settings
+* IP:  `10.0.5.5`
+* Netmask: `255.255.255.0`
+* Gateway: `10.0.5.2`
+* Preferred DNS: `10.0.5.2`
+* Computer Name: `ad01-lily`
+* Manual Windows Update
+
+_**This is important, renaming your server after AD installation is a recipe for disaster!**_
+
+
+
+
 
 
 
