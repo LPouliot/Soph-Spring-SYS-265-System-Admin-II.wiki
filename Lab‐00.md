@@ -364,11 +364,14 @@ Things to do:
 
 Entering the command prompt and using sconfig
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f3535f87-dbab-4c16-8e0e-71eeef419627)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87834c78-d26e-43a4-ae9d-4362a6f13dd5)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4d4bc72c-b9c0-4973-a63e-9fc3cbaa2200)
 
+I kept getting this error whenever I selected 8 for Networking settings and 1 to pick the only option I had 
+* C:\Windows\System32\en-US\sconfig.vbs(726, 21) SWbemObjectEx: Invalid index
 
-
+ 
 
 
 
