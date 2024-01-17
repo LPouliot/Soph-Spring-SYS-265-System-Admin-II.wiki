@@ -328,11 +328,17 @@ On AD01, invoke Powershell and use the CLI to install Active Directory and creat
 Install the Forest with the following command:
 * PASS - Gu!nea(ove22
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc513634-3f06-4233-8e0c-4dddabc11387)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/449c7aac-0981-4970-a4b2-0b77d347f30e)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/76a0a39e-a6fe-4db5-a6cb-ad7428f178a5)
 
 Read through the install prompts, and it will take some moments & of course an auto reboot.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8fa8417d-dd9f-4c47-96c6-8096ad6c106f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5583d9ea-5b37-4b1a-bbbc-54af241d2e7f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/64e053b7-794d-4f87-839d-f3816a9cf1b0)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/722d8ab1-03b7-410c-8b34-6ecdfc19c842)
 
 When complete, you should be able to show that you are the Domain Admin account of yourname.local, and NOT the Local Admin Pre-AD account
 * (this Local Admin account is suppressed on Domain Controllers, but not on Member Servers or Clients):
