@@ -69,15 +69,21 @@ Configure pfSense similarly as you did during SYS255.  If you run into trouble, 
 
 [Notes from my old Github](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_01)
 
-A couple pointers:
+A couple of pointers:
 * It will take a minute or so for a timeout to occur when configuring interfaces.  It is waiting for a dhcp server that just does not exist.
 * We are not using VLANs
 * VMX0/em0 and VMX1/em1 are WAN and LAN respectively
-* Your WAN interface will be set to your assigned IP, while the LAN IP will be set to 10.0.5.2/24
-* Your WAN upstream gateway address is 10.0.17.2
-* We are not using IPv6 on WAN nor LAN
-* We are not using the firewall for DHCP on the LAN
+* Your `WAN interface will be set to your assigned IP`, while the `LAN IP will be set to 10.0.5.2/24`
+* Your `WAN upstream gateway address is 10.0.17.2`
+* We are `not` using IPv6 on WAN nor LAN
+* We are `not` using the firewall for DHCP on the LAN
 
+To find the MAC Addresses of the WAN and LAN
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/19e4a804-935a-443a-90f1-f14285317926)
+
+
+To check and make sure that the MAC Addresses Match. For due diligence, double-check the MAC addresses to match what vSphere displays above.
 
 
 
