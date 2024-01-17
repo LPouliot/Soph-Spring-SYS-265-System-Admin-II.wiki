@@ -265,12 +265,12 @@ Your Windows 10 system, WKS01, should be able to ping your LAN's default gateway
 
 ### `Make sure AD01 is on your SYS265-LAN network`
 
-[Old Github notes to help out with this section](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_02)
+[Old Github notes to help out with this section](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_07)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/13dc962f-c10d-4b60-94de-93140855dfd9)
 
 `Change and record the new administrator password for the Server Core machine. Using sconfig, configure the following:`
-* NEW PASS - `Lily`
+* NEW PASS - `Gu!nea(ove22`
 
 Network Settings
 * IP:  `10.0.5.5`
@@ -281,6 +281,27 @@ Network Settings
 * Manual Windows Update
 
 _**This is important, renaming your server after AD installation is a recipe for disaster!**_
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7ce81857-c9f6-4db4-8032-4e4ac9ec5207)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7a8ed2f2-ff5b-4855-bade-ec7dcbe549cb)
+
+`Then do sconfig`
+* Select 2 for the Computer name
+* Select 8 for Network Settings
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebc2e4f7-03dd-4b87-8ef1-1b320934916a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ce40ec1b-dc24-4eb8-bcb1-a127c23fed42)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c281c25d-4d8d-41b3-943e-e690c8546102)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/be772bfd-3472-41cd-be24-9b8095eccb22)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e3ea2044-3103-487c-96ad-1ec8e89b556d)
+
+
+
 
 
 
