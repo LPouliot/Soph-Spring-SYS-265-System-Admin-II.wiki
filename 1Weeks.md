@@ -1,6 +1,6 @@
 ## Week 1: Overview
 
-> [Overview-1]()
+> [Overview]()
 >
 > [(Lecture 00)]()
 >
