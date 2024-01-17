@@ -286,10 +286,8 @@ _**This is important, renaming your server after AD installation is a recipe for
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7a8ed2f2-ff5b-4855-bade-ec7dcbe549cb)
 
-`Then do sconfig`
-* Select 2 for the Computer name
-* Selecting 8 (Network Settings) out of the sconfig options and then 1
-* 
+`Then do sconfig again`
+* Follow the photos 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebc2e4f7-03dd-4b87-8ef1-1b320934916a)
 
@@ -299,8 +297,28 @@ _**This is important, renaming your server after AD installation is a recipe for
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/991e8530-6b00-4459-a7e3-6c252fc51ac4)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1ed064e8-e5de-42d3-a9c4-297ea36045a9)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/88709938-b9ab-4e84-b0a9-82936f96392a)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a13aed52-f7cd-48a5-bfd2-2a2dafaaf21d)
+
+Press enter for no alternate DNS server since there will be none
+
+Press 13 to restart the server
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5edf3036-2ed8-4489-88a7-a9f77e3ca33a)
+
+`Then do sconfig again`
+
+When rebooted, the sconfig screen should look similar to:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e1412598-44da-4d4c-a303-d8f8b228440d)
+
+
+### `Installing AD on Server Core.`
+
+In previous courses, you have relied on the GUI to install AD.  This time, we will use PowerShell.
+
+On AD01, invoke Powershell and use the CLI to install Active Directory and create a new Forest with a Domain Name of yourfirstname.local (not hermione.local…)
 
 
 
