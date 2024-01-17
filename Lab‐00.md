@@ -6,7 +6,7 @@
 
 # `Notes and Instructions`
 
-## Lab:
+## `Lab`
 
 Please make sure you do this lab successfully + completely, as it will serve the base environment for subsequent labs. 
 
