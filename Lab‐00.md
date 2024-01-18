@@ -407,7 +407,9 @@ Enter sconfig from the search bar
 
 After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes) * `lily.local`
 * Some help from old git [notes](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_07)
+* PASSWORD - 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f1ef1ba1-a91a-4b25-a37e-28bd526b6929)
 
 
 
