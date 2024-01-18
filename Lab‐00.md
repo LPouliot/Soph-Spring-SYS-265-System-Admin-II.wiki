@@ -368,11 +368,48 @@ Things to do:
 * Hostname should be `mgmt01-lily`
 * Join it to `lily.local`
 
-Entering the command prompt and using sconfig
+Enter sconfig from the search bar
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87834c78-d26e-43a4-ae9d-4362a6f13dd5)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/28c2f144-2854-4edc-b38a-abf25d569840)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4d4bc72c-b9c0-4973-a63e-9fc3cbaa2200)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e6ac4ef7-00a1-4665-8f51-81f22e1eead0)
+
+Go to control pannel on the search bar
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0f2c2f3d-460b-435b-b7b9-03a3af919565)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/75e25ebc-9f7b-4a29-9c27-3c3672fc9122)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3b542ccf-61e6-44b4-b034-010978ad3d63)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cde7dd4f-8e7a-451e-992f-15e12c0d23f9)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5ee1ab79-865e-4c96-8056-69f86b360c86)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7f3b4c05-f636-4f0c-89a3-090bf1ac4986)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/322f3a49-132d-43b6-9c5f-7751290539b0)
+
+Then add the following to the rows:
+* MGMT01 should have the `IP address of 10.0.5.10`
+* `gateway of 10.0.5.2`
+* DNS should be set to the `IP of ad01(10.0.5.5)`
+* Hit OK and OK again 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/20bcb50e-c925-4cbd-be78-a4a1ea857f5c)
+
+Enter sconfig from the search bar
+* Hostname should be `mgmt01-lily`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ab45897d-c33f-4fc4-a8d9-0b0ff321c62a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/eef4c3ae-1462-49c1-b0ab-c2e3c14243ee)
+
+After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes) * `lily.local`
+* Some help from old git [notes](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_07)
+
+
+
 
 I kept getting this error whenever I selected 8 for Networking settings and 1 to pick the only option I had 
 * C:\Windows\System32\en-US\sconfig.vbs(726, 21) SWbemObjectEx: Invalid index
