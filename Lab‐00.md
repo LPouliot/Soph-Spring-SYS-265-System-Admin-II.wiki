@@ -411,11 +411,6 @@ After changing the server name, reboot the server and then join your Active Dire
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f1ef1ba1-a91a-4b25-a37e-28bd526b6929)
 
-
-
-I kept getting this error whenever I selected 8 for Networking settings and 1 to pick the only option I had 
-* C:\Windows\System32\en-US\sconfig.vbs(726, 21) SWbemObjectEx: Invalid index
-
  
 
 
