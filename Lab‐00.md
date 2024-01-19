@@ -406,16 +406,14 @@ Enter sconfig from the search bar
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/eef4c3ae-1462-49c1-b0ab-c2e3c14243ee)
 
 After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes) * `lily.local`
-* Some help from old git [notes](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_07)
-* PASSWORD - Gu!nea(ove22
 
 Steps taken to fix this since it was not working (not letting me into the domain)
 * THIS IS THE USER THAT I AM TRYING TO GET INTO
+* PASSWORD - Gu!nea(ove22
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/305ef108-daa8-4078-b328-991ff6f2d325)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/02e1f6f8-152f-4994-984a-ae5d9a1d4048)
-
 
 
 
