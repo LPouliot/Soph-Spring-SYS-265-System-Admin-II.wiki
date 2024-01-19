@@ -446,7 +446,7 @@ I noticed there was a problem when it came to ad01-lily connecting to my mgmt01-
 
 I also double-checked to make sure that the DNS for mgmt01-lily was set to the IP address of ad01-lily 
 
-**I ALSO logged out and got into my other account:**
+**I ALSO logged out and got into my other account through mgmt01-lily:**
 * USER - `lily\administrator`
 * PASS - `Gu!nea(ove22`
 
@@ -470,6 +470,72 @@ Using Active Directory Users and Computers, create the following named users
 * lily.pouliot-adm (named domain admin)
 
 Add your -adm account to the Domain Admins group
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a99cbfdb-86ee-40ed-94e9-dd6569f87b11)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a98b0585-f0ba-459f-8ea8-64f89dfa93aa)
+
+Creating the lily.pouliot normal user 
+* Full Login - `lily.pouliot@lily.local`
+* PASS - `Gu!nea(ove22`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7a465f9c-e95f-48b0-87a5-dc7bd9c62e76)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/164b8199-3f3f-42cb-8328-ca9b0d69ff41)
+
+Creating the lily.pouliot-adm domain adamin user 
+* then adding the -adm account to the Domain Admins group
+* Full Login - `lily.pouliot-adm@lily.local`
+* PASS - `Gu!nea(ove22`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b86317ac-cead-403a-9e39-bbfef70e1eca)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/df5d64a8-2ae4-43a8-95a3-a58310546b0f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/98d890f9-c0a1-4c0d-bc29-4ea4b07aefbc)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1aa23920-c0bb-4878-a39b-122e1a7d4c54)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/859e48d1-2079-4cea-8a0e-858752e5b6ea)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6fc94ab7-d954-47d1-b11b-d83ef293ac34)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bf7eaa69-d0f4-4bf7-92cd-75858006623a)
+
+*** 
+
+## `Still in mgmt01-lily VM`
+### `DNS`
+
+Create a Reverse Lookup Zone for the 10.0.5 network
+
+Create an A record and PTR record for fw01-yourname
+
+Manually add the PTR records for ad01 and mgmt01.
+
+`Got help from this lab in my old [GitHub](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)`
+
+First thing was that I added wks01-lily to my A records 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2f9b88d2-54c7-4190-b1dc-ace5a6be0d31)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f857581e-9e98-4192-9875-3a8f98152cac)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7e2b70c8-b34b-4b87-8d79-384171d4ad41)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340ff8c1-be33-4d99-a99e-c6a146b5cb1d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
+
+This is the only place that needs to be changed
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1c2cc65a-3ee0-462f-bab4-9a01f2a935cc)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e32cec7f-0dd3-4849-a703-7b8301fe8e71)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/da408748-35cc-4a4e-9fd6-5c615e917936)
 
 
 
