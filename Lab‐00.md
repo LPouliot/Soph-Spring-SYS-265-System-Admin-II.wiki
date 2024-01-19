@@ -529,7 +529,7 @@ Manually add the PTR records for ad01 and mgmt01.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/da408748-35cc-4a4e-9fd6-5c615e917936)
 
-`Create a PTR record for wks01-lily, ad01 and mgmt01.`
+`Create a A or AAA record for wks01-lily`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7e2b70c8-b34b-4b87-8d79-384171d4ad41)
 
@@ -537,14 +537,47 @@ Manually add the PTR records for ad01 and mgmt01.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
 
+`Create a PTR record for wks01-lily, ad01 and mgmt01.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1ad1dd89-e5a9-4a88-8c8f-091f0d25c0fb)
 
+FOR WKS01-LILY 
+* Hit OK 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2abb923b-189c-4ef8-b887-04d9cbb09854)
 
+FOR AD01-LILY 
+* Hit OK 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/152a4b7a-45fa-4586-902f-5fe21355ffad)
 
+FOR MGMT01-LILY 
+* Hit OK 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/adcbc3f7-89c5-4949-a265-a3a6c87ad71f)
 
+The result!
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5a580d4a-696c-4730-8baf-1bbfd6b67de8)
+
+## **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
+
+***
+
+## `Joining WKS01 to the domain`
+### `Make sure you are signed in as lily.pouliot-adm@lily.local`
+
+Go ahead and join wks01 to the domain as your Named Domain user. 
+* What needs to be changed to facilitate these changes?
+
+[This Github of old notes may help](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_02)
+
+Joining WKS01 to your new domain
+* This is important: Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server. This concept may trip you up in follow on assessments if you neglect this...
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a13e405f-4a05-4e74-85ab-11e1000899ee)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a8c440a0-dc7f-4655-9b4f-647a822a1c6b)
 
 
 
