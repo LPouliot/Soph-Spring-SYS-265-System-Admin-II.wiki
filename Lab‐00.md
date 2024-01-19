@@ -447,6 +447,17 @@ Double click once it finds the right VM
 
 I restarted the VM just in case
 
+*** 
+
+## `Still in mgmt01-lily VM`
+### `Domain Users`
+
+Using Active Directory Users and Computers, create the following named users
+* lily.pouliot (normal user)
+* lily.pouliot-adm (named domain admin)
+
+Add your -adm account to the Domain Admins group
+
 I noticed there was a problem when it came to ad01-lily connecting to my mgmt01-lily VM, so I checked back and noticed I did not set the default gateway correctly 
 * I then restarted the VM too after this 
 
@@ -458,18 +469,10 @@ I also double-checked to make sure that the DNS for mgmt01-lily was set to the I
 
 I then got rid of the old ad01-lily server from Server Manger and tried to apply it again
 
+I ALSO logged out and got into my other account:
+* USER - `lily\administrator`
+* PASS - `Gu!nea(ove22`
 
-
-*** 
-
-## `Still in mgmt01-lily VM`
-### `Domain Users`
-
-Using Active Directory Users and Computers, create the following named users
-* lily.pouliot (normal user)
-* lily.pouliot-adm (named domain admin)
-
-Add your -adm account to the Domain Admins group
 
 
 
