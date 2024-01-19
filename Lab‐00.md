@@ -509,13 +509,13 @@ Creating the lily.pouliot-adm domain adamin user
 
 Create a Reverse Lookup Zone for the 10.0.5 network
 
-Create an A record and PTR record for fw01-yourname
+Create an A record and PTR record for wks01-lily
 
 Manually add the PTR records for ad01 and mgmt01.
 
 `Got help from this lab in my old [GitHub](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)`
 
-First thing was that I added wks01-lily to my A records 
+`Create an A record and PTR record for wks01-lily`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2f9b88d2-54c7-4190-b1dc-ace5a6be0d31)
 
@@ -529,6 +529,8 @@ First thing was that I added wks01-lily to my A records
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
 
+`Create a Reverse Lookup Zone for the 10.0.5 network`
+
 This is the only place that needs to be changed
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1c2cc65a-3ee0-462f-bab4-9a01f2a935cc)
@@ -536,6 +538,11 @@ This is the only place that needs to be changed
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e32cec7f-0dd3-4849-a703-7b8301fe8e71)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/da408748-35cc-4a4e-9fd6-5c615e917936)
+
+`Create a PTR record for wks01-lily, ad01 and mgmt01.`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a9c4f596-a660-4b75-81aa-03f2ad40b638)
+
 
 
 
