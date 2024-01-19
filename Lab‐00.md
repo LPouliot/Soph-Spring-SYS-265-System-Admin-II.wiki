@@ -435,9 +435,33 @@ Skip Server Roles, we want to go to features!
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51c7f049-4980-459b-b9fd-5e61d60894da)
 
-
 ### `Using Server Manager on mgmt01, add ad01 to the list of managed servers.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7213df0e-32e6-4029-a89a-ebd548a53368)
+
+Double click once it finds the right VM 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3e3245c0-fe53-4d7e-918c-77be90d5e0be)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/63bf807e-bf24-44ec-a62f-50e2b206415b)
+
+I restarted the VM just in case
+
+*** 
+
+## `Still in mgmt01-lily VM`
+### `Domain Users`
+
+Using Active Directory Users and Computers, create the following named users
+* lily.pouliot (normal user)
+* lily.pouliot-adm (named domain admin)
+
+Add your -adm account to the Domain Admins group
+
+Remember the Administrator account just in case
+* PASS - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7851aeed-2f05-4049-87cc-a5a8df16b394)
 
 
 
