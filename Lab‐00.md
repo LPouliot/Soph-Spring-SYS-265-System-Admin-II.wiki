@@ -419,6 +419,24 @@ Steps taken to fix this since it was not working (not letting me into the domain
 
 ### `On MGMT01, figure out how to Install the following Features on mgmt01:`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8292db87-6b81-4e85-8a19-f6dbbfc736b8)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5519a09c-878f-4f46-ac1a-98a03e7f2336)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b579e415-76f4-435f-9273-5b157f4151e3)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d08239f0-0f45-4d95-8355-c9f80989f6c6)
+
+Skip Server Roles, we want to go to features! 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0d1cb8a6-d165-4b52-a247-02533f227032)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/04dcbf0c-c330-42b9-bfe7-c1a2c84a1ce6)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51c7f049-4980-459b-b9fd-5e61d60894da)
+
+
+### `Using Server Manager on mgmt01, add ad01 to the list of managed servers.`
 
 
 
