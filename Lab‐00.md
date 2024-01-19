@@ -415,6 +415,10 @@ Steps taken to fix this since it was not working (not letting me into the domain
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/02e1f6f8-152f-4994-984a-ae5d9a1d4048)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5f2dfccd-34a3-456d-91db-105d70b90f87)
+
+### `On MGMT01, figure out how to Install the following Features on mgmt01:`
+
 
 
 
