@@ -437,6 +437,19 @@ Skip Server Roles, we want to go to features!
 
 ### `Using Server Manager on mgmt01, add ad01 to the list of managed servers.`
 
+I noticed there was a problem when it came to ad01-lily connecting to my mgmt01-lily VM, so I checked back and noticed I did not set the default gateway correctly 
+* I then restarted the VM too after this 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c77f76f0-24a0-476a-b4a6-51acf0e22e6a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b56834e8-5ff4-4f7b-8fd2-e395518a9527)
+
+I also double-checked to make sure that the DNS for mgmt01-lily was set to the IP address of ad01-lily 
+
+**I ALSO logged out and got into my other account:**
+* USER - `lily\administrator`
+* PASS - `Gu!nea(ove22`
+
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7213df0e-32e6-4029-a89a-ebd548a53368)
 
 Double click once it finds the right VM 
@@ -458,20 +471,7 @@ Using Active Directory Users and Computers, create the following named users
 
 Add your -adm account to the Domain Admins group
 
-I noticed there was a problem when it came to ad01-lily connecting to my mgmt01-lily VM, so I checked back and noticed I did not set the default gateway correctly 
-* I then restarted the VM too after this 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c77f76f0-24a0-476a-b4a6-51acf0e22e6a)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b56834e8-5ff4-4f7b-8fd2-e395518a9527)
-
-I also double-checked to make sure that the DNS for mgmt01-lily was set to the IP address of ad01-lily 
-
-I then got rid of the old ad01-lily server from Server Manger and tried to apply it again
-
-I ALSO logged out and got into my other account:
-* USER - `lily\administrator`
-* PASS - `Gu!nea(ove22`
 
 
 
