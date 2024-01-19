@@ -515,19 +515,9 @@ Manually add the PTR records for ad01 and mgmt01.
 
 `Got help from this lab in my old [GitHub](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)`
 
-`Create an A record and PTR record for wks01-lily`
-
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2f9b88d2-54c7-4190-b1dc-ace5a6be0d31)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f857581e-9e98-4192-9875-3a8f98152cac)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7e2b70c8-b34b-4b87-8d79-384171d4ad41)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340ff8c1-be33-4d99-a99e-c6a146b5cb1d)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
 
 `Create a Reverse Lookup Zone for the 10.0.5 network`
 
@@ -541,7 +531,15 @@ This is the only place that needs to be changed
 
 `Create a PTR record for wks01-lily, ad01 and mgmt01.`
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a9c4f596-a660-4b75-81aa-03f2ad40b638)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7e2b70c8-b34b-4b87-8d79-384171d4ad41)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340ff8c1-be33-4d99-a99e-c6a146b5cb1d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
+
+
 
 
 
