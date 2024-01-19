@@ -521,7 +521,7 @@ Manually add the PTR records for ad01 and mgmt01.
 
 `Create a Reverse Lookup Zone for the 10.0.5 network`
 
-This is the only place that needs to be changed
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1c2cc65a-3ee0-462f-bab4-9a01f2a935cc)
 
@@ -536,8 +536,6 @@ This is the only place that needs to be changed
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340ff8c1-be33-4d99-a99e-c6a146b5cb1d)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f2be4a95-6db6-46df-8c21-48a25f7b5db8)
 
 
 
