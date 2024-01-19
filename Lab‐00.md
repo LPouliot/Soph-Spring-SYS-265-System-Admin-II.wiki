@@ -533,7 +533,7 @@ Manually add the PTR records for ad01 and mgmt01.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7e2b70c8-b34b-4b87-8d79-384171d4ad41)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340ff8c1-be33-4d99-a99e-c6a146b5cb1d)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d232aa6d-85a5-4bbd-97e2-944eeb47d458)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
 
