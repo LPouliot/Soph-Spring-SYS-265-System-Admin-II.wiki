@@ -572,12 +572,7 @@ Go ahead and join wks01 to the domain as your Named Domain user.
 
 [This Github of old notes may help](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_02)
 
-Joining WKS01 to your new domain
-* This is important: Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server. This concept may trip you up in follow on assessments if you neglect this...
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a13e405f-4a05-4e74-85ab-11e1000899ee)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a8c440a0-dc7f-4655-9b4f-647a822a1c6b)
 
 
 
