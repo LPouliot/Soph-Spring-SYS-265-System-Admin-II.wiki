@@ -170,7 +170,7 @@ Right-click on “This PC” when typing it into the search bar, Click “Proper
 * Hostname -  wks01-lily
 * Hit apply and OK
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bba99fd4-6a47-4110-b327-e847b7a5f29b)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/650f4301-081e-431d-a47d-c511012a2acf)
 
 ### `Set up a new local administrator account, which you will use for the rest of the term.`
 * Add a new local user and don’t forget those password reminders
@@ -575,10 +575,11 @@ FOR FW01-LILY
 
 The result! Refresh if needed!
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/47a8ef86-0a69-4dfb-b1e0-7f280fc7b08d)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0766f333-6507-4477-bc82-c416540a8975)
 
 
 ## **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
+* PASS - Gu!nea(ove22
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6d57463d-9073-44fa-8cff-c600e2b87403)
 
