@@ -510,6 +510,10 @@ Creating the lily.pouliot-adm domain adamin user
 Create a Reverse Lookup Zone for the 10.0.5 network
 
 Create an A record and PTR record for wks01-lily
+* With 10.0.5.100
+
+Create an A record and PTR record for fw01-lily
+* With 10.0.5.2
 
 Manually add the PTR records for ad01 and mgmt01.
 
