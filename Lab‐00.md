@@ -602,11 +602,12 @@ Go ahead and join wks01 to the domain as your Named Domain user.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e78a5ea5-e6d3-442e-a4a7-6ac38ab690a5)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c3c77b9d-fdd8-467e-ad02-04323f2109b2)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d42ed45d-59ed-4b22-a2b5-4785d9c57bde)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f74a775-a167-4c5f-8f54-81331fe61dcf)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1f02fc8f-bd2f-4444-9eac-a4be55f692dd)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f83b82e9-0e0c-4d18-89eb-2fcd66400a86)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0a04cc54-4023-4782-bc66-d32a18913db4)
+
 
 
 
