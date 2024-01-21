@@ -419,6 +419,10 @@ Steps taken to fix this since it was not working (not letting me into the domain
 
 ### `Reboot, log in to the domain (not the local host) as lily\administrator`
 
+**logged out and got into my other account through mgmt01-lily:**
+* USER - `lily\administrator`
+* PASS - `Gu!nea(ove22`
+
 ### `On MGMT01, figure out how to Install the following Features on mgmt01:`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8292db87-6b81-4e85-8a19-f6dbbfc736b8)
@@ -448,17 +452,13 @@ I noticed there was a problem when it came to ad01-lily connecting to my mgmt01-
 
 I also double-checked to make sure that the DNS for mgmt01-lily was set to the IP address of ad01-lily 
 
-**I ALSO logged out and got into my other account through mgmt01-lily:**
-* USER - `lily\administrator`
-* PASS - `Gu!nea(ove22`
-
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7213df0e-32e6-4029-a89a-ebd548a53368)
 
 Double click once it finds the right VM 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3e3245c0-fe53-4d7e-918c-77be90d5e0be)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/63bf807e-bf24-44ec-a62f-50e2b206415b)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e93bc885-6172-400f-9b5c-5533e032aab4)
 
 I restarted the VM just in case
 
