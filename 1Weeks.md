@@ -2,7 +2,7 @@
 
 > [Overview](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Overview%E2%80%9001)
 >
-> [(Lecture)](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lecture-00)
+> [Lecture](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lecture-00)
 >
 > [Lab](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lab%E2%80%9000)
 
@@ -12,7 +12,7 @@
 
 > [Overview]()
 >
-> [(Lecture)]()
+> [Lecture]()
 >
 > [Lab]()
 
