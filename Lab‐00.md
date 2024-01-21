@@ -541,7 +541,15 @@ Manually add the PTR records for ad01 and mgmt01.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87f93022-4123-477b-b4ad-3cbc3a8a2119)
 
-`Create a PTR record for wks01-lily, ad01 and mgmt01.`
+`Create a A or AAA record for fw01-lily`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d5da0672-bfd8-4d6a-85b0-40ba10746180)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/88eb1cd9-96d2-4fd2-a315-f3ac2eb9db9a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a81bf06-befc-44d8-b023-99818b620e2e)
+
+`Create a PTR record for wks01-lily, ad01-lily, mgmt01-lily, and fw01-lily.`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1ad1dd89-e5a9-4a88-8c8f-091f0d25c0fb)
 
@@ -560,21 +568,48 @@ FOR MGMT01-LILY
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/adcbc3f7-89c5-4949-a265-a3a6c87ad71f)
 
-The result!
+FOR FW01-LILY 
+* Hit OK 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5a580d4a-696c-4730-8baf-1bbfd6b67de8)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c4e15259-c4e2-441d-830b-50c0a529aef1)=
+
+The result! Refresh if needed!
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/47a8ef86-0a69-4dfb-b1e0-7f280fc7b08d)
+
 
 ## **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6d57463d-9073-44fa-8cff-c600e2b87403)
 
 ***
 
 ## `Joining WKS01 to the domain`
-### `Make sure you are signed in as lily.pouliot-adm@lily.local`
+
+### `First be in the wks01 Vm`
 
 Go ahead and join wks01 to the domain as your Named Domain user. 
 * What needs to be changed to facilitate these changes?
 
 [This Github of old notes may help](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_02)
+
+[Savannah Ciak's notes were helpful for this section too and I will credit her help here](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Lab00-Routing-and-Windows)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/64b1ec9d-efb8-4c7a-aea7-60a9b9358346)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/fbec2f20-e2a7-42d3-80a8-5e8a16c67578)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e78a5ea5-e6d3-442e-a4a7-6ac38ab690a5)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c97b862d-b873-4e6f-b026-81adeec49abc)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/184b1bf9-193f-44f0-8ccf-f57d12297506)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4efcb532-30a8-430e-acdc-50dc1e6c9e96)
+
+
+
+
 
 
 
