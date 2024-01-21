@@ -417,6 +417,8 @@ Steps taken to fix this since it was not working (not letting me into the domain
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5f2dfccd-34a3-456d-91db-105d70b90f87)
 
+### `Reboot, log in to the domain (not the local host) as lily\administrator`
+
 ### `On MGMT01, figure out how to Install the following Features on mgmt01:`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8292db87-6b81-4e85-8a19-f6dbbfc736b8)
