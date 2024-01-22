@@ -637,6 +637,8 @@ Go ahead and join wks01 to the domain as your Named Domain user.
 
 ### `Deliverable 5:  Deliverable 3 asked for A records.  Figure out how to enumerate all the PTR records.  Provide the command and output ptr records.`
 
+[Savannah Ciak's notes were helpful for this question and I will credit her help here](https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Lab00-Routing-and-Windows)
+
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f7ea2186-7939-4c49-ae7b-ad53dc0a022d)
 
 
