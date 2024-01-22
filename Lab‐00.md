@@ -570,7 +570,8 @@ The result! Refresh if needed!
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/05b778f6-9512-42fd-af07-268736a7cb96)
 
 
-## **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
+**On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
+* This is just a test to see if it works
 * PASS - Gu!nea(ove22
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6d57463d-9073-44fa-8cff-c600e2b87403)
