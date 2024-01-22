@@ -551,33 +551,23 @@ Manually add the PTR records for ad01 and mgmt01.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a81bf06-befc-44d8-b023-99818b620e2e)
 
-`Create a PTR record for wks01-lily, ad01-lily, mgmt01-lily, and fw01-lily.`
+`Create a PTR record for ad01-lily and mgmt01-lily.`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1ad1dd89-e5a9-4a88-8c8f-091f0d25c0fb)
-
-FOR WKS01-LILY 
-* Hit OK 
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2abb923b-189c-4ef8-b887-04d9cbb09854)
 
 FOR AD01-LILY 
 * Hit OK 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/152a4b7a-45fa-4586-902f-5fe21355ffad)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/365f2eae-3e57-494f-adb9-8fdb1fa397c3)
 
 FOR MGMT01-LILY 
 * Hit OK 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/adcbc3f7-89c5-4949-a265-a3a6c87ad71f)
-
-FOR FW01-LILY 
-* Hit OK 
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c4e15259-c4e2-441d-830b-50c0a529aef1)=
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0aa896c9-0e23-4175-809f-7e2b1b4300a3)
 
 The result! Refresh if needed!
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0766f333-6507-4477-bc82-c416540a8975)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/05b778f6-9512-42fd-af07-268736a7cb96)
 
 
 ## **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
