@@ -601,6 +601,46 @@ Go ahead and join wks01 to the domain as your Named Domain user.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0a04cc54-4023-4782-bc66-d32a18913db4)
 
+### I kept getting an error that it wouldn't let me join
+* I then went to Ethernet0 > Properties > IPV4 Version 4 (TCP/IP) Properties
+* Changed the DNS server to 10.0.5.5
+* PASS - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9a462dd5-9f91-4197-982c-db1edfc1d64e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d32851f1-61be-43aa-9898-a52db85fa0f0)
+
+***
+
+## Deliverables 
+
+### `Deliverable 1:  Invoke powershell on mgmt01 and query the active directory for your three Windows computers:`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1f084953-bd22-45e8-a6e2-1c3c5205245f)
+
+
+### `Deliverable 2:  Enumerate your two named Domain Users (adjust filter for your name)`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cb082c3d-49c5-4342-bf2a-7960b119c266)
+
+
+### `Deliverable 3:  Print your DNS Server address and DNS A Records.`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5c131327-32e3-4b99-bff0-82bbd925df45)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5cc9bc9d-ff27-442a-b837-8d8a9c7f34e2)
+
+
+### `Deliverable 4:  Check the first 3 hops of your route.  Your network route should go through fw01's LAN interface(10.0.5.2) to the WAN default gateway 10.0.17.2 and then out through the CYBER.LOCAL default gateway on the 192.168.4.0/24 Network.  You can use the powershell or the traditional tracert method.  Provide a screenshot.`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/715c7dc3-46eb-472e-b0ae-1afc5b4cd732)
+
+### `Deliverable 5:  Deliverable 3 asked for A records.  Figure out how to enumerate all the PTR records.  Provide the command and output ptr records.`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f7ea2186-7939-4c49-ae7b-ad53dc0a022d)
+
+
+
 
 
 
