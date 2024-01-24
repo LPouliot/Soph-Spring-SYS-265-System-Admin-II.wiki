@@ -3,3 +3,7 @@
 ## Why is there a d at the end of a protocol (like httpd)?
 * `The D stands for Daemon.`
 * Daemons (also known as servers) are processes that run continuously in the background and perform functions required by other processes. Transmission Control Protocol/Internet Protocol (TCP/IP) provides daemons for implementing certain functions in the operating system.
+
+## SNMP meaning: 
+* `Simple Network Management Protocol`
+* Simple Network Management Protocol is an Internet Standard protocol for collecting and organizing information about managed devices on IP networks and for modifying that information to change device behavior.
