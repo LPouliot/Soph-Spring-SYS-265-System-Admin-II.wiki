@@ -15,7 +15,8 @@ AD is happy, & DNS Names are resolving
 * Name: web01- lily
 * Add: 10.0.5.200/24
 * Gateway: 10.0.5.2
-* DNS Server: 10.0.5.2
+* DNS Server: 10.0.5.5
+* lily.local
 
 ADDING TO LAN
 
