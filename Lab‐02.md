@@ -12,6 +12,10 @@ In this lab, we are going to configure SNMP services on fw01, web01 and ad01.  W
 
 Set up web01: 10.0.5.200/24; web01-Name; does not join AD; everything else
 AD is happy, & DNS Names are resolving
+* Name: web01- lily
+* Add: 10.0.5.200/24
+* Gateway: 10.0.5.2
+* DNS Server: 10.0.5.2
 
 ADDING TO LAN
 
