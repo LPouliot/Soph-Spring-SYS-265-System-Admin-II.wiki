@@ -23,7 +23,7 @@ ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/16bafe2a-232f-4eaf-99f0-2348d106a30a)
 
-**nmtui - to start configuring **
+**nmtui - to start configuring**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/295fc216-9f24-4ee6-b9a6-8e28648560ef)
 
