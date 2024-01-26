@@ -216,11 +216,18 @@ By now you should be remotely managing your Linux systems from MGMT01 via PuTTY 
 
 **Go to web01-lily VIA Putty**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/acabb838-704c-421f-bb9e-3979e2a23674)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/87cb0db7-36f9-44ab-88e3-a68878f00312)
 
 The default snmp configuration does not suit our purpose. Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version.
 * Edit your new snmpd.conf to reflect the following contents (these should be the only four lines in the file)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a25def57-8960-4467-958a-9bc9f568bc89)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d5a5e657-cc68-4ffb-ac6a-50f58b4c22bf)
+
+**:w to write and :wq to write and quit**
 
 
 
