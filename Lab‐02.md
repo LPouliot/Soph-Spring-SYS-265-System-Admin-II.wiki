@@ -223,11 +223,32 @@ By now you should be remotely managing your Linux systems from MGMT01 via PuTTY 
 The default snmp configuration does not suit our purpose. Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version.
 * Edit your new snmpd.conf to reflect the following contents (these should be the only four lines in the file)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a25def57-8960-4467-958a-9bc9f568bc89)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f9486f66-6118-4953-81b4-5a59858d120e)
+
+**Added a space at the top of the file**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d5a5e657-cc68-4ffb-ac6a-50f58b4c22bf)
 
 **:w to write and :wq to write and quit**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/75969009-45b1-4a63-b4c7-2045bedf3b8b)
+
+**enable and start the snmpd service**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2440c8b9-8095-41d6-bc59-b9702eb00900)
+
+**check the status of the snmpd service and debug any errors**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1767a764-87b1-4c99-8ab9-f9db5e88d865)
+
+**allow port 161/udp or the snmp service through the firewall permanently**
+
+**From nmon01, query web01** 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8faad622-4259-4303-8e6b-a8e25a99b44a)
+
+## `Deliverable 2.  Provide the output from the following command run on nmon01.`
+
 
 
 
