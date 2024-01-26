@@ -223,7 +223,15 @@ By now you should be remotely managing your Linux systems from MGMT01 via PuTTY 
 The default snmp configuration does not suit our purpose. Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version.
 * Edit your new snmpd.conf to reflect the following contents (these should be the only four lines in the file)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f9486f66-6118-4953-81b4-5a59858d120e)
+**Make a copy of the file first**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a9df7458-68b2-4054-bf17-859d145de8e3)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/842bd258-e141-4358-a0fe-c913afe6457a)
+
+**Enter the file**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/556a4dc5-3db6-4dcf-8f00-95a162781612)
 
 **Added a space at the top of the file**
 
