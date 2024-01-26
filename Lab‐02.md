@@ -10,6 +10,8 @@ In this lab, we are going to configure SNMP services on fw01, web01 and ad01.  W
 
 ## `Prerequisites`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/023e4558-801e-4566-8952-2ef2bc602a06)
+
 Set up web01: 10.0.5.200/24; web01-Name; does not join AD; everything else
 AD is happy, & DNS Names are resolving
 * Name: web01- lily
@@ -28,12 +30,76 @@ ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/295fc216-9f24-4ee6-b9a6-8e28648560ef)
 
-Edit a connection > edit 
+**Edit a connection > edit > IPv4 Manual > Show**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1fe2bbc1-96a8-4ea3-9323-c0d06c407d66)
 
+**Set a system's Hostname**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6a94ef1c-024b-41e3-b4e2-dc9c2b3fe7d3)
+
+**Okay > quit > clear > systemctl restart network **
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/00a5048e-7425-42a2-9a1c-46f438e37c3e)
+
+**Changing the password for the account that is currently there**
+* User - root
+* Pass - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8ba4b812-4736-4d52-a60d-2b10e6c47e79)
 
 ## `Configure fw01's SNMP Service`
 
+[About SNMP](https://docs.netgate.com/pfsense/en/latest/services/snmp.html)
+
 Figure out how to `enable` SNMP services on pfSense.  Fill out the SNMP Daemon settings, and pay attention to the community string.  Make sure to Bind SNMP to the LAN interface. Use your name for the System Contact. 
+
+**NEW PASS**
+* User - Admin
+* Pass - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f7821b9-c9a6-43a5-a588-ec9a479dfef3)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/db2caba4-842b-4f83-a4fd-0a3f72d96a9c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/675b84fb-d83b-4fe3-bc50-e22d85f5ce38)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/dfb93661-89d2-4ae4-befc-4ea8611dd6ce)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c1690473-49a8-4f05-8b57-fac14fb3f59d)
+
+**Figure out how to restart the SNMP service**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/27393ac4-effc-4db4-8912-18d1a25a7974)
+
+***
+
+## `Configure nmon01`
+
+You should have a newly provisioned CentOS7 Linux server called nmon01
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8f893bb4-013f-4700-8174-eb1189a1524a)
+
+10.0.5.11/24, DNS’s IP, add domain to the search suffix in network, hostnamed, nmon01-yourname, records, sudo named user, disable root SSH, and manage with your sudo account via PuTTY or Powershell/SSH from mgmt01 (FYI: last reminder)
+* Addr - 10.0.5.11/24
+* nmon01-lily
+* Gateway: 10.0.5.2
+* DNS Server: 10.0.5.5
+* lily.local
+* Add a sudo-named user
+* Disable root SSH
+* Manage with sudo account via PuTTy or Powersheell/SSH from `mgmt01-lily`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/94eee06a-d9f3-42a9-8feb-0058067a597e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c82c69fd-c464-45a2-8969-cf3a732f024d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/98346922-6d63-4251-95a1-d25df7096064)
+
+**Edit a connection > edit > IPv4 Manual > Show**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/eb78f64a-047e-47d3-b814-6425b4bbfc0b)
+
+
 
 
