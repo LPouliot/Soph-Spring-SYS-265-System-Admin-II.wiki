@@ -157,3 +157,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3830c855-f6ce-4ab2-9944-3eb22657632f)
+
+
+
