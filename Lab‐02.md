@@ -20,6 +20,8 @@ AD is happy, & DNS Names are resolving
 * DNS Server: 10.0.5.5
 * lily.local
 
+[Help from an old lab number 3](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
+
 ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/df10f812-1913-4be0-ba8a-4f6b2d0fca83)
@@ -89,6 +91,9 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 * Add a sudo-named user
 * Disable root SSH
 * Manage with sudo account via PuTTy or Powersheell/SSH from `mgmt01-lily`
+
+[Help from an old lab number 3](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
+[Help from an old lab number 4](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_04#sys255-lab04--dhcp)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/94eee06a-d9f3-42a9-8feb-0058067a597e)
 
