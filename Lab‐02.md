@@ -100,6 +100,36 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/eb78f64a-047e-47d3-b814-6425b4bbfc0b)
 
+**Okay > Back > Set System Hostname**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/120894a1-161a-4c78-824f-0bfc32bd1f07)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7d6b035e-bb88-45ed-8dc0-09445de9f00a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ca0e0f30-26d5-44c3-8772-9fabb3520a6c)
+
+**Adding a User**
+* User - lily
+* Pass - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7bc3e62-9777-4231-8597-4d65d2869f97)
+
+**Add a named user who is a member of the “wheel” group (Linux’s local admin group on Centos). **
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0d78a725-6ed8-4248-8de1-85c8555a678c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f0ed309-940e-4cd4-aff8-3e9e73d2a158)
+
+**Add to the DNS Server**
+* Both Foward and Reverse Lookup Zones
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b35cdbc0-4483-49a3-b3e5-209e510ff794)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0f68bc8c-d055-4a95-a179-ea7d450bc726)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a48a75f-9e11-4d19-a1dc-9cfeab839a19)
+
+
 
 
 
