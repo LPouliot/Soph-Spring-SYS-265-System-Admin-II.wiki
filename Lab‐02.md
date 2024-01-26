@@ -141,8 +141,18 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e75b9676-f814-428e-b6a3-26d0330d40f1)
 
+**Disable Root SSH**
+* [Lab 8 from old notes helped here](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
+* Disable remote root ssh access within the PermitRootLogin no flag in /etc/ssh/sshd_config file.
+* Use the command vi /etc/ssh/sshd_config
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f8716a2-09ec-4204-b0f2-ae35553338b7)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3f6fe2dd-50ca-441e-9091-a9e69a25539c)
+
+**:w to write and :wq to write and quit**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3e22c9d-8dd8-4d64-b74d-ee8d59856254)
 
 
 
