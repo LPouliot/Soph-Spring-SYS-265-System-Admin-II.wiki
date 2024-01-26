@@ -114,7 +114,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7bc3e62-9777-4231-8597-4d65d2869f97)
 
-**Add a named user who is a member of the “wheel” group (Linux’s local admin group on Centos). **
+**Add a named user who is a member of the “wheel” group (Linux’s local admin group on Centos).**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0d78a725-6ed8-4248-8de1-85c8555a678c)
 
