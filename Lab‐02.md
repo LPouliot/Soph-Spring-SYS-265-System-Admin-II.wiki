@@ -142,6 +142,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e75b9676-f814-428e-b6a3-26d0330d40f1)
 
 **Disable Root SSH**
+* ON THE NMON01 VM
 * [Lab 8 from old notes helped here](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
 * Disable remote root ssh access within the PermitRootLogin no flag in /etc/ssh/sshd_config file.
 * Use the command vi /etc/ssh/sshd_config
@@ -155,7 +156,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3e22c9d-8dd8-4d64-b74d-ee8d59856254)
 
 
-
+**Downloading PuTTy onto the Mgmt01-lily VM**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3830c855-f6ce-4ab2-9944-3eb22657632f)
 
