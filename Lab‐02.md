@@ -50,6 +50,18 @@ ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8ba4b812-4736-4d52-a60d-2b10e6c47e79)
 
+**Adding a User**
+* User - lily
+* Pass - Gu!nea(ove22
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7bc3e62-9777-4231-8597-4d65d2869f97)
+
+**Add a named user who is a member of the “wheel” group (Linux’s local admin group on Centos).**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0d78a725-6ed8-4248-8de1-85c8555a678c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f0ed309-940e-4cd4-aff8-3e9e73d2a158)
+
 **Disable Root SSH**
 * [Lab 8 from old notes helped here](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
 * Disable remote root ssh access within the PermitRootLogin no flag in /etc/ssh/sshd_config file.
