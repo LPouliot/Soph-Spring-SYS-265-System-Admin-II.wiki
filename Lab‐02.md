@@ -231,29 +231,38 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 
 **Enter the file**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/556a4dc5-3db6-4dcf-8f00-95a162781612)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3bdfcc4-2d62-44c3-80a4-385997d4b290)
 
-**Added a space at the top of the file**
+**It is TOO BIG, so I removed it**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d5a5e657-cc68-4ffb-ac6a-50f58b4c22bf)
+**And then made a new one under the name name**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/172a9578-0939-4cc4-bc62-f12320d1e6a7)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cdb9e9f1-f1c9-4166-bd03-26f574ccd70b)
 
 **:w to write and :wq to write and quit**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/75969009-45b1-4a63-b4c7-2045bedf3b8b)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51a486f3-df5b-439f-be51-bd24d6dafd6d)
 
 **enable and start the snmpd service**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2440c8b9-8095-41d6-bc59-b9702eb00900)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/dc9518c5-e296-409b-bfff-87e1745decc1)
 
 **check the status of the snmpd service and debug any errors**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1767a764-87b1-4c99-8ab9-f9db5e88d865)
 
 **allow port 161/udp or the snmp service through the firewall permanently**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3adbbe04-26f4-4348-9f11-2487b6b48639)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0e324a01-3e5e-46ad-a39f-68e7c2c5003c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e0e70955-9eeb-46c1-a6a9-3d9cab8da9ce)
+
 **From nmon01, query web01** 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8faad622-4259-4303-8e6b-a8e25a99b44a)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/954c3d54-1254-4e2a-8e21-b12a866192dd)
 
 ## `Deliverable 2.  Provide the output from the following command run on nmon01.`
 
