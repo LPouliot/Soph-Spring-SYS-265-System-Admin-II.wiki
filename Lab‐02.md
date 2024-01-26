@@ -40,7 +40,7 @@ ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6a94ef1c-024b-41e3-b4e2-dc9c2b3fe7d3)
 
-**Okay > quit > clear > systemctl restart network **
+**Okay > quit > clear > systemctl restart network**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/00a5048e-7425-42a2-9a1c-46f438e37c3e)
 
@@ -93,6 +93,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 * Manage with sudo account via PuTTy or Powersheell/SSH from `mgmt01-lily`
 
 [Help from an old lab number 3](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
+
 [Help from an old lab number 4](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_04#sys255-lab04--dhcp)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/94eee06a-d9f3-42a9-8feb-0058067a597e)
@@ -133,6 +134,14 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0f68bc8c-d055-4a95-a179-ea7d450bc726)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a48a75f-9e11-4d19-a1dc-9cfeab839a19)
+
+**SSH from MGMT01-lily**
+* Disable IE Enhanced Security Configuration
+* Note: Powershell SSH is somewhat newer, and you may experience occasional keyboard issues. If this is the case, move to PuTTY. To pull down PuTTY from the internet, you will want to disable IE Enhanced Security Configuration on Server Manager.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e75b9676-f814-428e-b6a3-26d0330d40f1)
+
+
 
 
 
