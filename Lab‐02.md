@@ -160,5 +160,39 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3830c855-f6ce-4ab2-9944-3eb22657632f)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3cb539e3-5c01-4ca1-8d2f-e8deee022385)
+
+
+**Use PuTTy to access nmnon01-lily**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/12615df3-bce4-45e6-8c81-b8577a66d771)
+
+
+## `Install and test SNMP Client on nmon01`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1de9418d-c19d-45b4-9835-b998db191f6c)
+
+
+## `Deliverable 1.  Take a screenshot of the output that shows some of the SNMP values from fw01 (note the nslookup to make sure of the hostname).  The output should look similar to this:`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/45f168ab-15ed-4910-991f-04bd5594cb1b)
+
+
+## `Install SNMPD (a SNMP Server) on web01`
+
+By now you should be remotely managing your Linux systems from MGMT01 via PuTTY or Powershell/SSH and a named sudo account.
+
+Go to web01-lily VIA Putty
+
+
+
+The default snmp configuration does not suit our purpose. Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version.
+* Edit your new snmpd.conf to reflect the following contents (these should be the only four lines in the file)
+
+
+
+
+
+
 
 
