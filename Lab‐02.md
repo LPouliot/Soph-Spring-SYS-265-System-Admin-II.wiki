@@ -50,6 +50,26 @@ ADDING TO LAN
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8ba4b812-4736-4d52-a60d-2b10e6c47e79)
 
+**Disable Root SSH**
+* [Lab 8 from old notes helped here](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
+* Disable remote root ssh access within the PermitRootLogin no flag in /etc/ssh/sshd_config file.
+* Use the command vi /etc/ssh/sshd_config
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f8716a2-09ec-4204-b0f2-ae35553338b7)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3f6fe2dd-50ca-441e-9091-a9e69a25539c)
+
+**:w to write and :wq to write and quit**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3e22c9d-8dd8-4d64-b74d-ee8d59856254)
+
+**Added to the DNS Server with both forward and reverse lookup zones**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8d805eeb-cb0e-466e-97ea-020818b94e1f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a98aa86a-dc92-4965-8491-aef10e8f097f)
+
+
 ## `Configure fw01's SNMP Service`
 
 [About SNMP](https://docs.netgate.com/pfsense/en/latest/services/snmp.html)
@@ -182,7 +202,28 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 By now you should be remotely managing your Linux systems from MGMT01 via PuTTY or Powershell/SSH and a named sudo account.
 
-Go to web01-lily VIA Putty
+**Go to web01-lily VIA Putty**
+
+**Disable Root SSH**
+* [Lab 8 from old notes helped here](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
+* Disable remote root ssh access within the PermitRootLogin no flag in /etc/ssh/sshd_config file.
+* Use the command vi /etc/ssh/sshd_config
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f8716a2-09ec-4204-b0f2-ae35553338b7)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3f6fe2dd-50ca-441e-9091-a9e69a25539c)
+
+**:w to write and :wq to write and quit**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3e22c9d-8dd8-4d64-b74d-ee8d59856254)
+
+**Added to the DNS Server with both forward and reverse lookup zones**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8d805eeb-cb0e-466e-97ea-020818b94e1f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a98aa86a-dc92-4965-8491-aef10e8f097f)
+
+
 
 
 
