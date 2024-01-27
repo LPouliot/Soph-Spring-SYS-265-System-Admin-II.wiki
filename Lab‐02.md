@@ -267,6 +267,8 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 ## `Deliverable 2.  Provide the output from the following command run on nmon01.`
 
 
+## `Install SNMP Service on AD01`
+## `Figure out how to install the SNMP Service Feature on AD01 using Server Manager on MGMT`
 
 
 
