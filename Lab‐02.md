@@ -268,10 +268,94 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 
 
 ## `Install SNMP Service on AD01`
-## `Figure out how to install the SNMP Service Feature on AD01 using Server Manager on MGMT`
+### `Figure out how to install the SNMP Service Feature on AD01 using Server Manager on MGMT`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/34377c78-a1ca-483a-8eea-e3dcc08ea7d1)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e532137f-8609-4e85-ad47-debc0aeabe2f)
+
+**Make sure that the server selection is ad01-lily.lily.local and nothing is changing other than one thing in Features. Then Install it!**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6ffa2740-f70c-4f52-9e2b-f074d07da979)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/fa3f4062-329f-4873-a487-ddbe12d65ce8)
+
+## `Install SNMP Tools on MGMT01`
+### `Figure out how to install the SNMP-Tools Remote Administration Feature on MGM01`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b112883b-9191-49ec-a786-cba8933f5e97)
+
+**Make sure that the server selection is mgmt01-lily.lily.local and nothing is changing other than one thing in Features. Then Install it!**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f6597384-4ab7-4ce7-883d-ddf2a56fbf2d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/05784dbf-3be7-4cc0-924e-7d459e864ff6)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4e72de1a-2961-4e41-8c42-fee1971692fc)
 
 
+## `Enable Remote Management on AD01`
 
+**Remote Computer Management does not work immediately for our remote AD01 Server due to firewall restrictions as seen in the error message.**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0bc0f1e9-3025-474d-987e-4a892bb6d973)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/98ddac45-bb0d-4d8c-b1ea-6a45e1e8dfc5)
+
+**We will fix this by invoking a remote PowerShell session with AD01 from mgmt01.  Figure out how to do that.**
+
+**Change the firewall rules by enabling the "Remote Event Log Management" Firewall group.**
+* the admin user on ad01-lily is lily\administrator
+* I had help finding the command to access ad01-lily from PowerShell from Savannah Ciak, along with this website [here](https://learn.microsoft.com/en-us/powershell/scripting/learn/remoting/running-remote-commands?view=powershell-7.4)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/72d28947-630e-436a-870e-c8bd86ae0a4c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/01352154-0f82-4121-952a-37d196de6fae)
+
+**Now try entering Computer Management again**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ca713055-946a-4296-9017-a6067069726c)
+
+
+## `SNMP Service Security Properties on AD01`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6353b993-5528-4764-bbe9-930390e3a9a4)
+
+**Hit Apply and OK**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ee63ddea-7b7e-430d-a929-fb393bdc628f)
+
+**Adjust the SNMP service properties on AD01 to add the SYS265 community string and limit queries to those from nmon01.**
+ 
+**Restart the SNMP Service on ad01**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a4e31455-9e28-4b20-9063-839ecf1f793f)
+
+## `Query AD01 from nmon01`
+
+**From nmon01, find out how much snmp information is available.  In this case, 11843 lines were returned from the SNMP query to ad01.**
+
+( Do I need to figure this out? Leaving this here for now ) 
+
+
+## `Deliverable 3.  Provide the output of the SNMP system values on ad01 with the following command`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4bc76bca-dd81-4804-aa38-bf95cdfb1d43)
+
+
+## `Capturing snmp packets nmon01->web01`
+
+**On web01, run [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) listening to your primary interface, port 161 (udp/tcp), capturing 10 packets and dumping the packets in [ASCII](https://en.wikipedia.org/wiki/ASCII) format.**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d61554a1-7d39-48d8-a7e0-ab6aa90f1dbd)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5570ab20-dc61-42f3-be38-11d2955752e4)
+
+**On nmon-01, run your previous system query against web01.**
+* Use the ssh command to connect to the web01-lily
+
+
+## `Deliverable 4.  Provide a screenshot from the tcpdump session on web01 that shows the clear text community string.  Remember, anyone in a position to grab packets between nmon01 and the target can see this string.`
 
 
 
