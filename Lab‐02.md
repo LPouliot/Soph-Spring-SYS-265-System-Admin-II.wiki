@@ -354,6 +354,9 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 **On nmon-01, run your previous system query against web01.**
 * Use the ssh command to connect to the web01-lily
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc8f2fe6-ad2b-4c47-b8a4-5097add508ba)
+
+
 
 ## `Deliverable 4.  Provide a screenshot from the tcpdump session on web01 that shows the clear text community string.  Remember, anyone in a position to grab packets between nmon01 and the target can see this string.`
 
