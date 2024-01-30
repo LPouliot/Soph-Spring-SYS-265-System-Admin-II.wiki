@@ -261,16 +261,15 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e0e70955-9eeb-46c1-a6a9-3d9cab8da9ce)
 
-**allow port 162/udp or the snmp service through the firewall permanently**
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d2fcfb99-85a6-4664-b0bc-7744ba696ffb)
-
 **From nmon01, query web01** 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c865a180-3452-408a-87d7-0bdf505e004e)
 
 ## `Deliverable 2.  Provide the output from the following command run on nmon01.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d4adcb14-6562-419f-b81b-b131ce580ef9)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8f5a96a0-db97-46f1-b90c-8d99a722e9e6)
 
 
 ## `Install SNMP Service on AD01`
