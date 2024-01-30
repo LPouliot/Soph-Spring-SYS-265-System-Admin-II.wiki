@@ -356,11 +356,11 @@ The default snmp configuration does not suit our purpose. Make a backup copy of 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5570ab20-dc61-42f3-be38-11d2955752e4)
 
 **On nmon-01, run your previous system query against web01.**
-* Use the ssh command to connect to the web01-lily
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc8f2fe6-ad2b-4c47-b8a4-5097add508ba)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7d565a6f-cd59-4264-bc8b-d34491b609b1)
 
 ## `Deliverable 4.  Provide a screenshot from the tcpdump session on web01 that shows the clear text community string.  Remember, anyone in a position to grab packets between nmon01 and the target can see this string.`
 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b15f5a51-f539-4eb3-a23f-b4da881d8dcf)
 
