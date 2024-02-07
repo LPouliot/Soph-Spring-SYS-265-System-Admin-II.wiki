@@ -8,7 +8,7 @@
 
 ***
 
-## Week 2: Network Management
+## Week 2: Network Management (Lab & Start of Project)
 
 > [Overview](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Overview%E2%80%9002)
 >
@@ -18,7 +18,7 @@
 
 ***
 
-## Week 3: Network Management pt.2
+## Week 3: Network Management (Mainly Project)
 
 > [Overview](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Overview%E2%80%9003)
 >
