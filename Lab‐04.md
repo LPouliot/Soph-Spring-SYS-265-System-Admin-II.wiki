@@ -30,8 +30,7 @@
 ### Note: Ubuntu has different groups for admins than CentOS. `(Hint: use the id command as champuser to figure out what groups your named admin should be in)`
 
 
-### `Deliverable 1.`  
-### Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
+### `Deliverable 1.` Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
 
 
 ***
@@ -44,16 +43,14 @@
 ### `Deliverable 2.` Confirm the Docker Service is running and provide a screenshot similar to the one below:
 
 
-### `Deliverable 3.`  
-### Confirm that your sudo user can access and print out version information using a screenshot similar to the one below
+### `Deliverable 3.` Confirm that your sudo user can access and print out version information using a screenshot similar to the one below
 
 
 ***
 
 ## `Docker Hello-World`
 
-### `Deliverable 4.`  
-### After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened? 
+### `Deliverable 4.` After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened? 
 
 
 ***
@@ -63,8 +60,7 @@
 ### Complete Step 1 in the following [instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) to install docker-compose.
 
 
-### `Deliverable 5.`  
-### Provide a screenshot similar to the one below that shows the docker-compose version.
+### `Deliverable 5.` Provide a screenshot similar to the one below that shows the docker-compose version.
 
 
 ***
@@ -73,8 +69,7 @@
 
 ### The following command pulls down an Arch Linux based [docker image](https://hub.docker.com/_/archlinux), invokes it in a container, and runs /bin/echo "HELLO SYS265 SNOWY DAYS '' before deleting the container.
 
-### `Deliverable 6.` 
-### Provide a screenshot similar to the one below showing your "Hello Message":
+### `Deliverable 6.` Provide a screenshot similar to the one below showing your "Hello Message":
 
 
 ### You can list the downloaded images on docker01 via the following command.
@@ -91,8 +86,7 @@
 4. Print out the kernel being used by the Ubuntu container.
 
 
-### `Deliverable 7.`  
-### Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
+### `Deliverable 7.` Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
 
 
 *** 
@@ -102,8 +96,7 @@
 ### The following command will pull down the image, application and dependencies associated with a simple python web application.
 
 
-### `Deliverable 8.`  
-### Research the docker run command.  What does the -d and -P mean?
+### `Deliverable 8.` Research the docker run command.  What does the -d and -P mean?
 
 ***
 
@@ -118,8 +111,7 @@
 ### Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
 
 
-### `Deliverable 9.`  
-### Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
+### `Deliverable 9.` Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
 
 ### Stop the testapp.
@@ -135,8 +127,7 @@
 ### Tip: 💣Typing a docker-compose.yml file by hand can be an exercise in frustration if this is the first time you've done it.  The yml markup parsing is strictly enforced by docker-compose and is very easy to get wrong.  Absolutely never use a tab.  Figure out how you can copy paste into a file.
 
 
-### `Deliverable 10.`  
-### Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
+### `Deliverable 10.` Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
 
 
 
