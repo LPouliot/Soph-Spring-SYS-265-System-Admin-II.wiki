@@ -93,3 +93,53 @@
 
 ## `Deliverable 7.`  
 ### Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
+
+
+*** 
+
+## Docker Web Application
+
+### The following command will pull down the image, application and dependencies associated with a simple python web application.
+
+
+## `Deliverable 8.`  
+### Research the docker run command.  What does the -d and -P mean?
+
+***
+
+## Docker Networking
+
+### Take a look at your output, you should have a data element that looks similar to the one highlighted below, but likely not the same.
+
+
+### We will call this “PortX” since we are rather creative. 
+
+
+### Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
+
+
+## `Deliverable 9.`  
+### Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
+
+
+### Stop the testapp.
+
+***
+
+## Dockerized Wordpress
+
+### In this example, we will use a docker compose file (docker-compose.yml) to identify the attributes of a wordpress installation to include the operating system, software and database dependencies. We will use docker-compose (as opposed to docker run) to bring up the container.
+
+### Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) to create and configure a new wordpress image.Tip: There are plenty of related sites to achieve this.
+
+### Tip: 💣Typing a docker-compose.yml file by hand can be an exercise in frustration if this is the first time you've done it.  The yml markup parsing is strictly enforced by docker-compose and is very easy to get wrong.  Absolutely never use a tab.  Figure out how you can copy paste into a file.
+
+
+## `Deliverable 10.`  
+### Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
+
+
+
+
+
+
