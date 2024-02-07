@@ -28,7 +28,7 @@ https://drive.google.com/drive/folders/1HEpp15xS25kbbtW9NvyK4iu_fFKG3hSo
 
 ### **A Docker container is an open source software development platform. Its main benefit is to package applications in containers, allowing them to be portable to any system running a Linux or Windows operating system (OS). A Windows machine can run Linux containers by using a virtual machine (VM).**
 
-[[Containers, docker, oh my! An intro to docker for sysadmins (https://www.reddit.com/r/sysadmin/comments/mwe43u/containers_docker_oh_my_an_intro_to_docker_for/)
+[Containers, docker, oh my! An intro to docker for sysadmins](https://www.reddit.com/r/sysadmin/comments/mwe43u/containers_docker_oh_my_an_intro_to_docker_for/)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7918f897-8871-401e-9eb9-23cae40fafb8)
 
