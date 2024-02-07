@@ -27,7 +27,7 @@
 * named sudo user, 
 * disable remote root SSH
 
-### Note: Ubuntu has different groups for admins than CentOS. (Hint: use the id command as champuser to figure out what groups your named admin should be in)
+### Note: Ubuntu has different groups for admins than CentOS. `(Hint: use the id command as champuser to figure out what groups your named admin should be in)`
 
 
 
