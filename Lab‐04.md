@@ -41,8 +41,7 @@
 ### Follow the instructions for steps 1-3 on [Digitalocean.com Community - How To Install and Use Docker on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
 
-### `Deliverable 2.`  
-### Confirm the Docker Service is running and provide a screenshot similar to the one below:
+### `Deliverable 2.` Confirm the Docker Service is running and provide a screenshot similar to the one below:
 
 
 ### `Deliverable 3.`  
