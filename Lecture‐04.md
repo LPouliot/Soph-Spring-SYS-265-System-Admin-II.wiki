@@ -26,8 +26,6 @@ https://drive.google.com/drive/folders/1HEpp15xS25kbbtW9NvyK4iu_fFKG3hSo
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7918f897-8871-401e-9eb9-23cae40fafb8)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/989b7719-2e63-44d0-a21c-a190e853af3e)
-
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/567e4bd0-6dff-48f8-a83b-d84110037e9d)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b05c6cd4-3374-4b2b-94be-2bcc271b99a5)
