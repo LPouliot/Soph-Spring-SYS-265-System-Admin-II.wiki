@@ -22,7 +22,7 @@
 
 > [Overview](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Overview%E2%80%9003)
 >
-> [Project]
+> [Project](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/1%E2%80%90Project)
 
 ***
 
