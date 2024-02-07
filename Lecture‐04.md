@@ -14,6 +14,8 @@ https://drive.google.com/drive/folders/1HEpp15xS25kbbtW9NvyK4iu_fFKG3hSo
 
 ### **Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications.**
 
+### **A VM lets you run a virtual machine on any hardware. Docker lets you run an application on any operating system. It uses isolated user-space instances known as containers. Docker containers have their own file system, dependency structure, processes, and network capabilities.**
+
 * [Docker](https://www.techtarget.com/searchitoperations/definition/Docker)
 
 ### **The kernel is a core component of an operating system and serves as the main interface between the computer's physical hardware and the processes running on it.**
@@ -23,6 +25,10 @@ https://drive.google.com/drive/folders/1HEpp15xS25kbbtW9NvyK4iu_fFKG3hSo
 [BSD Jails](https://docs.freebsd.org/en/books/handbook/jails/)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1955e5dc-9792-48a4-8bc3-0f93a398e5d9)
+
+### **A Docker container is an open source software development platform. Its main benefit is to package applications in containers, allowing them to be portable to any system running a Linux or Windows operating system (OS). A Windows machine can run Linux containers by using a virtual machine (VM).**
+
+[[Containers, docker, oh my! An intro to docker for sysadmins (https://www.reddit.com/r/sysadmin/comments/mwe43u/containers_docker_oh_my_an_intro_to_docker_for/)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7918f897-8871-401e-9eb9-23cae40fafb8)
 
