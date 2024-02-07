@@ -5,7 +5,8 @@
 ## Lectures
 
 [ContainersLinks to an external site.](https://docs.google.com/presentation/d/1xQEif62aqHlBDH8FjEvpV_kyBVlq05I961bSbeqFH2Q/edit#slide=id.p4)
-Labs
+
+## Labs
 
 [Docker](https://champlain.instructure.com/courses/2216682/assignments/32633114)
 
