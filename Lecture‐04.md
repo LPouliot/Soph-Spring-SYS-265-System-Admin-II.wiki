@@ -1,1 +1,25 @@
-w
+# Containerization
+
+## From Drive 
+
+https://drive.google.com/drive/folders/1HEpp15xS25kbbtW9NvyK4iu_fFKG3hSo 
+
+## Downloadable PDF
+
+[Copy of Containers.pdf](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/files/14199826/Copy.of.Containers.pdf)
+
+## Screenshots 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c1e47144-cbb4-4a5c-a49f-2f3134f3ddb2)
+
+[BSD Jails](https://docs.freebsd.org/en/books/handbook/jails/)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1955e5dc-9792-48a4-8bc3-0f93a398e5d9)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7918f897-8871-401e-9eb9-23cae40fafb8)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/567e4bd0-6dff-48f8-a83b-d84110037e9d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b05c6cd4-3374-4b2b-94be-2bcc271b99a5)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3a594ae6-afd2-44ce-a01e-7078c1712aaf)
