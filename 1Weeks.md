@@ -30,7 +30,7 @@
 
 > [Overview]()
 >
-> [Lecture]()
+> [Lecture](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lecture%E2%80%9004)
 >
 > [Lab]()
 
