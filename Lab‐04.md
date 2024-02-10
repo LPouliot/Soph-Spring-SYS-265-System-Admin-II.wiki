@@ -241,6 +241,8 @@
 
 ### `Deliverable 4.` After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened? 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bb3651a8-00b9-4f1a-b36d-7f19a62ed148)
+
 
 ***
 
@@ -248,8 +250,27 @@
 
 ### Complete Step 1 in the following [instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) to install docker-compose.
 
+### [Step 1 — Installing Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-1-installing-docker-compose)
+
+* The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/940436cf-dcb0-4bdb-8be3-45fe37ac44fa)
+
+* Set the correct permissions so that the docker-compose command is executable
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/823f73f7-b77e-408f-8748-0d80cfc5bd73)
+
+* To verify that the installation was successful
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ce59666f-5383-4d6d-93a2-6bf915efdab9)
+
+* Docker Compose is now successfully installed on your system.
 
 ### `Deliverable 5.` Provide a screenshot similar to the one below that shows the docker-compose version.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2e6f291c-1330-4bff-80ef-75f47a2352a8)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebddb06f-7285-4ba4-99df-2d5ac0338d2d)
 
 
 ***
