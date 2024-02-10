@@ -365,6 +365,8 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340e8176-66db-43d1-aad8-76f5d4b2bac2)
 
+### More resources found here
+* [docker run (docker container run)](https://docs.docker.com/engine/reference/commandline/container_run/)
 
 ### `Deliverable 9.` Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
