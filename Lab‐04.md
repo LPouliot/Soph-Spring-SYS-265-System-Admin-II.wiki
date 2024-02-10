@@ -337,6 +337,19 @@
 
 ### Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
 
+### Some commands to try and help and find the port number
+* `docker ps` - lists containers
+* `docker images` - list the images downloaded on docker
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/16c4f94f-579f-467e-9c78-f8a9bcde140f)
+
+
+
+### Adding new ports through the firewall in PuTTy
+
+
+
+
 
 ### `Deliverable 9.` Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
 
