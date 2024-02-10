@@ -343,12 +343,27 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/16c4f94f-579f-467e-9c78-f8a9bcde140f)
 
+### I'm going to try port 80 
+* command docker ps was used here
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/171c425c-a15e-469e-80a9-675480bafd3d)
 
 
 ### Adding new ports through the firewall in PuTTy
 
+* [Helpful resource](https://askubuntu.com/questions/1259860/on-ubuntu-20-04-how-do-you-open-a-port-in-the-firewall)
+*  use the `ufw enable` command to open ufw since it is disables
+* run sudo `ufw allow` to allow the new port 
+* `sudo ufw status` to check the status of the new port
+* `sudo ufw reload` to reload the ufw
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7d629891-deda-49f9-a97e-fb6ba4cc7971)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6daa91cd-b3ea-4dca-906f-12e033e9711e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f966b840-4da9-4c42-9e2f-cdad0747e068)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340e8176-66db-43d1-aad8-76f5d4b2bac2)
 
 
 ### `Deliverable 9.` Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
