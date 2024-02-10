@@ -100,9 +100,26 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1884c102-f029-4615-a83d-33cbcef3e095)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/089005de-2ca1-4931-a46d-8bf00886c8e0)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/339ef23c-72da-4d2f-ac8b-268320b2febe)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/219f65a2-3049-4035-841f-cbd3b8a706c2)
+
+
+### Adding docker VM to the DNS 
+* Both forward and reverse lookup zones
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7fe109a2-f208-4493-90e1-ac25a72943b5)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ecee25c7-7776-446f-a121-e24e6e018d8d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/48e4114d-015e-4209-a3b2-63cff73f5f62)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e9ae689b-a311-4027-89d1-89b29054c08c)
 
 ### `Deliverable 1.` Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
+
 
 
 ***
