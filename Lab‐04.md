@@ -6,6 +6,12 @@
 
 # `Lab | Containerization with Docker`
 
+## Don't forget to add the VM to WAN and set a Snapshot!
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ff1fab10-b9ca-41d2-b088-15ad1944fe67)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ac81a47d-1783-43fa-9b15-bd9dbb121efe)
+
 ## `New VM: docker01`
 
 * IP Address: 10.0.5.12
