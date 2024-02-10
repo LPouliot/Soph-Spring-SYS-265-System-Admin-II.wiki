@@ -26,6 +26,27 @@
 * manually update the hostname
 * the hosts file
 
+### The password to first get in is:
+* user - champuser
+* pass - Ch@mpl@1n!22
+
+### The resource I used here was Miranda Pagarelski's Github If I was unsure what to do. It can be found [here](https://github.com/mirpag/Tech_Journal/wiki/Docker#configure-static-ip-address)
+
+### Change your directory to /etc/netplan
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c1ab7c14-2db5-484a-9072-d23c217180fd)
+
+### Edit the file 00-installer-config.yaml using vi
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/76276667-bd0b-4582-bce4-1cf5abaab794)
+
+### This adds the IP address, default gateway, and DNS server
+* Note: DHCP is a Client/Server protocol which allows network hosts to automatically receive an IP address allocation from a DHCP Server. We want to make our own so set it as false 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/227517c0-4cb7-4f12-8585-0fe1542e129e)
+
+
+
 ### Things to do as well just via Ubuntu and not CentOS:
 * Network system, 
 * DNS records, hostname, 
