@@ -90,6 +90,18 @@
 
 ### Stay in the new lily account
 
+### Update cloud.cfg to save the new hostname
+* Open the cloud.cfg file for editing
+* * `sudo vi /etc/cloud/cloud.cfg`
+* Set prserve_hostname to true 
+* Save the file 
+* reboot the system using `sudo reboot`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/dca39465-c2fd-4e2d-820f-4f24f819c718)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ec11dfbc-18b8-4291-92e3-32519f2a3b86)
+
+
 ### Disable the SSH root login
 * [Resorce here](https://www.ionos.com/help/server-cloud-infrastructure/getting-started/important-security-information-for-your-server/deactivating-the-ssh-root-login/)
 * Open the SSH configuration file sshd_config with vi: 
@@ -120,6 +132,7 @@
 
 ### `Deliverable 1.` Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a3280786-13b7-40a4-988f-6a21e735630a)
 
 
 ***
@@ -128,11 +141,98 @@
 
 ### Follow the instructions for steps 1-3 on [Digitalocean.com Community - How To Install and Use Docker on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
+### [Step 1 — Installing Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04#step-1-installing-docker)
+
+* Update your existing list of packages
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/48331552-7ca2-4787-880e-870ca9a2ab57)
+
+
+* Install a few prerequisite packages which let apt use packages over HTTPS
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5ec3ca05-8b40-4dce-a07a-4200db797c26)
+
+
+* Add the GPG key for the official Docker repository to your system
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/fb7b4365-2505-4fb8-8c92-616f305842d0)
+
+
+* Add the Docker repository to APT sources. This will also update our package database with the Docker packages from the newly added repo
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d8ca90cf-b4e5-4101-93c1-73882f714c42)
+
+* Make sure you are about to install from the Docker repo instead of the default Ubuntu repo
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0db25e23-def9-477b-8601-2a289c072a16)
+
+* You’ll see output like this, although the version number for Docker may be different. Notice that docker-ce is not installed, but the candidate for installation is from the Docker repository for Ubuntu 20.04 (focal)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/676ebec1-b4c0-46d3-8590-e69a72f23f67)
+
+* Install Docker
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1bb73228-0946-441a-bc00-f38d6033e8dc)
+
+
+* Docker should now be installed, the daemon started, and the process enabled to start on boot. Check that it’s running
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ecf27dea-c02f-4d07-989f-bb2c8c99de06)
+
+
+* The output should be similar to the following, showing that the service is active and running. Installing Docker now gives you not just the Docker service (daemon) but also the docker command line utility, or the Docker client.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3e2d4373-dab8-43c7-9a57-a1383d908649)
+
+
+### [Step 2 — Executing the Docker Command Without Sudo (Optional)](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04#step-2-executing-the-docker-command-without-sudo-optional)
+
+* By default, the docker command can only be run the root user or by a user in the docker group, which is automatically created during Docker’s installation process. If you attempt to run the docker command without prefixing it with sudo or without being in the docker group, you’ll get an output like this
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2d82617b-b9b2-4370-9bd5-16950bf98a26)
+
+* If you want to avoid typing sudo whenever you run the docker command, add your username to the docker group
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/217696d8-3581-4aac-a9ec-e9c0ec9297f7)
+
+* To apply the new group membership, log out of the server and back in, or type the following
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c0597742-3e51-4301-9a36-71e503f34588)
+
+* Confirm that your user is now added to the docker group
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a144270-1ae3-4b8b-8c64-cafc3d969fe2)
+
+
+### [Step 3 — Using the Docker Command](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04#step-3-using-the-docker-command)
+
+* Using docker consists of passing it a chain of options and commands followed by arguments. The syntax takes this form
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4fafb3ee-ac0b-428d-a1f3-5647a293d10c)
+
+* To view all available subcommands. VIEW the linked Website to see all the commands 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/303183db-dbbd-4b17-bea2-0a00df446e9c)
+
+* To view the options available to a specific command
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5fd894e4-f412-420d-8f31-9e883b7f2531)
+
+* To view system-wide information about Docker
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/488e3fc5-928d-4fc8-867f-10ffb6b7b4a4)
+
+
 
 ### `Deliverable 2.` Confirm the Docker Service is running and provide a screenshot similar to the one below:
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/01d8780d-bbcb-497c-aff5-b016258d4033)
+
+
 
 ### `Deliverable 3.` Confirm that your sudo user can access and print out version information using a screenshot similar to the one below
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e538cf16-bf2f-4993-b999-a661a99d6996)
 
 
 ***
