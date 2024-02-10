@@ -270,9 +270,6 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2e6f291c-1330-4bff-80ef-75f47a2352a8)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebddb06f-7285-4ba4-99df-2d5ac0338d2d)
-
-
 ***
 
 ## `Hello SYS265`
@@ -281,9 +278,11 @@
 
 ### `Deliverable 6.` Provide a screenshot similar to the one below showing your "Hello Message":
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ebddb06f-7285-4ba4-99df-2d5ac0338d2d)
 
 ### You can list the downloaded images on docker01 via the following command.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d4e4c162-c8d3-4d6a-9dfd-86400fadd661)
 
 ***
 
@@ -295,8 +294,14 @@
 3. Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
 4. Print out the kernel being used by the Ubuntu container.
 
+* The kernel is a core component of an operating system and serves as the main interface between the computer's physical hardware and the processes running on it.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/50c83c9a-0012-4d15-8b96-923cf324de11)
+
 
 ### `Deliverable 7.` Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a25cd2ed-57da-429c-832e-7ef0dd1bfcb0)
 
 
 *** 
@@ -305,14 +310,26 @@
 
 ### The following command will pull down the image, application and dependencies associated with a simple python web application.
 
+### The command was not working so I tried this one, `docker pull training/webapp` to try and pull it. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1df50b29-3a55-4ba4-bdd0-2cd5971c4576)
+
+### What it's supposed to look like 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3b823cae-eff6-46cf-8521-c606e7f98ce7)
 
 ### `Deliverable 8.` Research the docker run command.  What does the -d and -P mean?
+
+* [Resource for docker commands](https://www.mygreatlearning.com/blog/top-essential-docker-commands/)
+* The docker run command is used to run a docker container from images and can run commands inside of them. -d is called "detached" mode, where the container runs in the background and independently of the terminal session. -p is used to map ports between the host and the container.  
 
 ***
 
 ## `Docker Networking`
 
 ### Take a look at your output, you should have a data element that looks similar to the one highlighted below, but likely not the same.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d4000c84-f92a-4dbb-9d89-2f67477ccfb7)
 
 
 ### We will call this “PortX” since we are rather creative. 
