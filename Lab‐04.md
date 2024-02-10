@@ -21,10 +21,19 @@
 ### This may prove more interesting than first expected, since your docker system is running Ubuntu 20.04 cloud server.  
 
 ## You will need to figure out how to use:
-* netplan to configure a static IP address using /etc/neplan/00-installer-config.yaml
-* update cloud.cfg to save the new hostname
+* netplan to configure a static IP address using /etc/neplan/00-installer-config.yaml 
+* update cloud.cfg to save the new hostname 
 * manually update the hostname
-* the hosts file
+* the hosts file 
+
+### Things to do as well just via Ubuntu and not CentOS:
+* Network system, 
+* DNS records, hostname, 
+* domain suffix, 
+* named sudo user, 
+* disable remote root SSH
+
+### Note: Ubuntu has different groups for admins than CentOS. `(Hint: use the id command as champuser to figure out what groups your named admin should be in)`
 
 ### The password to first get in is:
 * user - champuser
@@ -37,24 +46,60 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c1ab7c14-2db5-484a-9072-d23c217180fd)
 
 ### Edit the file 00-installer-config.yaml using vi
+* add sudo or else it will not write 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/76276667-bd0b-4582-bce4-1cf5abaab794)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c5617abc-09b2-4c8d-9b46-17b02758dee1)
 
 ### This adds the IP address, default gateway, and DNS server
 * Note: DHCP is a Client/Server protocol which allows network hosts to automatically receive an IP address allocation from a DHCP Server. We want to make our own so set it as false 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/227517c0-4cb7-4f12-8585-0fe1542e129e)
 
+### To change the hostname, vi into /etc/hostname
+* The `hostname` command displays only the hostname itself.
+* The other command, `hostnamectl`, displays additional information about your computer system.
+* [More information on hostnames](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname)
+* right now it says it's unbuntu, change that to docker01-lily
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/ce6f32b0-d106-44a9-9980-c3f23bcee8b1)
 
-### Things to do as well just via Ubuntu and not CentOS:
-* Network system, 
-* DNS records, hostname, 
-* domain suffix, 
-* named sudo user, 
-* disable remote root SSH
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/243ab60d-0b35-4d35-8fcc-d9a144fd5719)
 
-### Note: Ubuntu has different groups for admins than CentOS. `(Hint: use the id command as champuser to figure out what groups your named admin should be in)`
+## To add a sudo user, `adduser` will be used instead of useradd. This allows a home directory to be established. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/360c6a04-7dca-4163-8f24-425a3f34574a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e23151e4-6cc2-4699-8ce2-039732627f6c)
+
+### check to see what groups they are in with the `id` command
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/de5bdd38-d34d-4fcf-9265-a2a0adc63524)
+
+### For administrator, add the user into the sudo and adm group using the `usermod` command 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b0fe673b-2f10-4c84-9041-5a3a32556a71)
+
+### Adding sudo to lily
+* [Commands found here](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-22-04-quickstart)
+* Use the usermod command to add the user to the sudo group
+* use the `su` command to switch to the new user account
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8e7b72b7-4a84-49c9-a6a7-0ba4bf65ef4d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c8d2f472-2839-4041-8492-f515b924b271)
+
+### Stay in the new lily account
+
+### Disable the SSH root login
+* [Resorce here](https://www.ionos.com/help/server-cloud-infrastructure/getting-started/important-security-information-for-your-server/deactivating-the-ssh-root-login/)
+* Open the SSH configuration file sshd_config with vi: 
+* * `vi /etc/ssh/sshd_config`
+* PermitRootLogin yes replace the word Yes with the word No
+* Save and then reset the service 
+* * `service ssh restart`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1884c102-f029-4615-a83d-33cbcef3e095)
+
 
 
 ### `Deliverable 1.` Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu. 
