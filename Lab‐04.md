@@ -314,9 +314,10 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1df50b29-3a55-4ba4-bdd0-2cd5971c4576)
 
-### What it's supposed to look like 
+### Since I accidentally pulled without specifying -d and -P above, the photo below does not look the same as the lab, although using `docker ps` still allowed me to see the port number used. 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3b823cae-eff6-46cf-8521-c606e7f98ce7)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3dfe94e9-01b8-483f-9e57-0286b7e9b2f5)
+
 
 ### `Deliverable 8.` Research the docker run command.  What does the -d and -P mean?
 
@@ -329,11 +330,9 @@
 
 ### Take a look at your output, you should have a data element that looks similar to the one highlighted below, but likely not the same.
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d4000c84-f92a-4dbb-9d89-2f67477ccfb7)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0404eac1-6d82-4880-a08a-161e3b7835a8)
 
 ### We will call this “PortX” since we are rather creative. 
-
 
 ### Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (49153/tcp in this case) that shows up in docker ps through your firewalld firewall and reload.
 
@@ -343,11 +342,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/16c4f94f-579f-467e-9c78-f8a9bcde140f)
 
-### I'm going to try port 80 
-* command docker ps was used here
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/171c425c-a15e-469e-80a9-675480bafd3d)
-
+### Going to include port 32768 as that was specified 
 
 ### Adding new ports through the firewall in PuTTy
 
@@ -357,13 +352,18 @@
 * `sudo ufw status` to check the status of the new port
 * `sudo ufw reload` to reload the ufw
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7d629891-deda-49f9-a97e-fb6ba4cc7971)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c460b38d-7b55-4e9d-8f68-8c052777a483)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6daa91cd-b3ea-4dca-906f-12e033e9711e)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a8e802d-6ea9-43cd-be78-d67748ea8fbc)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f966b840-4da9-4c42-9e2f-cdad0747e068)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0774d497-0a6f-4ca7-b370-c7a0ced43a89)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/340e8176-66db-43d1-aad8-76f5d4b2bac2)
+### I have a bunch of ports because I was trying to guess which one to use due to difficulties with ports not working. Port 22 is there so docker can connect to PuTTy, since that's the port it uses. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/65c89ef1-6417-4fd0-a4c9-d2872b93be9e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2d093ed6-a2c5-42ed-9342-882e92c82369)
+
 
 ### More resources found here
 * [docker run (docker container run)](https://docs.docker.com/engine/reference/commandline/container_run/)
