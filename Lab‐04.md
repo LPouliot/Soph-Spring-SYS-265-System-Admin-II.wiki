@@ -322,7 +322,7 @@
 ### `Deliverable 8.` Research the docker run command.  What does the -d and -P mean?
 
 * [Resource for docker commands](https://www.mygreatlearning.com/blog/top-essential-docker-commands/)
-* The docker run command is used to run a docker container from images and can run commands inside of them. -d is called "detached" mode, where the container runs in the background and independently of the terminal session. -p is used to map ports between the host and the container.  
+* The docker run command is used to run new container images and can run commands inside of them. -d is called "detached" mode, where the container runs in the background and independently of the terminal session. -P is used to display all ports from the container to random ports on the host. 
 
 ***
 
@@ -347,31 +347,39 @@
 ### Adding new ports through the firewall in PuTTy
 
 * [Helpful resource](https://askubuntu.com/questions/1259860/on-ubuntu-20-04-how-do-you-open-a-port-in-the-firewall)
-*  use the `ufw enable` command to open ufw since it is disables
+*  use the `ufw enable` command to open ufw since it is disabled
 * run sudo `ufw allow` to allow the new port 
 * `sudo ufw status` to check the status of the new port
 * `sudo ufw reload` to reload the ufw
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c460b38d-7b55-4e9d-8f68-8c052777a483)
+### If is not running, do `ufw enable` first
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a8e802d-6ea9-43cd-be78-d67748ea8fbc)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8a71268a-136d-4da0-acd9-a18486cd40b7)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/0774d497-0a6f-4ca7-b370-c7a0ced43a89)
-
-### I have a bunch of ports because I was trying to guess which one to use due to difficulties with ports not working. Port 22 is there so docker can connect to PuTTy, since that's the port it uses. 
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/65c89ef1-6417-4fd0-a4c9-d2872b93be9e)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d43e97b2-ce74-4088-bb98-ae0e88b592e3)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/2d093ed6-a2c5-42ed-9342-882e92c82369)
-
 
 ### More resources found here
 * [docker run (docker container run)](https://docs.docker.com/engine/reference/commandline/container_run/)
 
+### If ports need to be deleted 
+* Use `sudo ufw status numbered` - to check the numbers of the ports
+* Then `sudo ufw delete (given number) - to delete the specific port
+
 ### `Deliverable 9.` Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4a4028da-57af-486e-b09c-70d6b44f6ec2)
 
 
 ### Stop the testapp.
+* This is how you get rid of containers 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a4774bc2-ce48-4d6f-b6b7-cd01db13cc67)
+
+### Since I have so many other containers that I don't need, I will be getting rid of them too. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bc537b45-f1cd-4ac4-b242-3c5bd7d86e76)
 
 ***
 
@@ -382,6 +390,12 @@
 ### Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) to create and configure a new wordpress image.Tip: There are plenty of related sites to achieve this.
 
 ### Tip: 💣Typing a docker-compose.yml file by hand can be an exercise in frustration if this is the first time you've done it.  The yml markup parsing is strictly enforced by docker-compose and is very easy to get wrong.  Absolutely never use a tab.  Figure out how you can copy paste into a file.
+
+
+
+
+
+
 
 
 ### `Deliverable 10.` Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
