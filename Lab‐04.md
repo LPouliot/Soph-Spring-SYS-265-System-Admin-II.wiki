@@ -391,8 +391,33 @@
 
 ### Tip: 💣Typing a docker-compose.yml file by hand can be an exercise in frustration if this is the first time you've done it.  The yml markup parsing is strictly enforced by docker-compose and is very easy to get wrong.  Absolutely never use a tab.  Figure out how you can copy paste into a file.
 
+## Installing Docker-Compose 
 
+##  [Step 1 — Installing Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-1-installing-docker-compose)
 
+### The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1a68b60e-c868-4cb5-b237-10e664aad217)
+
+### Set the correct permissions so that the docker-compose command is executable
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b882e0f2-901d-48e9-a182-776b10059a26)
+
+### To verify that the installation was successful
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/870ae465-f1e2-4b0e-bb6f-75a8c7650740)
+
+## [Step 2 — Setting Up a docker-compose.yml File](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-2-setting-up-a-docker-compose-yml-file)
+
+### Creating a new directory in your home folder, and then moving into it
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b06b1239-3e65-470c-8d05-5b976a97df6f)
+
+### In this directory, set up an application folder to serve as the document root for your Nginx environment
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/644c98be-b3d2-438f-b4aa-47bedba80654)
+
+### Using your preferred text editor, create a new index.html file within the app folder
 
 
 
