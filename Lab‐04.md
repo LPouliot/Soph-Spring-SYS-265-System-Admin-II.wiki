@@ -465,29 +465,34 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f4e8dc92-a2c4-4021-9aa8-d2ee342629b0)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8eb71d44-d31e-4b59-9ca2-6f97c3ea8cd1)
+### Copy and paste the file from the Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) 
 
-### Below your db service definition, add the definition for your WordPress application service. In the same yml file. More information can be found in the resources 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51df40c1-39b6-43b6-bac8-8f4918328d2d)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/86ff9f36-4524-4c8c-86ea-c0aa27cab152)
 
-### Next, below the wordpress application service definition, add the following definition for your webserver Nginx service. In the same yml file. More information can be found in the resources
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/46184f7c-f7a4-4d46-b708-91dcdc52b9f8)
-
-### Finally, below your webserver definition, add your last service definition for the certbot service. Be sure to replace the email address and domain names listed here with your information. In the same yml file. More information can be found in the resources
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d0b56098-a95f-4e99-bf6c-26e149941dbd)
-
-### Below the certbot service definition, add your network and volume definitions
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b0fc2891-2ad1-429b-8f1a-3d2153d411c9)
-
-### [Step 4 — Obtaining SSL Certificates and Credentials](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-4-obtaining-ssl-certificates-and-credentials)
+## Step 4 — Obtaining SSL Certificates and Credentials (Used [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) for this section) 
 
 ### Start your containers with the [docker-compose up](https://www.digitalocean.com/community/tutorials/__https://docs.docker.com/engine/reference/commandline/compose_up/__) command, which will create and run your containers in the order you have specified. By adding the -d flag, the command will run the db, wordpress, and webserver containers in the background
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9029847d-a434-47f7-80f2-fb93ae99d4df)
+
+### Using [docker-compose ps] (https://www.digitalocean.com/community/tutorials/__https://docs.docker.com/engine/reference/commandline/compose_ps/__) and `docker ps`,  check the status of your services
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c9314b44-8cbf-4127-a7fd-396033e9269b)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3e734b59-e34b-4555-aaf8-70050e1e6328)
+
+### Navigate to http://localhost:80 in your web browser to access WordPress
+
+
+
+
+### Some tips:
+* Stop and remove the containers
+* * `$ docker compose down`
+
+* To remove all WordPress data, delete the named volumes by passing the -v parameter:
+* * `$ docker compose down -v`
 
 
 
