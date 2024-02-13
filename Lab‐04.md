@@ -393,7 +393,9 @@
 
 ## Installing Docker-Compose 
 
-##  [Step 1 — Installing Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-1-installing-docker-compose)
+## Helped with installation [How To Install WordPress With Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose)
+
+##  [Installing Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-1-installing-docker-compose)
 
 ### The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose
 
@@ -407,84 +409,29 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/870ae465-f1e2-4b0e-bb6f-75a8c7650740)
 
-## [How To Install WordPress With Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose)
-
-## [Step 1 — Defining the Web Server Configuration](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-1-defining-the-web-server-configuration)
-
 ### create a project directory for your WordPress setup. In this example, it is called Wordpress. Then navigate to the directory
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/544b0b59-0a5c-41e0-8cdf-6a601a9776ee)
-
-
-### make a directory for the configuration file. Open the file with Vi
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/984b8f90-6d87-4b81-b3e4-4f745aee7465)
-
-### In this file, add a server block with directives for your server name and document root, and location blocks to direct the Certbot client’s request for certificates, PHP processing, and static asset requests.
-
-### Add the following code into the file. Be sure to replace your_domain with your own domain name. More information on certain areas in the file can be found in the resource. 
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d88aff67-378f-4b68-9274-18e6b9ead2d6)
-
-
-## [Step 2 — Defining Environment Variables](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-2-defining-environment-variables)
-
-### database and WordPress application containers will need access to certain environment variables at runtime for your application data to persist and be accessible to your application.
-* Rather than setting all of these values in your Docker Compose file — the main file that contains information about how your containers will run — set the sensitive values in an .env file and restrict its circulation.
-
-### In your main project directory, ~/wordpress, open a file called .env
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f46a9420-a585-4b03-8b02-7ce9e710c833)
-
-### Add the following variable names and values to the file. 
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8906b1fa-3758-4f13-9b66-ce637951fbab)
-
-
-###  ensure that it is included in your project’s .gitignore and .dockerignore files. This tells [Git](https://www.digitalocean.com/community/tutorials/__https://www.digitalocean.com/community/tutorials/how-to-use-git-a-reference-guide__) and Docker what files not to copy to your Git repositories and Docker images
-
-###  initialize your current working directory as a repository with git init. Then create and open a .gitignore file. Add .env to the file
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/fddee8a4-c66b-4885-88b6-c4c35c3029ab)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc8ead05-b0f3-4ea1-93fe-6dac8d7d9b53)
-
-### good precaution to add .env to a .dockerignore file, so that it doesn’t end up on your containers when you are using this directory as your build context. Open the file and add .env. You can optionally add files and directories associated with your application’s development
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/762df253-630d-497e-8e2f-d035fafd7e5f)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/952bc9fc-2f5f-45e9-992d-33895fc73e2c)
-
-## [Step 3 — Defining Services with Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-3-defining-services-with-docker-compose)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a0b7ed94-5466-446e-8014-c3a804a2a665)
 
 ### docker-compose.yml file will contain the service definitions for your setup. A service in Compose is a running container, and service definitions specify information about how each container will run.
-* Using Compose, you can define different services to run multi-container applications since Compose allows you to link these services together with shared networks and volumes. 
-* This will be helpful for your current setup since you will create different containers for your database, WordPress application, and web server. You will also create a container to run the [Certbot client](https://www.digitalocean.com/community/tutorials/__https://certbot.eff.org/__) to obtain certificates for your webserver.
+* Using Compose, you can define different services to run multi-container applications since Compose allows you to link these services together with shared networks and volumes.
+* This will be helpful for your current setup since you will create different containers for your database, WordPress application, and web server. You will also create a container to run the Certbot client to obtain certificates for your webserver.
 
-### To begin, create and open the docker-compose.yml file. Then add the following code found in the instructions. More about the code can be found in the resource. 
+### To begin, create and open the docker-compose.yml file. Then add the following code found in the instructions.
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f4e8dc92-a2c4-4021-9aa8-d2ee342629b0)
+### Copy and paste the file from the Parse instructions on Quickstart: [Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql)
 
-### Copy and paste the file from the Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4564847d-6c5d-4270-ae29-9e31f97c9160)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51df40c1-39b6-43b6-bac8-8f4918328d2d)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e72c921b-46b3-42bf-ae32-61c404cd0120)
 
+### With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up. The following command will download the necessary Docker images, create a container for the web service, and run the containerized environment in background mode
 
-## Step 4 — Obtaining SSL Certificates and Credentials (Used [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql) for this section) 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/352b9f12-b347-478d-a8ee-acb9a870fe51)
 
-### Start your containers with the [docker-compose up](https://www.digitalocean.com/community/tutorials/__https://docs.docker.com/engine/reference/commandline/compose_up/__) command, which will create and run your containers in the order you have specified. By adding the -d flag, the command will run the db, wordpress, and webserver containers in the background
+### To verify that the container is active
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9029847d-a434-47f7-80f2-fb93ae99d4df)
-
-### Using [docker-compose ps] (https://www.digitalocean.com/community/tutorials/__https://docs.docker.com/engine/reference/commandline/compose_ps/__) and `docker ps`,  check the status of your services
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c9314b44-8cbf-4127-a7fd-396033e9269b)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3e734b59-e34b-4555-aaf8-70050e1e6328)
-
-### Navigate to http://localhost:80 in your web browser to access WordPress
-
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8a3c035f-712d-4cbe-b4ce-78788e97ce97)
 
 
 ### Some tips:
