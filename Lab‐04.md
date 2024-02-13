@@ -407,23 +407,92 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/870ae465-f1e2-4b0e-bb6f-75a8c7650740)
 
-## [Step 2 — Setting Up a docker-compose.yml File](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04#step-2-setting-up-a-docker-compose-yml-file)
+## [How To Install WordPress With Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose)
 
-### Creating a new directory in your home folder, and then moving into it
+## [Step 1 — Defining the Web Server Configuration](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-1-defining-the-web-server-configuration)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b06b1239-3e65-470c-8d05-5b976a97df6f)
+### create a project directory for your WordPress setup. In this example, it is called Wordpress. Then navigate to the directory
 
-### In this directory, set up an application folder to serve as the document root for your Nginx environment
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/644c98be-b3d2-438f-b4aa-47bedba80654)
-
-### Using your preferred text editor, create a new index.html file within the app folder
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/544b0b59-0a5c-41e0-8cdf-6a601a9776ee)
 
 
+### make a directory for the configuration file. Open the file with Vi
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/984b8f90-6d87-4b81-b3e4-4f745aee7465)
+
+### In this file, add a server block with directives for your server name and document root, and location blocks to direct the Certbot client’s request for certificates, PHP processing, and static asset requests.
+
+### Add the following code into the file. Be sure to replace your_domain with your own domain name. More information on certain areas in the file can be found in the resource. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d88aff67-378f-4b68-9274-18e6b9ead2d6)
+
+
+## [Step 2 — Defining Environment Variables](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-2-defining-environment-variables)
+
+### database and WordPress application containers will need access to certain environment variables at runtime for your application data to persist and be accessible to your application.
+* Rather than setting all of these values in your Docker Compose file — the main file that contains information about how your containers will run — set the sensitive values in an .env file and restrict its circulation.
+
+### In your main project directory, ~/wordpress, open a file called .env
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f46a9420-a585-4b03-8b02-7ce9e710c833)
+
+### Add the following variable names and values to the file. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8906b1fa-3758-4f13-9b66-ce637951fbab)
+
+
+###  ensure that it is included in your project’s .gitignore and .dockerignore files. This tells [Git](https://www.digitalocean.com/community/tutorials/__https://www.digitalocean.com/community/tutorials/how-to-use-git-a-reference-guide__) and Docker what files not to copy to your Git repositories and Docker images
+
+###  initialize your current working directory as a repository with git init. Then create and open a .gitignore file. Add .env to the file
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/fddee8a4-c66b-4885-88b6-c4c35c3029ab)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/cc8ead05-b0f3-4ea1-93fe-6dac8d7d9b53)
+
+### good precaution to add .env to a .dockerignore file, so that it doesn’t end up on your containers when you are using this directory as your build context. Open the file and add .env. You can optionally add files and directories associated with your application’s development
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/762df253-630d-497e-8e2f-d035fafd7e5f)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/952bc9fc-2f5f-45e9-992d-33895fc73e2c)
+
+## [Step 3 — Defining Services with Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-3-defining-services-with-docker-compose)
+
+### docker-compose.yml file will contain the service definitions for your setup. A service in Compose is a running container, and service definitions specify information about how each container will run.
+* Using Compose, you can define different services to run multi-container applications since Compose allows you to link these services together with shared networks and volumes. 
+* This will be helpful for your current setup since you will create different containers for your database, WordPress application, and web server. You will also create a container to run the [Certbot client](https://www.digitalocean.com/community/tutorials/__https://certbot.eff.org/__) to obtain certificates for your webserver.
+
+### To begin, create and open the docker-compose.yml file. Then add the following code found in the instructions. More about the code can be found in the resource. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/f4e8dc92-a2c4-4021-9aa8-d2ee342629b0)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8eb71d44-d31e-4b59-9ca2-6f97c3ea8cd1)
+
+### Below your db service definition, add the definition for your WordPress application service. In the same yml file. More information can be found in the resources 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/86ff9f36-4524-4c8c-86ea-c0aa27cab152)
+
+### Next, below the wordpress application service definition, add the following definition for your webserver Nginx service. In the same yml file. More information can be found in the resources
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/46184f7c-f7a4-4d46-b708-91dcdc52b9f8)
+
+### Finally, below your webserver definition, add your last service definition for the certbot service. Be sure to replace the email address and domain names listed here with your information. In the same yml file. More information can be found in the resources
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d0b56098-a95f-4e99-bf6c-26e149941dbd)
+
+### Below the certbot service definition, add your network and volume definitions
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b0fc2891-2ad1-429b-8f1a-3d2153d411c9)
+
+### [Step 4 — Obtaining SSL Certificates and Credentials](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose#step-4-obtaining-ssl-certificates-and-credentials)
+
+### Start your containers with the [docker-compose up](https://www.digitalocean.com/community/tutorials/__https://docs.docker.com/engine/reference/commandline/compose_up/__) command, which will create and run your containers in the order you have specified. By adding the -d flag, the command will run the db, wordpress, and webserver containers in the background
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9029847d-a434-47f7-80f2-fb93ae99d4df)
 
 
 
-### `Deliverable 10.` Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.
+### `Deliverable 10.` Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address. In the same yml file. More information can be found in the resources
+
 
 
 
