@@ -414,37 +414,38 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/870ae465-f1e2-4b0e-bb6f-75a8c7650740)
 
-### create a project directory for your WordPress setup. In this example, it is called Wordpress. Then navigate to the directory
+### Get the file given in Parse instructions on [Quickstart: Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql).
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a0b7ed94-5466-446e-8014-c3a804a2a665)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/03b14564-3a70-478d-9bc8-e2be2e65bcbf)
 
-### docker-compose.yml file will contain the service definitions for your setup. A service in Compose is a running container, and service definitions specify information about how each container will run.
-* Using Compose, you can define different services to run multi-container applications since Compose allows you to link these services together with shared networks and volumes.
-* This will be helpful for your current setup since you will create different containers for your database, WordPress application, and web server. You will also create a container to run the Certbot client to obtain certificates for your webserver.
+### Start up the docker-compose 
 
-### To begin, create and open the docker-compose.yml file. Then add the following code found in the instructions.
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bb5e0f70-0c9a-4dfc-a1c1-a9f06bf5de69)
 
-### Copy and paste the file from the Parse instructions on Quickstart: [Compose and WordPress](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4564847d-6c5d-4270-ae29-9e31f97c9160)
+### Check the docker-compose images
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/884d8b9d-a132-43cc-b845-3c8339dc427d)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b4723564-e04f-4970-b33e-164641612e1d)
 
-### With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up. The following command will download the necessary Docker images, create a container for the web service, and run the containerized environment in background mode
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/352b9f12-b347-478d-a8ee-acb9a870fe51)
+### Getting into WordPress
 
-### To verify that the container is active
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7797e03b-8730-4d78-ac64-39d831acdce2)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8a3c035f-712d-4cbe-b4ce-78788e97ce97)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/977a30d6-5d9f-499c-8391-a1f8b36f0693)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3f020690-395a-4ad2-a12d-37b31882b129)
 
 
 ### Some tips:
 * Stop and remove the containers
-* * `$ docker compose down`
+* * `docker compose down`
+
+* To start running the containers again
+* * `docker compose up`
 
 * To remove all WordPress data, delete the named volumes by passing the -v parameter:
-* * `$ docker compose down -v`
+* * `docker compose down -v`
 
 
 
