@@ -53,7 +53,12 @@
 ### This adds the IP address, default gateway, and DNS server
 * Note: DHCP is a Client/Server protocol which allows network hosts to automatically receive an IP address allocation from a DHCP Server. We want to make our own so set it as false 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/227517c0-4cb7-4f12-8585-0fe1542e129e)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1dff3273-f1a1-4e66-83d7-f86cff0f11e0)
+
+### To apply the netplan, and to make sure that there are no errors 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/1658d57c-4c17-4384-9817-6d854fec4c03)
+
 
 ### To change the hostname, vi into /etc/hostname
 * The `hostname` command displays only the hostname itself.
