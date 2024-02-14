@@ -446,12 +446,6 @@
 * To remove all WordPress data, delete the named volumes by passing the -v parameter:
 * * `$ docker compose down -v`
 
-### Trouble Shooting 
-* The error in the docker-compose logs showed that there was no /var/www/html directory 
-* We created the dictatory ourselves
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c8d471bb-19a2-4391-8f6b-b9cc4bddfbee)
-
 
 
 
