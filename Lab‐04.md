@@ -245,6 +245,7 @@
 ## `Docker Hello-World`
 
 ### `Deliverable 4.` After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened? 
+* The command pulls the application from the library directory and downloads it. It then echoes out the message found inside hello-world titled Hello from Docker! It lets the user know that the docker installation is working correctly. 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/bb3651a8-00b9-4f1a-b36d-7f19a62ed148)
 
