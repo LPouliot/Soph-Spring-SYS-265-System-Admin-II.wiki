@@ -448,9 +448,9 @@
 * * `docker compose down -v`
 
 
-
-
 ### `Deliverable 10.` Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address. In the same yml file. More information can be found in the resources
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a63ff9ca-e009-428a-a5cd-c85873707c0b)
 
 
 
