@@ -60,9 +60,13 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/17f9d498-9427-4468-bcc6-ecc1107e7f31)
 
-### Now enter the database directory and create another Dockerfile. MySQL will be added through this file to create a base image. 
+### Now enter the database directory and create another Dockerfile. PostgreSQL will be added through this file to create a base image instead of MySQL just for experimenting and seeing how this type functions. 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d496a9c1-192c-43ff-9177-a6c531c7bb46)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c1233de9-93dc-463f-b5ab-92e337257866)
+
+### Exit out of the directory and into the SFsurvey one to create a docker-compose.yml file. This holds how many containers that will be used in the application, which are frontend, backend, and database. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/10f9bf0f-a046-40e3-add9-e6d5ed57a0ac)
 
 
 
