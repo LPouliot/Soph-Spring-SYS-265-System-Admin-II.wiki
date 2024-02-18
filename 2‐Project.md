@@ -64,7 +64,15 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/10f9bf0f-a046-40e3-add9-e6d5ed57a0ac)
 
+### Go into firewall and make sure that there are the right ports needed for the project to run. Do this in the SFsystem directory  
+* sudo ufw status
+* sudo ufw allow (port)
+* sudo ufw reload
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c527d39a-2eb3-43c3-87db-eb63d3c5822b)
+
+
+### Make sure to be in the SFsystem directory and start the containers 
 
 
 
