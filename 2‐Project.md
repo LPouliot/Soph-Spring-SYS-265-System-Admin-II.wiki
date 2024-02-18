@@ -23,6 +23,12 @@
 
 # Docker Project - Survey/Feedback System
 
+# Holds a Frontend and Backend structure for the web application. Frontend works with the user interface and the backend works with the server. 
+
+# The database uses MySQL container to store task data 
+
+# API server is included for the web application and database interaction along with user authentication including task management.   
+
 ## Create a File Structure 
 
 ### A project directory with a structure that has frontend, backend, and database directories. Inside will be files that work with user authentication, making a survey, tracking, and then producing a result. 
@@ -37,9 +43,28 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/aa4e4c90-e1dd-4bf4-8a85-3dfa30546709)
 
-### Enter the frontend directory and create the first Dockerfile as a txt file. This will contain instructions for setting up the environment for the front-end application, such as installing dependencies, copying files, and specifying the base image.
+### Enter the frontend directory and create the first Dockerfile as a txt file. This will contain instructions for setting up the environment for the front-end application, such as installing dependencies, copying files, and specifying the base image for Node.js/Express or Django/Flask applications.
 
- 
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c373032b-3cf9-40a3-9a97-bb73c80591d9)
+
+### Enter the backend directory and create the second Dockerfile (txt file). This file works the same as the first Dockerfile but for MySQL or PostgreSQL.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/497ca758-717b-4118-a460-aa09757b25b8)
+
+### Staying in the backend and app directory, create a main.py file that will hold the application code for the web application. The Flask framework in Python will be used in this file and will work with the survey functions for this project.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d22bb510-6af8-4fcc-8f12-dd3adc106010)
+
+
+### Still in the backend/app directory, add a requirements.txt file. This is used for Python to gather needed applications in libraries, for this the application Flask is getting grabbed since it is needed for the project to run. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/asets/113251856/c45b6d97-f2bc-4c9d-8dbb-af27c99997ab)
+
+
+### Now enter the database directory and create another Dockerfile. MySQL will be added through this file to create a base image. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/d496a9c1-192c-43ff-9177-a6c531c7bb46)
+
 
 
 
