@@ -23,11 +23,9 @@
 
 # Docker Project - Survey/Feedback System
 
-### Holds a Frontend and Backend structure for the web application. Frontend works with the user interface and the backend works with the server. 
+### Holds a Frontend and Backend structure for the web application. Frontend works with the user interface and the backend works with the server.  
 
-#### The database uses MySQL container to store task data 
-
-#### API server is included for the web application and database interaction along with user authentication including task management.   
+### API server is included for the web application and database interaction along with user authentication including task management.   
 
 ### Create a File Structure that has frontend, backend, and database directories. Inside will be files that work with user authentication, making a survey, tracking, and then producing a result. 
 
