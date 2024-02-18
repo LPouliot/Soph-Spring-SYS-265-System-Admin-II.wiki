@@ -29,6 +29,11 @@
 
 ### Create a File Structure that has frontend, backend, and database directories. Inside will be files that work with user authentication, making a survey, tracking, and then producing a result. 
 
+### What it should look like in the end 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c6d22cd4-e694-4c5e-9ed5-affd5b7397f0)
+
+
 ### Created a SFsystem directory for the System Feedback System directories
 * mdkir to add
 * rmdir to remove 
@@ -41,11 +46,13 @@
 
 ### Enter the frontend directory and create the first Dockerfile as a txt file. This will contain instructions for setting up the environment for the front-end application, such as installing dependencies, copying files, and specifying the base image for Node.js/Express or Django/Flask applications.
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/c373032b-3cf9-40a3-9a97-bb73c80591d9)
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4d83369e-b6a8-4b87-af6b-4822e9734954)
+
 
 ### Enter the backend directory and create the second Dockerfile (txt file). This file works the same as the first Dockerfile but for MySQL or PostgreSQL.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/497ca758-717b-4118-a460-aa09757b25b8)
+
 
 ### Staying in the backend and app directory, create a main.py file that will hold the application code for the web application. The Flask framework in Python will be used in this file and will work with the survey functions for this project.
 
