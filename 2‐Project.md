@@ -58,8 +58,7 @@
 
 ### Still in the backend/app directory, add a requirements.txt file. This is used for Python to gather needed applications in libraries, for this the application Flask is getting grabbed since it is needed for the project to run. 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/asets/113251856/c45b6d97-f2bc-4c9d-8dbb-af27c99997ab)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/17f9d498-9427-4468-bcc6-ecc1107e7f31)
 
 ### Now enter the database directory and create another Dockerfile. MySQL will be added through this file to create a base image. 
 
