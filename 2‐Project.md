@@ -36,14 +36,51 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/be960cb9-72c2-4155-a9b2-9c503f0d05b6)
 
+### Complete docker-compose.yml file
+
+```
+version: "3.9"
+services:
+   nginx:
+     build: ./nginx/
+     ports:
+       - 80:80
+  
+     volumes:
+         - ./php_code/:/var/www/html/
+
+   php:
+     build: ./php_code/
+     expose:
+       - 9000
+     volumes:
+        - ./php_code/:/var/www/html/
+
+
+   db:    
+      image: mariadb  
+      volumes: 
+        -    mysql-data:/var/lib/mysql
+      environment:  
+       MYSQL_ROOT_PASSWORD: mariadb
+       MYSQL_DATABASE: ecomdb 
+
+
+volumes:
+    mysql-data:
+```
+
+
 ### Php_code Directory
 
-**Holds a cloned git entry of the practice website referenced above **
+**Holds a cloned git entry of the practice website referenced above**
+
 ```
 git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/ 
 ```
 
-**Holds are dockerfile that runs docker-php and my SQL **
+**Holds are dockerfile that runs docker-php and my SQL**
+
 ```
 FROM php:7.0-fpm
 RUN docker-php-ext-install mysqli pdo pdo_mysql
@@ -51,5 +88,55 @@ RUN docker-php-ext-enable mysqli
 ```
 
 ### Nginx Directory 
+
+**deafult.conf file holds information for PHP applications, such as sending requests on port 80 and looking for a specific index.html file in the php_code dictory.
+
+```
+server {  
+
+     listen 80 default_server;  
+     root /var/www/html;  
+     index index.html index.php;  
+
+     charset utf-8;  
+
+     location / {  
+      try_files $uri $uri/ /index.php?$query_string;  
+     }  
+
+     location = /favicon.ico { access_log off; log_not_found off; }  
+     location = /robots.txt { access_log off; log_not_found off; }  
+
+     access_log off;  
+     error_log /var/log/nginx/error.log error;  
+
+     sendfile off;  
+
+     client_max_body_size 100m;  
+
+     location ~ .php$ {  
+      fastcgi_split_path_info ^(.+.php)(/.+)$;  
+      fastcgi_pass php:9000;  
+      fastcgi_index index.php;  
+      include fastcgi_params;
+      fastcgi_read_timeout 300;
+      fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;  
+      fastcgi_intercept_errors off;  
+      fastcgi_buffer_size 16k;  
+      fastcgi_buffers 4 16k;  
+    }  
+
+     location ~ /.ht {  
+      deny all;  
+     }  
+    }
+```
+
+***Dockerfile is used to copy deafult.conf file from the nginx directory
+
+```
+FROM nginx
+COPY ./default.conf /etc/nginx/conf.d/default.conf
+```
 
 
