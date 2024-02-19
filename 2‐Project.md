@@ -38,13 +38,16 @@
 
 ### Php_code directory
 * Holds a cloned git entry of the practice website referenced above 
-> git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/ 
+```
+git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/ 
+```
 
 * Holds are dockerfile that runs docker-php and my SQL 
-> FROM php:7.0-fpm
-> RUN docker-php-ext-install mysqli pdo pdo_mysql
-> RUN docker-php-ext-enable mysqli
-
+```
+FROM php:7.0-fpm
+RUN docker-php-ext-install mysqli pdo pdo_mysql
+RUN docker-php-ext-enable mysqli
+```
 
 
 
