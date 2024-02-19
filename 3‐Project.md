@@ -21,8 +21,3 @@
 
 ***
 
-# Excalidraw
-
-
-https://github.com/Haxxnet/Compose-Examples/blob/main/examples/excalidraw/docker-compose.yml 
-
