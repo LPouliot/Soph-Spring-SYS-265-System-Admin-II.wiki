@@ -76,7 +76,7 @@ volumes:
 **Holds a cloned git entry of the practice website referenced above**
 
 ```
-git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/ 
+git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/SYS265/php_code/ 
 ```
 
 **Holds are dockerfile that runs docker-php and my SQL**
@@ -192,7 +192,7 @@ mariadb -u root -pmariadb < db-load-script.sql
 
 ### The Website 
 * Enter `Docker-compose up` command to start the containers 
-* Use `Docker01-(name) to enter the created PHP file using the website borrowed from the GitHub referenced above. 
+* Use `Docker01-(name)` to enter the created PHP file using the website borrowed from the GitHub referenced above. 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b93f3cf7-1a5e-45d4-816a-b391eefbff74)
 
