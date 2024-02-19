@@ -89,7 +89,7 @@ RUN docker-php-ext-enable mysqli
 
 ### Nginx Directory 
 
-**deafult.conf file holds information for PHP applications, such as sending requests on port 80 and looking for a specific index.html file in the php_code dictory.
+**deafult.conf file holds information for PHP applications, such as sending requests on port 80 and looking for a specific index.html file in the php_code directory.***
 
 ```
 server {  
@@ -132,11 +132,70 @@ server {
     }
 ```
 
-***Dockerfile is used to copy deafult.conf file from the nginx directory
+***Dockerfile is used to copy deafult.conf file from the nginx directory***
 
 ```
 FROM nginx
 COPY ./default.conf /etc/nginx/conf.d/default.conf
 ```
+
+### MariaDB Container 
+* Instead of working with a MariaDB directory, there will be work done with the container itself. 
+
+**Creating a CLI, Command Line Interface session inside of MariDB to interact with the tools**
+
+```
+docker exec -it [db container id or name] /bin/sh
+```
+
+**Root User**
+
+```
+docker exec -it [db container id or name] /bin/sh
+```
+
+**Creating a New User through Root then granting privileges**
+* This is updated to my User instead of the already given one. Instead of rapidcode it is Lily
+
+```
+CREATE USER 'Lily'@'%' IDENTIFIED BY "Lily123";
+``` 
+
+```
+GRANT ALL PRIVILEGES ON *.* TO 'rapidcode'@'%';
+FLUSH PRIVILEGES;
+```
+
+```
+exit
+```
+
+**Creating an SQL called db-load-script.sql script to create a table and insert data into an already created database called ecombd, which can be found in the docker-compose.yml file. Then running the made SQL script**
+
+```
+cat > db-load-script.sql <<-EOF
+USE ecomdb;
+CREATE TABLE products (id mediumint(8) unsigned NOT NULL auto_increment,Name varchar(255) default NULL,Price varchar(255) default NULL, ImageUrl varchar(255) default NULL,PRIMARY KEY (id)) AUTO_INCREMENT=1;
+
+INSERT INTO products (Name,Price,ImageUrl) VALUES ("Laptop","100","c-1.png"),("Drone","200","c-2.png"),("VR","300","c-3.png"),("Tablet","50","c-5.png"),("Watch","90","c-6.png"),("Phone Covers","20","c-7.png"),("Phone","80","c-8.png"),("Laptop","150","c-4.png");
+
+EOF
+```
+
+```
+mariadb -u root -pmariadb < db-load-script.sql
+```
+
+**Before entering the website, check the index.pfp in the php_code directory to change the username and password that was connected to the MariaDB database**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/92067c81-ca02-46b5-a3fe-acb244580831)
+
+### The Website 
+* Enter `Docker-compose up` command to start the containers 
+* Use `Docker01-(name) to enter the created PHP file using the website borrowed from the GitHub referenced above. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b93f3cf7-1a5e-45d4-816a-b391eefbff74)
+
+
 
 
