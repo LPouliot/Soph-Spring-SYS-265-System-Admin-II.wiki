@@ -89,7 +89,7 @@ RUN docker-php-ext-enable mysqli
 
 ### Nginx Directory 
 
-**deafult.conf file holds information for PHP applications, such as sending requests on port 80 and looking for a specific index.html file in the php_code directory.***
+**deafult.conf file holds information for PHP applications, such as sending requests on port 80 and looking for a specific index.html file in the php_code directory.**
 
 ```
 server {  
@@ -132,7 +132,7 @@ server {
     }
 ```
 
-***Dockerfile is used to copy deafult.conf file from the nginx directory***
+**Dockerfile is used to copy deafult.conf file from the nginx directory**
 
 ```
 FROM nginx
