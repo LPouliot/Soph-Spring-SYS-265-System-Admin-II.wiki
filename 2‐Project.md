@@ -82,7 +82,20 @@
 ### Make sure to be in the SFsystem directory and start the containers 
 
 
+***
+
+***
+
+***
+
+***
 
 
+### 6. Open your web browser and access your Nginx container using the URL http://your-server-ip. You should see the Nginx test page.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b3f4637c-242d-4f1c-8c49-4c074d553bcb)
+
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9990d7d2-c8b4-4955-8da6-eb3716e7418d)
 
 
