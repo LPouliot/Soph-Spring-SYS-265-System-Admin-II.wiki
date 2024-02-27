@@ -7,3 +7,38 @@
 # `Lab | Git and Linux SSH Script`
 
 ## Don't forget to add the VM to WAN and set a Snapshot!
+
+### Version control systems are prevalent in today's IT environments.  A firm knowledge of how to store different iterations of critical configurations and source code is therefore important.
+
+### You should already have a git repository, though it may only contain your wiki.  We will add configurations, source files and scripts to your repository to make it far more useful in this class and beyond.
+
+### Sensitive information such as passwords, SSH Private Keys are frequently exposed by inattentive repository owners. Anything other than sample, non-production passwords should not be used or documented.  Private keys should also be left out of even private repositories.
+#SecOps
+
+***
+
+# `Part 1.  GIT`
+
+### Install git on docker01
+
+```
+apt-get install git
+```
+
+### The clone
+* Replace the example repo and email with your own!
+
+* https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2
+* User: LPouliot
+* Pass: G_____
+* Email: lily.pouliot@mymail.champlain.edu
+
+
+
+
+
+
+
+
+
+
