@@ -27,7 +27,7 @@ apt-get install git
 ### The clone
 Replace the example repo and email with your own!
 
-* https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2
+* https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2.git
 * User: LPouliot
 * Pass: G_____
 * Email: lily.pouliot@mymail.champlain.edu
