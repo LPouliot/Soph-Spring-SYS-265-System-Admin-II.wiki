@@ -44,6 +44,11 @@ If you haven't done so already, create a directory structure within your local r
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/654c55c1-fa82-45a0-b1df-ea4c321d83a0)
 
 
+### Add, commit and push.
+* Replace the example username and email with your own
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b11e168f-486a-4e31-b9b5-e725cf998737)
+
 
 
 
