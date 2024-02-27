@@ -26,7 +26,7 @@ apt-get install git
 ```
 
 ### The clone
-* Replace the example repo and email with your own!
+Replace the example repo and email with your own!
 
 * https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2
 * User: LPouliot
