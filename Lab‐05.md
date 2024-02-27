@@ -39,6 +39,9 @@ If you haven't done so already, create a directory structure within your local r
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4e8856f8-27f8-4387-850c-04d471af305c)
 
+### These are test files, there is nothing in them 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/654c55c1-fa82-45a0-b1df-ea4c321d83a0)
 
 
 
