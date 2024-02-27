@@ -36,17 +36,7 @@
 
 ***
 
-## Week 5: 
-
-> [Overview](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Overview%E2%80%9004)
->
-> [Lecture](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/Lecture%E2%80%9004)
->
-> [Project](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/wiki/2%E2%80%90Project)
-
-***
-
-## Week 6: 
+## Week 5: Git Deep Dive and Securing SSH
 
 > [Overview]()
 >
@@ -55,4 +45,5 @@
 > [Project]()
 
 ***
+
 
