@@ -49,7 +49,11 @@ If you haven't done so already, create a directory structure within your local r
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4898533e-3cf9-497d-a048-8906204be7c1)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/64219812-d433-4ca2-b3d4-c1461b64de0c)
 
+## TROUBLESHOOTING:
+
+### The Git push is not working anymore because of passwords have been disabled (The instructions are outdated)
 
 
 
