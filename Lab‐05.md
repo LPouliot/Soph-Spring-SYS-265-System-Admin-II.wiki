@@ -32,6 +32,12 @@ Replace the example repo and email with your own!
 * Pass: G_____
 * Email: lily.pouliot@mymail.champlain.edu
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/7c9d5bd5-90bb-44c6-b0cc-cac1d9862bc7)
+
+### Create a directory structure
+If you haven't done so already, create a directory structure within your local repository that is organized to capture your configuration information.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4e8856f8-27f8-4387-850c-04d471af305c)
 
 
 
