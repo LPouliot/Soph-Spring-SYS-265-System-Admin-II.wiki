@@ -20,21 +20,18 @@
 
 ***
 
-## NEW VMs
-
+## `NEW VMs`
 ### controller (ubuntu), ansible1(centos) and ansible2(rocky)
 
 ### Networking
+* controller 10.0.5.90
 
-controller 10.0.5.90
+* ansible1 10.0.5.91
 
-ansible1 10.0.5.91
-
-ansible2 10.0.5.92 
+* ansible2 10.0.5.92 
 
 
 ### Linux Accounts
-
 Create the following Linux accounts:
 
 * On controller, create a named sudo user (your name), & another sudo user named ‘deployer’
@@ -44,6 +41,5 @@ Create the following Linux accounts:
 * All deployer passwords should be the same
 
 ### Regular Setup
-
 Not domain joined
 
