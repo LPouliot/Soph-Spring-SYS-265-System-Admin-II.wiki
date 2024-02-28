@@ -46,7 +46,7 @@
 
 ***
 
-## Week 6: 
+## Week 6: Automation
 
 > [Overview](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Overview%E2%80%9006)
 >
