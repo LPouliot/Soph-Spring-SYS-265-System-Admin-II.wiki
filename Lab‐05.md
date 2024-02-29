@@ -51,10 +51,32 @@ If you haven't done so already, create a directory structure within your local r
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/64219812-d433-4ca2-b3d4-c1461b64de0c)
 
+***
+
 ## TROUBLESHOOTING:
 
 ### The Git push is not working anymore because of passwords have been disabled (The instructions are outdated)
 
+### Instead, It's time to set up a personal access key.
+
+The command below shows the current URL, which needs to be changed to have the GitHub username along with a personal access token (with a lot of help from Savannah Ciak and her Github). 
+
+```
+git remote -v
+```
+
+Steps:
+* Find settings in personal GitHub
+* Find Developer Settings
+* Personal access tokens > Tokens (classic)
+* Fill in scopes (did all but be able to delete repositories)
+* Save (should be found back in the Tokens (classic) section)
+
+To edit the URL to include username and the token
+
+```
+git remote set-url origin https://`USERNAME`:`TOKEN`@github.com/`USERNAME`/`REPOSITORY`
+```
 
 
 
