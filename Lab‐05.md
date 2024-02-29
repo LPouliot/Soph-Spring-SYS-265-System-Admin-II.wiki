@@ -326,11 +326,13 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 
 ### Through Docker, enter the linux directory and create a secure-ssh.ssh file. Then use the script above and enter it into the file.
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/be71f627-24ab-436e-a9c9-36184d158b04)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/97b31c65-b70f-49f8-87a8-960b1ec20d32)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d9921ad8-8182-4221-89b2-c0a307e09a88)
 
 ### Using cat to check the file
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c8f52a0e-1695-4946-97f9-cde8e13fe8a6)
+
 
 ### use the command to execute the new .ssh file (had trouble here but Savannah's github added script04 to the end of the command)
 
