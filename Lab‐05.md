@@ -247,14 +247,32 @@ sudo git clone https://USERNAME:TOKEN@github.com/USERNAME/REPOSITORY
 
 ### Create an RSA Keypair on web01, with no passphrase required.  Copy the `PUBLIC` key to the local repo, see the last two lines.
 
+```
+cd ~/SavC-TechJournal-SYS265/SYS265/linux/public-keys
+ssh-keygen -t rsa -C "sys265"
+sudo cp ~/.ssh/id_rsa.pub .
+```
+
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b390ba15-05cc-4d80-8ba5-b07d1ec075d4)
 
 ### Now add, commit and push your web01 modifications.  
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/970b432e-ef69-4a7a-b891-952cb97a1e35)
 
+***
 
+## `Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ac21811f-870e-48f9-af1d-8bc59a73d8b3)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/89571902-df30-4ff8-8daf-762c374e3810)
+
+***
+
+## Hardening Script
+
+### On `docker01`, pull to synchronize your repo.
 
 
 
