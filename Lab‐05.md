@@ -201,6 +201,29 @@ Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 
 # `Part 2.  Hardening SSH`
 
+### Clone your tech journal to web01. You will need to install git.
+
+### Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called secure-ssh.sh
+
+### Note: Though the screenshot below refers to CentOS, docker01 is actually running on Ubuntu if you want to make the change in directory name.  The script should work on both CentOS and Ubuntu; though on Ubuntu, you do not need to disable root ssh (that is done already).
+
+***
+
+## Head to web01 using PuTTY
+
+### Then install git and clone the repository 
+
+```
+sudo yum install git
+
+sudo git clone https://USERNAME:TOKEN@github.com/savannahc502/SavC-TechJournal-SYS265
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c90362f-23b4-409f-91be-5f1886d71545)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bb198ad1-a0c9-40e2-ac73-46b6a0cda8d3)
+
+
 
 
 
