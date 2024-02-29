@@ -77,7 +77,8 @@ To edit the URL to include username and the token
 git remote set-url origin https://`USERNAME`:`TOKEN`@github.com/`USERNAME`/`REPOSITORY`
 ```
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ff24d9ca-ab94-4eee-823b-49f14344ba32)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/2d62ca39-c573-4e41-b018-86934d471e5f)
+
 
 *** 
 
@@ -123,6 +124,10 @@ git push .
 ## Clone your repo on mgmt01
 
 ### Find and execute git-bash, and then clone your repo in much the same way as you did on docker01.
+
+Admin account 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/485d535e-fdaa-4e23-a320-1be464e23b23)
 
 
 
