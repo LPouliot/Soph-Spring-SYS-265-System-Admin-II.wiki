@@ -216,13 +216,18 @@ Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 ```
 sudo yum install git
 
-sudo git clone https://USERNAME:TOKEN@github.com/savannahc502/SavC-TechJournal-SYS265
+sudo git clone https://USERNAME:TOKEN@github.com/USERNAME/REPOSITORY
 ```
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c90362f-23b4-409f-91be-5f1886d71545)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bb198ad1-a0c9-40e2-ac73-46b6a0cda8d3)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6f26275d-a155-4b0c-92b7-302b252e22aa)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a00f6274-28ba-40d2-b388-3e52865343e2)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c9e9a065-234d-4312-986d-532d7a3ae99c)
+
+### Then Add, commit, and push (with sudo)
 
 
 
