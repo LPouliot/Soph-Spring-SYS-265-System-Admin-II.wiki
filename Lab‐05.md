@@ -182,8 +182,24 @@ Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8bb5848f-9685-47c5-83be-c22c2bfca89d)
 
+***
 
+## Git pull
 
+### Now the local repository on docker01 is out of sync with the online version because of the push from mgmt01 that is not reflected in the local repo on docker01.  Let's sort that out.
+
+***
+
+## `Deliverable 5.  Provide a screenshot similar to the one below, that shows README.md being pulled.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a76ecbe6-967e-49b3-98b9-c13db8bcc8ca)
+
+***
+***
+***
+***
+
+# `Part 2.  Hardening SSH`
 
 
 
