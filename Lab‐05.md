@@ -328,7 +328,20 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/be71f627-24ab-436e-a9c9-36184d158b04)
 
+### Using cat to check the file
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c8f52a0e-1695-4946-97f9-cde8e13fe8a6)
 
+### use the command to execute the new .ssh file (had trouble here but Savannah's github added script04 to the end of the command)
+
+```
+sudo ./secure-ssh.sh script04
+
+exit
+```
+
+***
+
+## `Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to the one above).`
 
 
