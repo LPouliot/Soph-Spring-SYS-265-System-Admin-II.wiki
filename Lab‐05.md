@@ -125,9 +125,64 @@ git push .
 
 ### Find and execute git-bash, and then clone your repo in much the same way as you did on docker01.
 
-Admin account 
+Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/485d535e-fdaa-4e23-a320-1be464e23b23)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a42748ea-25d7-43ad-8a14-0e75d265c6e4)
+
+***
+
+## Modify your repo 
+
+### Create a mgmt01 directory with a README.md file with some arbitrary content.
+
+* cd ~/Desktop/Soph-Spring-SYS-265-System-Admin-II 
+
+* Check hostname > `hostname`
+
+* mkdir mgmt01
+
+* cd mgmt01
+
+* echo hostname >> README.md
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0b0ec786-bdfc-4b49-8e5b-8c9d0e555ca4)
+
+* git add .
+
+* git commit -m "added a readme"
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8aba3bdb-879e-4438-b0ae-5d1f4ec02b14)
+
+* git push
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e35ee0d5-d883-4fa0-9282-dde3aaaed82d)
+
+### You may notice that git is caching your credentials on Windows.  It also grabs your username and assumes an email.
+
+***
+
+## `Deliverable 3.  Screenshot similar to the one below`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5974de89-783c-463a-b170-0ce24a43c0db)
+
+
+***
+
+### Oops ... the intent was to put the actual hostname in the README file.  Figure out the correct use of echo to make that happen.  
+
+* ehco $(hostname) >> README.md 
+
+
+
+*** 
+
+## `Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8bb5848f-9685-47c5-83be-c22c2bfca89d)
+
+
+
+
 
 
 
