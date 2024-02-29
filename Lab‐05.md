@@ -145,7 +145,9 @@ Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 
 * echo hostname >> README.md
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0b0ec786-bdfc-4b49-8e5b-8c9d0e555ca4)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5c86e68b-b346-44bd-88c2-ee34055d6f9d)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0b4f3587-ff0d-4062-86aa-36c0cd011890)
 
 * git add .
 
