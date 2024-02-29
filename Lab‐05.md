@@ -306,5 +306,29 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 
 ### Now test your manual configuration `web01->docker01`.
 
+***
+
+## `Deliverable 8.  Provide a screenshot, showing the passwordless login.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b9e0ac96-9101-4eb8-a13a-490015bd995d)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/1e64eb83-3da7-4524-a550-b175ef575bb5)
+
+***
+
+## Modify your secure-ssh.sh script to do the following:
+
+### Using a passed parameter for username such as ./secure-ssh.sh testuser12, create a passwordless user such that the user with the associated private key on web01 can login without password. 
+
+### Root should `not` be able to login (see the "PermitRootLogin setting in sshd_conf).  Note, docker01 is Ubuntu and this is already the case. For this lab, you get a pass on this.  Were this a CentOS server, you would need to fix that.
+
+### [script that is going to be used](https://github.com/savannahc502/SavC-TechJournal-SYS265/blob/main/SYS265/linux/centos7/secure-ssh.sh) Thanks to Savannah Ciak!
+
+### Through Docker, enter the linux directory and create a secure-ssh.ssh file. Then use the script above and enter it into the file.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/be71f627-24ab-436e-a9c9-36184d158b04)
+
+
+
 
 
