@@ -247,12 +247,13 @@ sudo git clone https://USERNAME:TOKEN@github.com/USERNAME/REPOSITORY
 
 ### Create an RSA Keypair on web01, with no passphrase required.  Copy the `PUBLIC` key to the local repo, see the last two lines.
 
+### `Make sure to be in the /linux/public-keys directory` 
+
 ```
-cd ~/SavC-TechJournal-SYS265/SYS265/linux/public-keys
 ssh-keygen -t rsa -C "sys265"
+
 sudo cp ~/.ssh/id_rsa.pub .
 ```
-
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b390ba15-05cc-4d80-8ba5-b07d1ec075d4)
 
@@ -273,6 +274,37 @@ sudo cp ~/.ssh/id_rsa.pub .
 ## Hardening Script
 
 ### On `docker01`, pull to synchronize your repo.
+
+```
+cd Soph-Spring-SYS-265-System-Admin-II
+
+git pull
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f264f26b-8565-4eab-949b-781a5da71455)
+
+### The following screenshot shows the manual creation of a user that can only login via RSA Private Key. You are going to need to figure out how to create such a user using a `script`. In this case, SYS265 is the created user.
+
+### This is also done in docker 
+
+```
+sudo useradd -m -d /home/sys265 -s /bin/bash sys265
+
+sudo mkdir /home/sys265/.ssh
+
+sudo cp SYS265/linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys
+
+(The one above wasn't working so I got rid of SYS265 - and then it worked)
+
+sudo chmod 700 /home/sys265/.ssh
+
+sudo chmod 600 /home/sys265/.ssh/authorized_keys
+
+sudo chown -R sys265:sys265 /home/sys265/.ssh
+
+```
+
+### Now test your manual configuration `web01->docker01`.
 
 
 
