@@ -77,6 +77,56 @@ To edit the URL to include username and the token
 git remote set-url origin https://`USERNAME`:`TOKEN`@github.com/`USERNAME`/`REPOSITORY`
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ff24d9ca-ab94-4eee-823b-49f14344ba32)
+
+*** 
+
+### Now that is fixed, add and push the files into the repository
+
+```
+git add .
+
+git push .
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c2160959-2065-45f9-9da9-f38b930d81a8)
+
+***
+
+## `Deliverable 1.  A screenshot similar to the following that shows the configuration files (not your wiki) added to your GitHub site.  Note how the README.md is displayed`
+* The reason why it says yesterday is that the files found inside of the Docker01 repository were made yesterday, but it was pushed today
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c3703261-8e80-4623-a2d9-6e70ef849fc2)
+
+***
+
+## Git clone
+
+### Once pushed, you can always recover files deleted locally by doing a git checkout.  Delete the README.md file from the local repo on docker01.
+
+***
+
+## `Deliverable 2.  Provide a screenshot similar to the one above`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/53171f31-8f5a-48ed-8cf1-d7d10e23d10f)
+
+***
+
+## Git on Windows
+
+### Install the 64-bit version of Git on mgmt01 using defaults.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/37ee4f82-47bd-4db4-bff7-6c0bbc933b99)
+
+***
+
+## Clone your repo on mgmt01
+
+### Find and execute git-bash, and then clone your repo in much the same way as you did on docker01.
+
+
+
+
 
 
 
