@@ -347,6 +347,6 @@ exit
 
 ***
 
-`Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.`
+## `Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.`
 
-[Link to my updated secure-ssh.sh file can be found here](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/blob/main/linux/centos7/secure-ssh.sh)
+### [Link to my updated secure-ssh.sh file can be found here](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/blob/main/linux/centos7/secure-ssh.sh)
