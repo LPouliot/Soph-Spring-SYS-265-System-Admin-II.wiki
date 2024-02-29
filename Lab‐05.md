@@ -29,7 +29,6 @@ Replace the example repo and email with your own!
 
 * https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II
 * User: LPouliot
-* Pass: G_____
 * Email: lily.pouliot@mymail.champlain.edu
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/7c9d5bd5-90bb-44c6-b0cc-cac1d9862bc7)
