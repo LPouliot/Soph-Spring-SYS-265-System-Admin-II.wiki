@@ -16,7 +16,7 @@
 
 ***
 
-# `Part 1.  GIT`
+# `Part 1. GIT`
 
 ### Install git on docker01
 
