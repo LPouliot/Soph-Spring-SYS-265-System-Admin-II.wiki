@@ -229,9 +229,29 @@ sudo git clone https://USERNAME:TOKEN@github.com/USERNAME/REPOSITORY
 
 ### Then Add, commit, and push (with sudo)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d57997a6-6a7c-4ac0-b29e-f243e38e068d)
 
+***
 
+## `Deliverable 6.  Provide a screenshot that shows your submitted secure-ssh.sh file`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e7923d55-e747-4845-ab65-72f38efb5703)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8f72c406-9a22-4293-9017-f1d635da8c19)
+
+***
+
+## RSA keypair
+
+## Note: if I see a private key in your repo, you will get a 0 on this assignment.
+
+### Create an RSA Keypair on web01, with no passphrase required.  Copy the `PUBLIC` key to the local repo, see the last two lines.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b390ba15-05cc-4d80-8ba5-b07d1ec075d4)
+
+### Now add, commit and push your web01 modifications.  
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/970b432e-ef69-4a7a-b891-952cb97a1e35)
 
 
 
