@@ -172,7 +172,7 @@ Git for Window Release notes: C:\Progam Files\Git\ReleaseNotes.html
 
 ### Oops ... the intent was to put the actual hostname in the README file.  Figure out the correct use of echo to make that happen.  
 
-* ehco $(hostname) >> README.md 
+* echo $(hostname) >> README.md 
 
 
 
