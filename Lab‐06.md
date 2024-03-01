@@ -43,3 +43,10 @@ Create the following Linux accounts:
 ### Regular Setup
 Not domain joined
 
+***
+
+## `Controller setup`
+
+### Needed Items:
+
+* Ip Addr- 10.0.5.90 
