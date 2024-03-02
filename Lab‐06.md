@@ -26,9 +26,9 @@
 ### Networking
 * controller 10.0.5.90
 
-* ansible1 10.0.5.91
+* ansible01 10.0.5.91
 
-* ansible2 10.0.5.92 
+* ansible02 10.0.5.92 
 
 
 ### Linux Accounts
@@ -45,7 +45,7 @@ Not domain joined
 
 ***
 
-## `Controller setup`
+## `controller setup`
 
 ### Needed Items:
 
@@ -173,8 +173,13 @@ sudo service ssh start
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f3a28d04-47e5-4df2-acb7-f7d78e06645d)
 
 
+***
 
+## `ansible01 setup`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/468e56b6-d7d0-49ce-99d4-e86f7c8f2420)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c99f34e-ac58-4634-881c-720b71d3c3b6)
 
 
 
