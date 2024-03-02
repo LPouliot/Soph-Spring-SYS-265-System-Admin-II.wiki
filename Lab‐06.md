@@ -8,7 +8,7 @@
 
 # `Lab | Automation with Ansible`
 
-## Don't forget to add the VM to WAN and set a Snapshot!
+## `Don't forget to add the VM to LAN and set a Snapshot!`
 
 ### Systems Administration 1 featured a very short introduction to Automation of Linux Administration using Ansible.  We will extend this in Systems Administration 2, to include more advanced topics as well as the inclusion of Windows.  We will control our heterogeneous server environment using Ansible on Ubuntu.
 
@@ -50,3 +50,137 @@ Not domain joined
 ### Needed Items:
 
 * Ip Addr- 10.0.5.90 
+* Add: 10.0.5.200/24
+* Gateway: 10.0.5.2
+* DNS Server: 10.0.5.5
+* Domain: lily.local
+* Create a named sudo user lily, & another sudo user named ‘deployer’
+* Add it to the DNS server 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/543ee002-ee9d-44d4-b22f-5e93fe760b09)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/64db96aa-ef62-49e0-a0a3-4ed20ceeaf33)
+
+### Since this is Ubuntu, instructions from a past [lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9004) can help with instructions. 
+
+```
+cd /etc/netplan
+
+vi 00-installer-config.yaml 
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/563b495a-bf10-4465-a146-aea2b5cafd31)
+
+### To check and make sure there are no errors 
+
+```
+sudo netplan apply
+```
+
+### To change hostname to controller-lily
+
+```
+sudo vi /etc/hostname
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ee57f292-d898-4f2d-8a5c-aada733438ff)
+
+### Adding a sudo user lily 
+
+```
+sudo adduser lily 
+
+sudo usermod -aG adm lily
+
+id lily
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/281766c2-6389-4dfb-ab59-e134f5421bdf)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/27386f77-3dc3-43f4-9d19-948562c402fd)
+
+
+### Adding a sudo user deployer
+
+```
+sudo adduser deployer
+
+sudo usermod -aG adm deployer
+
+id deployer
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0f7df5c3-08ec-4246-8727-46e28244ac6d)
+
+
+### Adding sudo to both lily and deployer
+
+```
+sudo usermod -aG sudo lily/deployer
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/cc973871-747d-4b76-9374-acc82e3ee5f2)
+
+
+### Update cloud.cfg to save the new hostname
+
+```
+su - lily/deployer
+
+sudo vi /etc/cloud/cloud.cfg
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4007ba2f-4c78-4454-8982-bfb16edb1081)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a346df67-2d98-423a-b6f1-36615b22fdbe)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6c2b7008-7f4d-4b63-9179-a3c946750958)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6cc22789-c3b7-485b-baa2-d7737c70bf5d)
+
+```
+sudo reboot
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/cbd8bfa6-397e-404e-b1eb-abd81c8054af)
+
+
+### Disable the SSH root login. PermitRootLogin yes replace the word Yes with the word No. Save and then reset the service
+
+```
+vi /etc/ssh/sshd_config
+
+sudo service ssh restart
+
+sudo service ssh start
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4f74acfc-8c56-47d2-97ea-a3f85390bed4)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/42b608a8-f4d4-4361-82d0-c07c0bd7dc2c)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6e839be8-a07a-4aee-b696-43c362d62c02)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4f8f9240-93fb-4c83-9bcc-42d7cc911dd7)
+
+
+### Adding controller-lily VM to the DNS
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a98c686e-88d1-42ac-950b-f32bfba8d2c3)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/61cd83ac-3194-4e78-afdc-0d6957530465)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f3a28d04-47e5-4df2-acb7-f7d78e06645d)
+
+
+
+
+
+
+
+
+
+
+
+
+
