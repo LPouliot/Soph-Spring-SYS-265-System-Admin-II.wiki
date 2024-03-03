@@ -45,12 +45,11 @@ Not domain joined
 
 ***
 
-## `controller setup`
+## `controller setup - Ubuntu`
 
 ### Needed Items:
 
-* Ip Addr- 10.0.5.90 
-* Add: 10.0.5.200/24
+* Ip Addr- 10.0.5.90/24
 * Gateway: 10.0.5.2
 * DNS Server: 10.0.5.5
 * Domain: lily.local
@@ -175,16 +174,75 @@ sudo service ssh start
 
 ***
 
-## `ansible01 setup`
+## `ansible01 setup - centos7`
+
+* Ip Addr- 10.0.5.91/24 
+* Gateway: 10.0.5.2
+* DNS Server: 10.0.5.5
+* Domain: lily.local
+* Create a sudo user named ‘deployer’
+* Add it to the DNS server 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/468e56b6-d7d0-49ce-99d4-e86f7c8f2420)
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c99f34e-ac58-4634-881c-720b71d3c3b6)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4457f649-f3fd-4d8f-987f-d5c19c10cc60)
+
+### Setting connections and hostname 
+
+```
+nmtui
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/3feba071-6d94-41cc-acd6-2b53c710ccc6)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/419f4cb2-7954-4f66-9a04-5932a32cc589)
+
+### Restart the network 
+
+```
+systemctl restart network
+```
+
+### Adding the deployer sudo user
+
+```
+useradd deployer
+
+passwd _____
+
+usermod -aG wheel lily
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/fe0a3063-5f24-45ea-9518-da8ddb327788)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/96f286b9-b7c7-4f2c-ad2e-4c4a0b205ed8)
+
+### Disabling root SSH
+
+```
+sudo -i
+
+vi /etc/ssh/sshd_config
+
+systemctl restart sshd
+
+systemctl start sshd
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/2215d3af-bda2-49bc-82d8-264e0e08f363)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b83a48f1-3a70-45cc-a64b-8c7737fca7a4)
+
+### Add to the DNS Server in Mgmt01 VM
 
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ddc95068-5500-4375-8117-276287efc2af)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0a5d9364-99a1-49b3-b491-d75fcc6e56eb)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e954dd93-be79-43f8-b484-6aa042f33840)
 
 
 
