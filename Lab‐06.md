@@ -210,9 +210,9 @@ systemctl restart network
 ```
 useradd deployer
 
-passwd _____
+passwd deployer
 
-usermod -aG wheel lily
+usermod -aG wheel deployer
 ```
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/fe0a3063-5f24-45ea-9518-da8ddb327788)
@@ -272,8 +272,22 @@ nmtui
 ### Restart the network 
 
 ```
-systemctl restart network
+systemctl restart NetworkManager
+
+systemctl status NetworkManager
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/453ec960-ad59-4c09-a3c2-eb4acd7d5803)
 
+### Adding the deployer sudo user
+
+```
+useradd deployer
+
+passwd deployer
+
+usermod -aG wheel deployer
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a3674cd2-c58c-4fed-8fa2-052a1e8a6188)
 
