@@ -244,6 +244,36 @@ systemctl start sshd
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e954dd93-be79-43f8-b484-6aa042f33840)
 
+***
+
+## `ansible02 setup - rocky`
+
+* Ip Addr- 10.0.5.92/24 
+* Gateway: 10.0.5.2
+* DNS Server: 10.0.5.5
+* Domain: lily.local
+* Create a sudo user named ‘deployer’
+* Add it to the DNS server 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5cd670e1-ae79-4938-94d9-fd2ed20d0f13)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6c2eba76-83f4-41ca-a402-548db4e0d194)
+
+### Setting connections and hostname 
+
+```
+nmtui
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f3703686-b8be-487f-8596-7fea4580cb8d)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a7256673-cad8-4b9d-9a91-584ce21bdc61)
+
+### Restart the network 
+
+```
+systemctl restart network
+```
 
 
 
