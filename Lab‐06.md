@@ -366,15 +366,40 @@ nano sys265
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/05e6bf64-7ed3-49d7-908c-86019f2ccbe5)
 
-### As the deployer user on controller, create an RSA keypair `with` a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2. [Done this in a previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9005#rsa-keypair)
+### As the deployer user on controller, create an RSA keypair `with` a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2. [Done this in a previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9005#rsa-keypair)  Another resource can be found [here](https://www.psychz.net/client/kb/en/how-to-generate-ssh-keys-on-linux.html#)
 
 ```
 ssh-keygen -t rsa -C "sys265"
 
-sudo cp ~/.ssh/id_rsa.pub .
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible01-lily
+
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible02-lily
+
+```
+### The id_rsa file is the private key and the id_rsa.pub is the public key
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/186a3c05-72af-4f01-ab2c-54d0364ebc51)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6258b8ab-df3b-473f-b1ce-d37229353cc6)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5edc032f-3147-4ef2-b51f-4ecfd0d256be)
+
+### ssh-agent allows you to decrypt your private key, in this case for 4 hours so that you only have to type your passphrase once every four hours. The eval command will test to see if ssh-agent is running, and if not, it will run it.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f0beb226-43d1-4362-9499-aeafc8768729)
+
+***
+
+## `Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot similar to the one below that shows passwordless authentication and then passwordless elevation to root on each system.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bca097e1-30af-4594-a342-615ef241d820)
+
+***
+
+## `First run`
 
 
-
+### Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping.  
 
 
 
