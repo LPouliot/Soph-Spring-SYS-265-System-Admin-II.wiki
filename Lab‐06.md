@@ -366,9 +366,12 @@ nano sys265
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/05e6bf64-7ed3-49d7-908c-86019f2ccbe5)
 
-### As the deployer user on controller, create an RSA keypair `with` a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+### As the deployer user on controller, create an RSA keypair `with` a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2. [Done this in a previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9005#rsa-keypair)
 
+```
+ssh-keygen -t rsa -C "sys265"
 
+sudo cp ~/.ssh/id_rsa.pub .
 
 
 
