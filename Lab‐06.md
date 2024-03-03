@@ -367,6 +367,7 @@ nano sys265
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/05e6bf64-7ed3-49d7-908c-86019f2ccbe5)
 
 ### As the deployer user on controller, create an RSA keypair `with` a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2. [Done this in a previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9005#rsa-keypair)  Another resource can be found [here](https://www.psychz.net/client/kb/en/how-to-generate-ssh-keys-on-linux.html#)
+* The -i is for identity, it didn't show up in the instructions referenced but I was being paranoid and added it 
 
 ```
 ssh-keygen -t rsa -C "sys265"
@@ -399,9 +400,27 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible02-lily
 ## `First run`
 
 
-### Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping.  
+### Setup the following directory hierarchy and inventory file on controller-lily.  The assumption is that ansible01-lily and ansible02-lily resolve via DNS.  Run the first ansible ping.  
 
+### Head into controller-lily in the deployer account 
 
+```
+pwd 
+
+mkdir -p ansible/roles
+
+cd ansible/
+
+echo ansible01/02-lily >> inventory.txt
+
+cat inventory.txt 
+
+ansible all -m ping -i inventory.txt
+```
+ 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/38db4c2e-ff06-41ac-8c43-e60c427a7f66)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d295311e-cd5f-4cc5-9f73-621712df4baa)
 
 
 
