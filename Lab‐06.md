@@ -291,3 +291,80 @@ usermod -aG wheel deployer
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a3674cd2-c58c-4fed-8fa2-052a1e8a6188)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a1245084-c70f-4303-a598-cf646ed7b1c3)
+
+
+### Disabling root SSH
+
+```
+sudo -i
+
+vi /etc/ssh/sshd_config
+
+systemctl restart sshd
+
+systemctl start sshd
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/64aebaff-40a8-40c4-ba0c-d18106e811bf)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e6653ac5-9b50-44a9-b0c3-29be2ef7f97c)
+
+### Add to the DNS Server in Mgmt01 VM
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/62314e60-62b1-46b0-abb1-584e026907cb)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e8488909-68c8-40a0-9bee-1864c50150c0)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/aa379a60-0249-45a7-b9f4-afb112a2b8c1)
+
+***
+
+## `Deliverable 1.  A screenshot similar to the one below showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu`
+
+### Reminder: controller doesn't have a 01 or 02 in the name.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e5fa361c-7dc0-4fc1-b595-00f7b5bf51da)
+
+***
+
+## `Deliverable 2.  Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.  Provide a screenshot similar to the one below.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b3406761-fccb-4a12-bf1d-40cab349948c)
+
+***
+
+## `Installing Ansible`
+
+### Use the command below to install ansible (staying in the root@controller-lily)
+
+```
+sudo apt install ansible sshpass python3-paramiko
+```
+
+***
+
+## `Deliverable 3.  Provide a screenshot similar to the one below, indicating a successful ansible installation:`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4cf5bfe9-9b86-409c-92ea-2943c1fa1aa4)
+
+***
+
+## `Create /etc/sudoers.d/sys265 on all Linux systems.`
+
+###  Although it is not uncommon to update /etc/sudoers directly, it is far easier to script the addition of a file to /etc/sudoers.d.  The following line allows the deployer sudo user to elevate without a password.
+
+```
+cd /etc/sudoers.d
+
+nano sys265
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b1ecf187-1f96-4d12-b4fc-ad4f5ed3ff90)
+
+
+
+
+
+
+
