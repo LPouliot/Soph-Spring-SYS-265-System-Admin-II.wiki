@@ -434,8 +434,30 @@ ansible all -m ping -i inventory.txt
 
 ### I will be testing out the -a "free -m" command, which shows how much memory each VM has, along with how much is used up and available. Resource for the command can be found [here](https://medium.com/@saurabhdahibhate50/mastering-ad-hoc-commands-in-ansible-a-comprehensive-guide-506e81dcd9b2)  
 
+```
+ansible all -a "free -m" -i inventory.txt
+```
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/581d3408-a234-49ea-b975-ef790d3dee13)
 
+
+***
+
+## `Update your inventory`
+
+### Update your inventory to categorize your ansible2 host by type.  Then test ping against just the hosts under the [webmin] tag
+
+```
+ansible webmin -m ping -i inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a9ba99b8-7dc6-4eb7-acc0-48ebd59824c7)
+
+***
+
+## `webmin playbook installation`
+
+### [Ansible galaxy](https://galaxy.ansible.com/) is similar to Docker Hub and contains a rich set of Ansible scripts.  We are going to use a relatively simple script that installs an administration tool on our Centos server.
 
 
 
