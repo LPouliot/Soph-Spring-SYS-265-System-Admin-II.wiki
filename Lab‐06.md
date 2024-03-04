@@ -422,6 +422,19 @@ ansible all -m ping -i inventory.txt
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d295311e-cd5f-4cc5-9f73-621712df4baa)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4dc7e9d8-5fa8-4342-a213-117f5a5e6d4e)
+
+### Try a few ad-hoc operating system commands similar to the use of id below.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/639a79f0-705f-45b3-9b84-a3326e76aef8)
+
+***
+
+## `Deliverable 5.  Provide a screenshot of one of your executed commands (not id)`
+
+### I will be testing out the -a "free -m" command, which shows how much memory each VM has, along with how much is used up and available. Resource for the command can be found [here](https://medium.com/@saurabhdahibhate50/mastering-ad-hoc-commands-in-ansible-a-comprehensive-guide-506e81dcd9b2)  
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/581d3408-a234-49ea-b975-ef790d3dee13)
 
 
 
