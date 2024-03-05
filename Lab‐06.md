@@ -521,6 +521,20 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ***
 
+## `Ansible Galaxy`
 
+### Head over to galaxy.ansible.com and spend some time looking for roles that are built for CentOS, Redhat or EL version 7.
+
+### First get rid of ansible02-lily since the next deliverable will be for ansible01-lily
+
+```
+cd ansible 
+
+nano inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c59e9f8d-7962-4045-96f5-9a9dbb0d34b8)
+
+### 
 
 
