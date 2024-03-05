@@ -459,6 +459,24 @@ ansible webmin -m ping -i inventory.txt
 
 ### [Ansible galaxy](https://galaxy.ansible.com/) is similar to Docker Hub and contains a rich set of Ansible scripts.  We are going to use a relatively simple script that installs an administration tool on our Centos server.
 
+## `Troubleshooting`
+
+### The command to install semuadmin.webmin was not working and I decided to check the ansible galaxy itself to find it but the github for that webmin role doesn't exist anymore. 
+
+### I decided to see if any other installation had the webmin role and I found oufy.webmin. The link to the website can be found [here](https://galaxy.ansible.com/ui/standalone/roles/oufy/webmin/install/) and the GitHub can be found [here](https://github.com/oufy-ansible-roles/webmin)
+
+### The download worked when I tried applying it to the command below 
+
+```
+ansible-galaxy install oufy.webmin -p roles/
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4d866dda-5921-4974-8fdd-9f0a7100674e)
+
+### Configure the inventory so that ansible2 is in the webmin group.  Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation. 
+
+
+
 
 
 
