@@ -503,3 +503,9 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ### Since both ideas above are not working, I will try  to use this loop-around with the instructions [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-webmin-on-centos-7)
 
+### I will be using ansible02-lily as the deliverable asked for it to only affect that VM
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/1c8cd93f-bf55-423b-9b2f-b405d281bf1f)
+
+
+
