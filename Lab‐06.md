@@ -497,5 +497,9 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ### Going to try and install Webmin and see if that helps. The instructions are found [here](https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-debian-10)
 
+***
 
+## `Troubleshooting`
+
+### Since both ideas above are not working, I will try  to use this loop-around with the instructions [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-webmin-on-centos-7)
 
