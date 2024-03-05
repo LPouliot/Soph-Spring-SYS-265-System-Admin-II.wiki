@@ -475,8 +475,27 @@ ansible-galaxy install oufy.webmin -p roles/
 
 ### Configure the inventory so that ansible2 is in the webmin group.  Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation. 
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5929b1ff-a8d6-4bd2-9477-9661d842d911)
 
+***
 
+## `Execute the playbook (may take a moment):`
+
+```
+cd ..
+
+ansible-playbook -i inventory.txt roles/webmin.yml
+```
+
+*** 
+
+## `Troubleshooting`
+
+### Kept getting an error when trying to use ansible-playbook 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e2da8c52-15b4-41b3-ba46-aaa8f5878625)
+
+### Going to try and install Webmin and see if that helps. The instructions are found [here](https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-debian-10)
 
 
 
