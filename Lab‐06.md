@@ -507,5 +507,20 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/1c8cd93f-bf55-423b-9b2f-b405d281bf1f)
 
+### Yippie This method works! 
+* Used the root and chaplain pass given with beginning VMs
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/7117d323-e9c0-4df4-a51b-ee8cce1a1fa3)
+
+***
+
+## `Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface like the one shown below:`
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/96dd6d07-c010-428b-b13a-41ee1a3059f6)
+
+***
+
+
 
 
