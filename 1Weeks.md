@@ -62,6 +62,6 @@
 >
 > [Lecture](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lecture%E2%80%9007)
 >
-> [Lab]()
+> [Lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9007)
 
 ***
