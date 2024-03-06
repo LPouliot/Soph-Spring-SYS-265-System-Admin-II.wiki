@@ -525,6 +525,8 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ### Head over to galaxy.ansible.com and spend some time looking for roles that are built for CentOS, Redhat or EL version 7.
 
+(I decided not to use this but it would be a cool project for later their website has a heck ton of cool stuff. [PHP Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/php/) and [geerlingguy website](https://ansible.jeffgeerling.com/#)
+
 ### First get rid of ansible02-lily since the next deliverable will be for ansible01-lily
 
 ```
@@ -535,6 +537,46 @@ nano inventory.txt
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c59e9f8d-7962-4045-96f5-9a9dbb0d34b8)
 
-### 
+### Added a new port 80 to the ansible01 firewall
+
+```
+sudo firewall-cmd --permanent --add-port=80/tcp
+
+sudo firewall-cmd --reload
+
+sudo firewall-cmd --query-port=80/tcp
+```
+
+### Downloading this role that creates a simple Apache server. The website on Ansible Galaxy can be found [here](https://galaxy.ansible.com/ui/standalone/roles/allanroque/deploy_apache_server/documentation/)
+* This role provides a straightforward Apache web server installation, perfect for testing and demonstration purposes. It's designed for simplicity, enabling quick deployment of an Apache environment suited for development, demos, or educational use.
+
+```
+cd ansible/roles
+
+ansible-galaxy role install allanroque.deploy_apache_server
+```
+
+### Creating a new yml file called apache.yml in the roles directory 
+
+```
+cd roles
+
+vi apache.yml
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/111d21ad-b780-4299-8e9f-d5dada81872a)
+
+
+***
+
+## `Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/9e4fae3a-263c-48d1-854a-17947b16ff1d)
+
+
+***
+
+## `Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.`
+
 
 
