@@ -651,7 +651,7 @@ ssh lily.pouliot-adm@lily.local@mgmt01-lily
 
 ***
 
-## Troubleshooting 
+## `Troubleshooting`
 
 ### The ssh kept freezing and wouldn't give me any output after giving it a few minutes to think. 
 
