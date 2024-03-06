@@ -657,5 +657,4 @@ ssh lily.pouliot-adm@lily.local@mgmt01-lily
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e38fe74a-20bd-4658-bc27-d3c62c8f758a)
 
-
-（◞‸◟ ）
+( ・⌓・ )
