@@ -599,6 +599,29 @@ In Systems Administration 1, we explored the basics of Linux automation with Ans
 
 ### Make sure OpenSSH is running on mgmt01
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d9d43030-a345-4e61-ac5c-e4965a783fcb)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e9e25dd7-accc-42d5-bfd9-a6866a71586c)
+
+### I don't see it there so I must install it first. One would install it in the following manner from an administrative powershell prompt:
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+
+Start-Service sshd
+
+Set-Service -Name sshd -StartupType 'Automatic'
+```
+
+***
+
+## `Troubleshooting` 
+
+### Keep getting this error that the add-windowscapability service cannot be started because it is disabled or because it has no enabled devices associated with it.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6df3b95d-2587-40cb-9adf-dd6814dc0bf1)
+
+
 
 
 
