@@ -525,7 +525,7 @@ ansible-playbook -i inventory.txt roles/webmin.yml
 
 ### Head over to galaxy.ansible.com and spend some time looking for roles that are built for CentOS, Redhat or EL version 7.
 
-(I decided not to use this but it would be a cool project for later their website has a heck ton of cool stuff. [PHP Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/php/) and [geerlingguy website](https://ansible.jeffgeerling.com/#)
+_I decided not to use this but it would be a cool project for later their website has a heck ton of cool stuff. [PHP Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/php/) and [geerlingguy website](https://ansible.jeffgeerling.com/#)_
 
 ### First get rid of ansible02-lily since the next deliverable will be for ansible01-lily
 
@@ -566,6 +566,11 @@ vi apache.yml
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/111d21ad-b780-4299-8e9f-d5dada81872a)
 
+```
+cd ..
+
+ansible-playbook -i inventory.txt roles/apache.yml
+```
 
 ***
 
@@ -577,6 +582,29 @@ vi apache.yml
 ***
 
 ## `Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/340f8809-5edb-45fd-ac0a-95a34ac62777)
+
+***
+
+## `Windows Automation`
+
+In Systems Administration 1, we explored the basics of Linux automation with Ansible. We will now see how Windows Administration can be achieved using the same framework.
+
+***
+
+## `Preparing MGMT01 for Ansible`
+
+### Beginning in Spring of 2021, we will start using SSH services on Windows Systems in lieu of WinRM, so these instructions may be different from ones you have seen before.  SSH has been pre-installed on MGMT01 and on WKS01 but is not typically default.
+
+### Make sure OpenSSH is running on mgmt01
+
+
+
+
+
+
+
 
 
 
