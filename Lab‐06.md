@@ -658,3 +658,15 @@ ssh lily.pouliot-adm@lily.local@mgmt01-lily
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e38fe74a-20bd-4658-bc27-d3c62c8f758a)
 
 ( ・⌓・ )
+
+
+### Savannah Ciak gave me this link to try out. It can be found [here](https://www.saotn.org/install-openssh-in-windows-server/)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/3b74df0d-7153-43dc-9caa-43f61e3eb133)
+
+
+
+
+
+
+
