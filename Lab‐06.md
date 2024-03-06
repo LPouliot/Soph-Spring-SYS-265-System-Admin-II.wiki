@@ -619,13 +619,43 @@ Set-Service -Name sshd -StartupType 'Automatic'
 
 ### Keep getting this error that the add-windowscapability service cannot be started because it is disabled or because it has no enabled devices associated with it.
 
+### I checked all of these sources below but they still would not get rid of the error
+* [Install OpenSSH]()
+* [How to Install SSH Server on Windows 2019]()
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6df3b95d-2587-40cb-9adf-dd6814dc0bf1)
 
+***
 
+### `Despite not getting that to work, the lab still manged to work on it's own`
 
+## `Set Powershell to be the Default Shell for SSH`
 
+### If you get a normal command prompt when logging in over SSH, Run the following 2 commands to change the ssh shell to powershell (*Could Copy/Paste this, instead of typing)
 
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a166bccb-bf2f-4019-b174-b06b86210fa2)
+ 
+***
+
+## `SSH into mgmt01`
+
+```
+ssh lily.pouliot-adm@lily.local@mgmt01-lily
+```
+
+***
+
+## Troubleshooting 
+
+### The ssh kept freezing and wouldn't give me any output after giving it a few minutes to think. 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e38fe74a-20bd-4658-bc27-d3c62c8f758a)
 
 
 
