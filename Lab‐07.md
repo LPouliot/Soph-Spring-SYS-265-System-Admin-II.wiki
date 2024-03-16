@@ -119,4 +119,28 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6ed2e1d7-d2c8-4307-b90d-5e225e8ff871)
 
+***
+
+### `Via Group Policy Management feature on MGMT (You may need to install this), create a new GPO named ‘Deploy SW’ within the Software Deploy OU.`
+
+### Adding the feature since it was not downloaded already 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e558d3af-bbe0-4b50-b713-56a7c874c06a)
+
+### Found in tools > Group policy management 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5d2e4af2-91bf-4d6b-a6d7-69e45c2f7c36)
+
+### Forest > lily.local > Click on Software Deploy > Create a GPO on this domain
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5f6c504a-b946-40a0-b013-dee32b3c9b0d)
+
+
+### Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
+* This can be found by clicking edit on the newly created policy 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/af674502-ceed-485d-9a4b-3c969723e75e)
+
+
+
 
