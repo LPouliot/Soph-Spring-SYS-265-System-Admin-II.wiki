@@ -57,7 +57,7 @@ Move-ADobject 'CN=WKS01-LILY,OU=Test OU,DC=lily,DC=local' -TargetPath 'OU=Softwa
 get-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" | 
     set-ADOrganizationalUnit –ProtectedFromAccidentalDeletion $false
 
-Remove-ADOrganizationalUnit -Name "Test OU" -Path "DC=lily,DC=local" 
+Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -Confirm:$false
 ```
 
 ### Steps from adding the new OU to removing the accidental deletion from Test OU 
@@ -75,6 +75,32 @@ Remove-ADOrganizationalUnit -Name "Test OU" -Path "DC=lily,DC=local"
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bf672e01-2cb2-4876-aaa9-366c2ead8a20)
 
 ***
+
+## `Deliverable 1.  Screenshot showing only your Powershell commands & output on AD01 via MGMT01:`
+* Creating another OU called Software Deploy under your domain.local 
+* Moving WKS01 and your regular named account into it, and then
+* Deleting the Test OU 
+* Extra Cyber Karma if you successfully craft this within an optional .ps1 script.
+
+### (Did all above other than the last extra-credit section)
+
+***
+
+## `Deploying Software via GPO`
+
+### One popular GPO feature is deploying software across an AD domain.
+
+### On MGMT01, download the current Putty x64-bit Windows Installer Package.
+* Putty has already been downloaded on this VM
+
+### Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
+* Need a refresher on how to create & test shares? Here’s a lab from an earlier semester’s [SYS-255](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit).
+
+### Path:
+* Server Manager > File and Storage Services > Shares > Tasks > New Share
+* SMB Share - Quick >  
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b6f8039c-2db4-423d-8a63-0b69260a5472)
 
 
 
