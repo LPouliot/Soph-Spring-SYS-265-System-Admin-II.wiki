@@ -117,7 +117,8 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 ### Through WKS01-lily
 * Had to log into mgmt01-lily through my lily.pouliot-adm (named domain admin) account when using the command ```\\mgmt01-lily.lily.local\Software``` in the folder 
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6ed2e1d7-d2c8-4307-b90d-5e225e8ff871)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a3286821-5951-427f-9112-8982386b68cd)
+
 
 ***
 
