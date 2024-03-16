@@ -114,7 +114,9 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 
 ## `Deliverable 2.  Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:`
 
-
+### For WKS01-lily 
+* signing out of Lily-Admin account
+* 
 
 
 
