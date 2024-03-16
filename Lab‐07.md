@@ -96,6 +96,7 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 ### Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
 
 ### Need a refresher on how to create & test shares? Here’s a lab from an earlier semester’s [SYS-255](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit).
+* ALSO I used my old lab from SYS-255 [here](https://github.com/LPouliot/Soph-Fall-SYS-255-System-Admin-I/wiki/Lab_07)
 * Used this to add roles and features that were needed for mgmt01-lily 
 
 ### Path:
@@ -141,6 +142,67 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 * This can be found by clicking edit on the newly created policy 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/af674502-ceed-485d-9a4b-3c969723e75e)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/97816317-e892-4cab-90a4-387019299d1e)
+
+### A completed assigned package should look like below. Then close the GPO Management Editor.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/cc2406f9-8759-47d9-b32a-4faf28a3ba8a)
+
+
+### With the new GPO setting, run “gpupdate /force” on WKS01, and then allow the restart when prompted. As always, read the message MS provides to understand why.
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e9a6a712-380b-46eb-87ce-9436b453863a)
+
+
+### Log on WKS01 under your regular named account, and voila ... your new GPO installed Putty.
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/48cbb492-9a5d-4f1d-abd9-921a8fb349e9)
+
+
+***
+
+## `Deliverable 3:`
+
+## `One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.`
+* Event Viewer > Windows logs > System > Filter Current Log 
+* In this filter: 
+* * Event level = Information
+* * Event Sources = Application Management Group Policy 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/55ea38c7-9dc3-4ac6-89b5-e2e30ae0132a)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f5c6773e-992b-45c0-aa81-5a54794f2a5a)
+
+
+## `One screenshot of Powershell displaying the only single System information event log from source Application Management Group Policy which validates “The install of application PuTTY release 0.80 (64-bit) from policy Deploy SW succeeded” on WKS01.`
+* Miranda's Github helped find the specific command needed. The lab can be found [here](https://github.com/mirpag/Tech_Journal/wiki/AD-GPO)
+
+```
+Get-EventLog -LogName System -InstanceId 308
+
+( 308 is found in the EventID section in Event Viewer along with the other event info )
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/202fa74c-249c-4456-89f5-3c1f2c998ab6)
+
+*** 
+
+## `Deliverable 4.  Provide a link to your Tech Journal that covers at least the following:`
+* Creating an OU via powershell
+* Deleting an OU via powershell (and any issues)
+* Moving Items to a new OU (via powershell or gui)
+* Searching the Event Log using Powershell
+
+
+
+
+
+
+
+
 
 
 
