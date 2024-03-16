@@ -114,10 +114,9 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 
 ## `Deliverable 2.  Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:`
 
-### For WKS01-lily 
-* signing out of Lily-Admin account
-* 
+### Through WKS01-lily
+* Had to log into mgmt01-lily through my lily.pouliot-adm (named domain admin) account when using the command ```\\mgmt01-lily.lily.local\Software``` in the folder 
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/6ed2e1d7-d2c8-4307-b90d-5e225e8ff871)
 
 
