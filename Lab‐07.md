@@ -94,13 +94,25 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=lily,DC=local" -Recursive -
 * Putty has already been downloaded on this VM
 
 ### Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in it, so users and computers (via GPO) can access & install it shortly.
-* Need a refresher on how to create & test shares? Here’s a lab from an earlier semester’s [SYS-255](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit).
+
+### Need a refresher on how to create & test shares? Here’s a lab from an earlier semester’s [SYS-255](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit).
+* Used this to add roles and features that were needed for mgmt01-lily 
 
 ### Path:
 * Server Manager > File and Storage Services > Shares > Tasks > New Share
-* SMB Share - Quick >  
+* SMB Share - Quick >  mgmt01-lily > share name: software or Users > configure 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b6f8039c-2db4-423d-8a63-0b69260a5472)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f9330994-074e-4001-adb8-90257ecebc09)
+
+### To find the folder, right click on Software and pick open share
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/673e9bc2-6def-45a2-b707-afb9faa04181)
+
+*** 
+
+## `Deliverable 2.  Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it, as below:`
 
 
 
