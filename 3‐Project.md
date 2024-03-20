@@ -1,6 +1,6 @@
 # Network Storage Project 
 
-Your team's job is to deploy a service (like Apache, IIS, mysql, Exchange ...) that uses a remote file system for its storage.  You can use a Distributed File System or a Centralized/Shared File System.
+Your team's job is to **deploy a service** (like Apache, IIS, mysql, Exchange ...) that **uses** a remote file system for its storage.  You can use a Distributed File System or a Centralized/Shared File System.
 
 Pick a topic and teammates today, and begin researching and integrating.  You will be demoing this project in much the same manner as you did for Network Management and Docker.
 
