@@ -56,7 +56,7 @@
 
 ***
 
-## Week 7: 
+## Week 7: AD
 
 > [Overview](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Overview%E2%80%9007)
 >
@@ -65,3 +65,11 @@
 > [Lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9007)
 
 ***
+
+## Week 8:  Advanced Files Services
+
+> [Overview](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Overview%E2%80%9007)
+>
+> [Lecture](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lecture%E2%80%9007)
+>
+> [Project](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9007)
