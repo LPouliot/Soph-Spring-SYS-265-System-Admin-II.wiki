@@ -55,7 +55,7 @@ These build instructions should be integrated into your tech-journal and should 
 
 ***
 
-## Admin notes
+## Admin notes:
 
 
 * A base team environment can be available should you need one, consisting of:
