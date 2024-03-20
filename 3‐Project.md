@@ -25,9 +25,9 @@ If vcenter2.cyber.local solution does not work, then team needs to re-assess pro
 
 ## Requirements:
 
-1)  Pick a topic that meets the constraints criteria (see rubric). If you are in doubt, ask the instructor.
+1.)  Pick a topic that meets the constraints criteria (see rubric). If you are in doubt, ask the instructor.
 
-2)  Develop a presentation that contains:
+2.)  Develop a presentation that contains:
 
 * An overview with a high level architecture drawing
 * Description of the major components
@@ -37,14 +37,14 @@ If vcenter2.cyber.local solution does not work, then team needs to re-assess pro
 * It’s own slide deck, included with overall documentation
 * Can include within video recording
 
-3)  Demo as a team recording
+3.)  Demo as a team recording
 
 * The demonstrators should orient the audience, and discuss and demonstrate their use case "live"
 * Demonstration includes the Test Script as realistic and live test procedure
 * Team Members have equal time within the recording
 * Provide a shared link to team’s demonstration video 
 
-4)  Build Docs and Reflection
+4.)  Build Docs and Reflection
 
 * Provide a shared GitHub link to your detailed build instructions, make sure you have a brief test script to guide you in your demonstration.  For guidance, see the example in the Appendix.here is the one created for GlusterFS:[GlusterFS-S17](https://docs.google.com/document/d/1wPiMf8K1QqA8AwKV5ZQ9KHDTo98vetb04hXbzuaSLhU/edit?usp=sharing)  (**THIS IS AN EXAMPLE; DO NOT USE GLUSTERFS AS YOUR TOPIC**).  
 * You can share your technical documentation for each team member, but your reflections should be your own.
