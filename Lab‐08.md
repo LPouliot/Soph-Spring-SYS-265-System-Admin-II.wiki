@@ -56,7 +56,23 @@ sconfig
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/3ff423f2-ccb2-47aa-a2df-cc21cbef3689)
 
 
+## `dfs02 setup`
 
+### Needed Items:
+
+* Ip Addr - 10.0.5.21
+* Netmask - 255.255.255.0
+* Gateway - 10.0.5.2
+* DNS Server - 10.0.5.5
+* Domain - lily.local
+* Computer Name - dfs01-lily
+* Administrator has a new password 
+* Add it to the DNS server
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/9225a385-925c-4458-ac5b-0e37cac980fa)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/46887054-92e4-4b2d-8e66-1e8f3a1478ec)
 
 
 
