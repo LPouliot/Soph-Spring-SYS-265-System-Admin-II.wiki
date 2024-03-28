@@ -121,6 +121,7 @@ For both Dfs01 and Dfs02:
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b72bb02e-e6c1-4930-b4aa-a5a6b2f23b05)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/70b6379f-5cf6-43ce-9015-0b2c0d5455ad)
 
 
 
