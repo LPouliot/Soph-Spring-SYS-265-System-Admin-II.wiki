@@ -47,8 +47,6 @@ Pass = The G and ( one
 sconfig
 ```
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4de56dd8-59b6-45a3-bec6-adbd60c6b596)
-
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/25dd26ef-fc88-44c8-9566-38eb1e4f26f0)
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/cba9257e-1c40-40fc-9fbe-986ab71f2767)
