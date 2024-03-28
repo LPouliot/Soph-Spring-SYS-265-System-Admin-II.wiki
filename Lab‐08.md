@@ -51,6 +51,8 @@ sconfig
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/25dd26ef-fc88-44c8-9566-38eb1e4f26f0)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/cba9257e-1c40-40fc-9fbe-986ab71f2767)
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/602e0ac0-4d2f-4a62-88f7-a197b4030ad4)
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c83abfa6-4748-4d28-8107-75225a8421f7)
