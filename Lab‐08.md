@@ -104,4 +104,10 @@ Solution for finding a domain user, using the `lily.pouliot-adm account` from Mg
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b7f60609-bebe-4f61-b418-4349fd0bf26d)
 
 
+## `Adding both VMs to Server Manager in Mgmt01`
+
+Server Manager > All Servers > Manage > Add Servers 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/201e02da-1ab4-4782-be2c-e07a9102ffda)
+
 
