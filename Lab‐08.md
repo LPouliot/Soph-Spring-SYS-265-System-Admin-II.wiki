@@ -124,5 +124,8 @@ For both Dfs01 and Dfs02:
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/70b6379f-5cf6-43ce-9015-0b2c0d5455ad)
 
 
+## `Create 2 shared folders`
+
+Via Computer Management on DFS1, create a new Share named ‘dfs1’ with a folder path of C:\dfs1 which allows Domain Admins full access & others read-only access.
 
 
