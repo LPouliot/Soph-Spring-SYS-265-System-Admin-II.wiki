@@ -91,6 +91,11 @@ sconfig
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b51d79aa-8a4c-48d1-9f1d-324fbed228de)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/7cf498a3-2a6e-4106-82c0-a24e46d9bf17)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/490767bc-9df6-4607-8cbf-2ff16c2645a4)
+
+
 
 
 
