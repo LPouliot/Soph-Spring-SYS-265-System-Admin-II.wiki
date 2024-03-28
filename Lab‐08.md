@@ -47,13 +47,11 @@ Pass = The G and ( one
 sconfig
 ```
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/822057dc-8185-4299-8ab6-a5705702e380)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4de56dd8-59b6-45a3-bec6-adbd60c6b596)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/7ebaa5cf-77f4-408a-a42e-ee3337a99fa9)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/25dd26ef-fc88-44c8-9566-38eb1e4f26f0)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ce0e9986-e82a-415f-92a4-f542eb3288a3)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/3ff423f2-ccb2-47aa-a2df-cc21cbef3689)
 
 
 ## `dfs02 setup`
