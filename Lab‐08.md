@@ -78,6 +78,8 @@ sconfig
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/46887054-92e4-4b2d-8e66-1e8f3a1478ec)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/1a530a01-2d31-4329-b130-0b7bbb6986dc)
+
 
 
 
