@@ -55,7 +55,9 @@ sconfig
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c83abfa6-4748-4d28-8107-75225a8421f7)
 
-### Solution for finding a domain user, using the `lily.pouliot-adm account` from Mgmt01-lily seemed to work and allowed dfs01-lily to enter the lily.local domain
+### Troubleshooting with trying to let the VM into the lily.local domain
+
+Solution for finding a domain user, using the `lily.pouliot-adm account` from Mgmt01-lily seemed to work and allowed dfs01-lily to enter the lily.local domain
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c99dd6d-c905-4ddb-9b1e-93c951a3afb5)
 
@@ -95,7 +97,9 @@ sconfig
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/490767bc-9df6-4607-8cbf-2ff16c2645a4)
 
+### Troubleshooting with trying to let the VM into the lily.local domain
 
+Solution for finding a domain user, using the `lily.pouliot-adm account` from Mgmt01-lily seemed to work and allowed dfs01-lily to enter the lily.local domain
 
 
 
