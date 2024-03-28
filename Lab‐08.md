@@ -101,6 +101,7 @@ sconfig
 
 Solution for finding a domain user, using the `lily.pouliot-adm account` from Mgmt01-lily seemed to work and allowed dfs01-lily to enter the lily.local domain
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b7f60609-bebe-4f61-b418-4349fd0bf26d)
 
 
 
