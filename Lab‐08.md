@@ -116,6 +116,11 @@ Server Manager > All Servers > Manage > Add Servers
 
 Make sure to install the file server role on both DFS1 and DFS2.
 
+For both Dfs01 and Dfs02:
+* Left-click on VM in All Servers > Add Roles and Features
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/b72bb02e-e6c1-4930-b4aa-a5a6b2f23b05)
+
 
 
 
