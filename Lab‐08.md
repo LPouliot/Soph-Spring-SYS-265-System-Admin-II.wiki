@@ -110,4 +110,13 @@ Server Manager > All Servers > Manage > Add Servers
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/201e02da-1ab4-4782-be2c-e07a9102ffda)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a3a3c39a-14e1-47ac-b773-787033bf4d77)
+
+## `File Server Role`
+
+Make sure to install the file server role on both DFS1 and DFS2.
+
+
+
+
 
