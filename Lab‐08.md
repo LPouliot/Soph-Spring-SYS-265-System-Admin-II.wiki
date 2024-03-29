@@ -143,17 +143,17 @@ Computer management > Shared folders > right click Shares > New Share
 
 ### For dfs02-lily
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5e3221ef-663d-4f2d-9258-62213d8b9731)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/990fca98-962c-4af9-a487-925806414807)
 
-
-
-
-
-
-
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f62f4e9e-2c75-4148-8118-273c4577b180)
 
 
 ### Result 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bffc5c3c-2063-4819-ae95-f65cc4c8685c)
+
 
 
 
