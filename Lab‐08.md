@@ -149,10 +149,13 @@ Computer management > Shared folders > right click Shares > New Share
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f62f4e9e-2c75-4148-8118-273c4577b180)
 
-
 ### Result 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bffc5c3c-2063-4819-ae95-f65cc4c8685c)
+
+
+On WKS01 under your AD named-adm account, you should be able to access the two new shares. Create a file in each similar to that shown below.
+
 
 
 
