@@ -166,10 +166,65 @@ On WKS01 under your AD named-adm account, you should be able to access the two n
 
 ## `Install DFS`
 
-Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01. 
+### Install DFS Management Tools feature as a Remote Server Admin tool for file services on **MGMT01**. 
 
-Add the two server roles DFS Namespace and DFS Replication for file and storage services on MGMT01. 
+### Add the two server roles DFS Namespace and DFS Replication for file and storage services on **MGMT01**. 
 
-Add DFS Replication server role to both DFS1 and DFS2. Open the DFS Management Console under file & storage services on MGMT01.
+Server Manager > Add Roles and Features > Server Roles > File and Storage Services > File and iSCSI Services > DFS Replication and DFS Namespace
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/da523cea-d0d0-42c4-b739-d96e87afbb64)
+
+For Features > Remote Server Administration Tools > Role Administration Tools > File Services Tools > DFS Management Tools
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d7da0fb4-145c-4a86-98dd-18235d13dbcb)
+
+
+### Add DFS Replication server role to both **DFS1 and DFS2**.
+
+Server Manager > Add Roles and Features > Server Roles > File and Storage Services > File and iSCSI Services > DFS Replication
+
+FOR BOTH DFS01 AND 02
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/706e06e7-403e-469b-a874-520dc8e4715f)
+
+
+### Open the DFS Management Console under file & storage services on MGMT01.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/3efb62ec-d7cb-48a3-8a4e-53f3f0f6d9ff)
+
+
+## `Configure DFS Namespace`
+
+### Create a new DFS Namespace on MGMT01, making it a namespace server.
+
+### Name the namespace “dfsshare”, editing the share permissions to allow all users read & write to a local path of C:\DFSRoots\dfshare for a domain-based namespace. See screenshot below.
+
+Namespaces > New Namespace > all users have read and write permissions
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/caf8942d-2579-48dd-85ad-319773c00fbc)
+
+In edit settings
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ee5a1229-8ff3-4d67-af54-9d69690a385c)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/29c077a7-d845-4928-8569-0417ee747aa2)
+
+
+## `Deliverable 2. Screenshot showing your domain-based DFS namespace with MGMT01 as a nameserver`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4f7f3a79-bc6a-498c-8350-576bf16546b3)
+
+
+## `Creating a folder in the DFS Namespace`
+
+### Create a new folder in your DFS Namespace called “SYS265”, and add Folder Targets from DFS1 and DFS2.
+
+Right-click new namespace > New Folder 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5c9eb473-3eb8-40e4-877d-f216969187cf)
+
+
+
+
 
 
