@@ -158,8 +158,18 @@ On WKS01 under your AD named-adm account, you should be able to access the two n
 * Log into lily.pouliot-adm account 
 
 
+## `Deliverable 1. Screenshot showing WKS01 accessing two new shares and files as above alternatively you can show GUI screenshots.` 
+* I had to redo it so that's why it's showing the directory and what's already inside of it
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5cb4cab3-64d8-4cee-945b-ca7bc6b5f53d)
 
 
+## `Install DFS`
 
+Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01. 
+
+Add the two server roles DFS Namespace and DFS Replication for file and storage services on MGMT01. 
+
+Add DFS Replication server role to both DFS1 and DFS2. Open the DFS Management Console under file & storage services on MGMT01.
 
 
