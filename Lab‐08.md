@@ -155,6 +155,8 @@ Computer management > Shared folders > right click Shares > New Share
 
 
 On WKS01 under your AD named-adm account, you should be able to access the two new shares. Create a file in each similar to that shown below.
+* Log into lily.pouliot-adm account 
+
 
 
 
