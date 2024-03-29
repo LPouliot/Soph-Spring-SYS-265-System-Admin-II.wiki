@@ -128,4 +128,33 @@ For both Dfs01 and Dfs02:
 
 Via Computer Management on DFS1, create a new Share named ‘dfs1’ with a folder path of C:\dfs1 which allows Domain Admins full access & others read-only access.
 
+Computer management > Shared folders > right click Shares > New Share
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5b418882-89d4-412d-a83c-3a5802274a59)
+
+### For dfs01-lily 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/9374afe1-e07c-4b6f-83d4-b8e084779d47)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/be466266-8991-444e-b3c6-818c7c066638)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ad3ec285-0dd9-43c9-8af2-cbc2f9c89a9c)
+
+
+### For dfs02-lily
+
+
+
+
+
+
+
+
+
+
+
+### Result 
+
+
+
 
