@@ -163,8 +163,8 @@ Server Manager > Right click dfs02 VM > Computer management > Shared folders > r
 
 On WKS01 under your AD named-adm account, you should be able to access the two new shares. Create a file in each similar to that shown below.
 * Log into lily.pouliot-adm account 
-* Name of directory 1 - \\dfs01-lily.lily.local\dfs1
-* Name of directory 2 - \\dfs02-lily.lily.local\dfs2
+* Name of directory 1 - `\\dfs01-lily.lily.local\dfs1`
+* Name of directory 2 - `\\dfs02-lily.lily.local\dfs2`
 
 ## `Deliverable 1. Screenshot showing WKS01 accessing two new shares and files as above alternatively you can show GUI screenshots.` 
 * I had to redo it so that's why it's showing the directory and what's already inside of it
