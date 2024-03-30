@@ -224,7 +224,8 @@ Right-click new namespace > New Folder > used the named dfs folder \\MGMT01-LILY
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5c9eb473-3eb8-40e4-877d-f216969187cf)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/50eff6b2-f5da-4664-b2f0-42c6dfe07ffb)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/607f23da-b7d3-48bc-b5a4-329ec1980c02)
+
 
 ### Yes, you will want to create a replication group to sync the folder targets. 
 
