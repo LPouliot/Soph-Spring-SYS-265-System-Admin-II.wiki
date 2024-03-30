@@ -131,6 +131,12 @@ For both Dfs01 and Dfs02:
 
 Via Computer Management on **DFS1**, create a new Share named ‘dfs1’ with a folder path of C:\dfs1 which allows Domain Admins full access & others read-only access.
 
+## `Troubleshooting`
+
+I kept getting this error below 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/871016ec-f6d7-41f8-b484-db820edb6584)
+
 Server Manager > Right click dfs01 VM > Computer management > Shared folders > right click Shares > New Share
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5b418882-89d4-412d-a83c-3a5802274a59)
