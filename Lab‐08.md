@@ -158,9 +158,7 @@ Server Manager > Right click dfs01 VM > Computer management > Shared folders > r
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ff55c58e-8cd2-4963-aa4d-ad9dc55eca34)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f81ebc58-faee-469f-975f-bb015a751b26)
-
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/f2e8a695-2310-4ea2-8a14-407d1b86b4bb)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/73abdf0a-a6a2-4a3b-be85-abde01586ad2)
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ad3ec285-0dd9-43c9-8af2-cbc2f9c89a9c)
 
