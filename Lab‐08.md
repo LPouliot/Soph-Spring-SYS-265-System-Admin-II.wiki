@@ -219,7 +219,8 @@ In edit settings
 
 ### Create a new folder in your DFS Namespace called “SYS265”, and add Folder Targets from DFS1 and DFS2.
 
-Right-click new namespace > New Folder > used the named dfs folder \\MGMT01-LILY\dfs(1 or 2)
+Right-click new namespace > New Folder > used the named dfs folder \\MGMT01-LILY\dfs1 
+* Only \\MGMT01-LILY\dfs1 as trying to add dfs2 gives an error
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5c9eb473-3eb8-40e4-877d-f216969187cf)
 
