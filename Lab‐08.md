@@ -16,6 +16,8 @@ There are two new Server Core 2019 VMs in your environment. So, you know what th
 
 ## `Troubleshooting`
 
+I thought it was a good idea to log out of my /administrator account because I thought it would work but the password I always used suddenly stopped working. 
+To change the password (even though It has been working until now) can be found [here](https://answers.microsoft.com/en-us/windowserver/forum/all/i-need-to-recover-or-reset-the-administrator/cc58bd18-d1e0-4730-8508-4d4a326c8945)
 
 
 ## `Networking`
