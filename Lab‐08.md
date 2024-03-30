@@ -14,6 +14,10 @@
 
 There are two new Server Core 2019 VMs in your environment. So, you know what that means: provision them, joined to the AD Domain, and managed via MGMT01. You may pick your own available LAN-based IP addresses for these systems, from .25 down. And as always, parse through the lab thoroughly. 
 
+## `Troubleshooting`
+
+
+
 ## `Networking`
 
 dfs01 -  10.0.5.20
