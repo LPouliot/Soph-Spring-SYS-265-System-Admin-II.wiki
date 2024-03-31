@@ -72,7 +72,7 @@ These build instructions should be integrated into your tech-journal and should 
 ***
 ***
 
-# Group
+# Group:
 
 ### Savannah Ciak and James Nihcolls
 
@@ -80,4 +80,53 @@ These build instructions should be integrated into your tech-journal and should 
 
 ### [Notes created for the project](https://docs.google.com/document/d/1YHRQ57ltE4w2cIxBoh0IoCTjGG6ItWMg9dDcs4W9fFg/edit)
 
+# Gameplan:
+
+### Using OpenAFS and Puppet 
+
+OpenAFS:
+
+* OpenAFS provides a distributed file system solution that allows users to store and manage files across multiple servers in a network. This can be useful for various applications and services that require shared file storage across different machines.
+
+
+Puppet:
+
+* Puppet is a configuration management tool that allows users to automate the deployment, configuration, and management of systems and applications.
+
+### Steps:
+
+**Installation and Configuration:**
+Install Puppet on the Puppet master server and Puppet agent nodes according to system's requirements. ( Follow the official Puppet documentation for installation instructions.) 
+Install OpenAFS on the systems, ensuring that the necessary client components are installed to access AFS volumes
+
+
+**Puppet Module Development:**
+Develop Puppet modules to manage configurations, packages, services, and other resources on your systems.
+Ensure that your Puppet modules are compatible with the file paths and configurations used by OpenAFS. You may need to adjust file paths or permissions to accommodate OpenAFS.
+
+
+**File Management:**
+Configure Puppet to manage files and directories that reside on AFS volumes. Puppet should be able to create, modify, and delete files as needed.
+Test file management operations to ensure they behave as expected when interacting with OpenAFS.
+
+
+Package Management:
+Utilize Puppet to install, upgrade, or remove packages on your systems, taking into account any dependencies or conflicts related to OpenAFS.
+Test package management operations to ensure they work correctly in conjunction with OpenAFS.
+
+
+Service Management:
+Configure Puppet to manage services that depend on OpenAFS, such as AFS client services or applications that utilize AFS volumes.
+Ensure that Puppet can start, stop, and manage the status of services associated with OpenAFS.
+
+
+Testing and Validation:
+Test your Puppet configurations thoroughly to ensure they work as expected on systems using OpenAFS.
+Validate that Puppet can manage files, packages, and services without causing conflicts or issues with OpenAFS functionality.
+Verify that changes made by Puppet are properly applied and do not disrupt access to AFS volumes.
+
+
+Monitoring and Maintenance:
+Implement monitoring to track Puppet-managed configurations and detect any issues that may arise.
+Regularly maintain and update your Puppet configurations to ensure they remain compatible with changes to OpenAFS or other system components.
 
