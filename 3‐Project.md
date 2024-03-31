@@ -69,6 +69,8 @@ These build instructions should be integrated into your tech-journal and should 
 * Instructors will reserve the right to grade individually, if the above becomes an issue
 
 ***
+***
+***
 
 # Group
 
