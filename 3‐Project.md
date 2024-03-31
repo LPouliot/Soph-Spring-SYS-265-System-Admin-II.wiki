@@ -93,6 +93,15 @@ Puppet:
 
 * Puppet is a configuration management tool that allows users to automate the deployment, configuration, and management of systems and applications.
 
-### Steps:
+### Networking for Puppet01-lily VM
+* Following the lab [here](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9004)
+
+IP - 10.0.5.15
+
+DNS - 10.0.5.2
+
+Gateway - 10.0.5.5
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d90a20e0-42db-45d0-a675-ab31ad7a2ab6)
 
 
