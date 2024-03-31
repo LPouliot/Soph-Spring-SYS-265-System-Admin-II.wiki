@@ -68,6 +68,10 @@ These build instructions should be integrated into your tech-journal and should 
 * It is expected that every team member shares objectives and thus shares effort.
 * Instructors will reserve the right to grade individually, if the above becomes an issue
 
+***
 
+# Group
+
+### Savannah Ciak and James Nicoles 
 
 
