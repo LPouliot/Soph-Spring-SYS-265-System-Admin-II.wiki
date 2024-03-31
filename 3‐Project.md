@@ -72,6 +72,10 @@ These build instructions should be integrated into your tech-journal and should 
 
 # Group
 
-### Savannah Ciak and James Nicoles 
+### Savannah Ciak and James Nihcolls
+
+# Final Project Github [Here](https://github.com/JNicholls2026/SYS-265-Puppet-Automation-with-OpenAFS/wiki)
+
+### [Notes created for the project](https://docs.google.com/document/d/1YHRQ57ltE4w2cIxBoh0IoCTjGG6ItWMg9dDcs4W9fFg/edit)
 
 
