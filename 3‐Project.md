@@ -84,9 +84,9 @@ These build instructions should be integrated into your tech-journal and should 
 
 ### Using OpenAFS and Puppet 
 
-OpenAFS:
+MooseFS
 
-* OpenAFS provides a distributed file system solution that allows users to store and manage files across multiple servers in a network. This can be useful for various applications and services that require shared file storage across different machines.
+*  MooseFS is a distributed file system designed for high reliability, scalability, and performance, often used in environments requiring large-scale storage solutions.
 
 
 Puppet:
