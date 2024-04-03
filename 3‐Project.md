@@ -80,10 +80,6 @@ These build instructions should be integrated into your tech-journal and should 
 
 ### [Notes created for the project](https://docs.google.com/document/d/1YHRQ57ltE4w2cIxBoh0IoCTjGG6ItWMg9dDcs4W9fFg/edit)
 
-# Group Repo for Final Project:
-
-### [Link Here](https://github.com/JNicholls2026/SYS-265-PLEX-Media-Server-with-MooseFS/wiki)
-
 # Gameplan:
 
 ### Using OpenAFS and Puppet 
