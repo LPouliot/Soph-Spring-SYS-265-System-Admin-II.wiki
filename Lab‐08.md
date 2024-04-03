@@ -291,6 +291,10 @@ Right-click new namespace > New Folder
 ### Back on **WKS01**, you should be able to access the test file three ways: DFS1’s share, DFS2’s share, and via the new SYS265 DFS share:
 
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0ce07737-060c-4ff0-802b-c294b04881bd)
+
+### Create dfs-share1.txt on \\your name.local\dfs share\SYS265
+
 
 
 
