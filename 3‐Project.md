@@ -83,15 +83,9 @@ These build instructions should be integrated into your tech-journal and should 
 ### [Notes created for the project](https://docs.google.com/document/d/1YHRQ57ltE4w2cIxBoh0IoCTjGG6ItWMg9dDcs4W9fFg/edit)
 
 
-## Using MooseFS and Plex Media Player
-
-MooseFS
-
-*  MooseFS is a distributed file system designed for high reliability, scalability, and performance, often used in environments requiring large-scale storage solutions.
+## Reflection
 
 
-Plex Media Server
-* Plex is a destination to stream TV shows, movies, and sports. Find great movies to watch and stream all media libraries on every device.
 
 
 
