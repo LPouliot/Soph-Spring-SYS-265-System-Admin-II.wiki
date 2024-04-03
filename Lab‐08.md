@@ -294,11 +294,14 @@ Right-click new namespace > New Folder
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0ce07737-060c-4ff0-802b-c294b04881bd)
 
 ### Create dfs-share1.txt on \\your name.local\dfs share\SYS265
-
+* Done in the deliverable 
 
 ***
 
 ## `Deliverable 3. Screenshot of WKS01 showing creation and access to dfs-share1.txt using three shared paths: DFS1’s share, DFS2’s share, and via the new DFS share.`
+* Name of share - \\lily.local\dfsshare\sys265
+* Name of directory 1 - `\\dfs01-lily.lily.local\dfs1`
+* Name of directory 2 - `\\dfs02-lily.lily.local\dfs2`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/bb84e676-6e9a-4538-aad8-467f7773adf9)
 
@@ -315,6 +318,12 @@ Right-click new namespace > New Folder
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a1aa3f30-ec38-4253-bddc-575de33143ca)
 
+***
+
+## `Deliverable 4. Screenshot showing DFS1 down while DFS2’s share and the DFS share available.` 
+* Name of share - \\lily.local\dfsshare\sys265
+* Name of directory 1 - `\\dfs01-lily.lily.local\dfs1`
+* Name of directory 2 - `\\dfs02-lily.lily.local\dfs2`
 
 
 
