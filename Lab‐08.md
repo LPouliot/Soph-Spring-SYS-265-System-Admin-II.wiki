@@ -228,6 +228,9 @@ In edit settings
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ee5a1229-8ff3-4d67-af54-9d69690a385c)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0773b489-fe8f-43ec-9a63-d72759ab9c13)
+
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/29c077a7-d845-4928-8569-0417ee747aa2)
 
 
