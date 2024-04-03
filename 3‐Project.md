@@ -89,11 +89,9 @@ MooseFS
 *  MooseFS is a distributed file system designed for high reliability, scalability, and performance, often used in environments requiring large-scale storage solutions.
 
 
-Puppet:
+Plex Media Server
+* Plex is your destination to stream TV shows, movies, and sports. Find great movies to watch and stream all your personal media libraries on every device.
 
-* Puppet is a configuration management tool that allows users to automate the deployment, configuration, and management of systems and applications.
-
-***
 
 ## Networking 
 
