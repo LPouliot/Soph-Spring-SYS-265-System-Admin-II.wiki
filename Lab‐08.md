@@ -305,7 +305,17 @@ Right-click new namespace > New Folder
 
 *** 
 
-## Time to Break Things
+## `Time to Break Things`
+
+### Disable the network adapter in DFS1. Then on WKS01, attempt to access the same 3 shares through file explorer or powershell:
+* In DFS Management > \\lily.local share > SYS265 > \\dfs01-lily.lily.local 
+* Click on it and select disable 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/67196559-d481-45cf-bc3a-2dae5b033e29)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a1aa3f30-ec38-4253-bddc-575de33143ca)
+
+
 
 
 
