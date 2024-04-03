@@ -90,10 +90,9 @@ MooseFS
 
 
 Plex Media Server
-* Plex is your destination to stream TV shows, movies, and sports. Find great movies to watch and stream all your personal media libraries on every device.
+* Plex is a destination to stream TV shows, movies, and sports. Find great movies to watch and stream all media libraries on every device.
 
 
-## Networking 
 
 
 
