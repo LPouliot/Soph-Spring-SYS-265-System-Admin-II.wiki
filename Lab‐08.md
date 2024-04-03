@@ -243,17 +243,57 @@ In edit settings
 
 ### Create a new folder in your DFS Namespace called “SYS265”, and add Folder Targets from DFS1 and DFS2.
 
-Right-click new namespace > New Folder > used the named dfs folder \\MGMT01-LILY\dfs1 
-* Only \\MGMT01-LILY\dfs1 as trying to add dfs2 gives an error
+Right-click new namespace > New Folder 
+* Name of directory 1 - `\\dfs01-lily.lily.local\dfs1`
+* Name of directory 2 - `\\dfs02-lily.lily.local\dfs2`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5c9eb473-3eb8-40e4-877d-f216969187cf)
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/607f23da-b7d3-48bc-b5a4-329ec1980c02)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ca0a9de0-3d80-4c38-9f79-2aed757eff40)
 
 
 ### Yes, you will want to create a replication group to sync the folder targets. 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/ab998b41-4132-4570-8b6b-1c07f88139c1)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/5a05b918-d1bc-4c09-b494-c4995fbccf5f)
+
+
+### Which then prompts to create a Replicate Folder for DFS Replication:
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/43b90bbf-82e8-42f3-aa19-c718acb4820d)
+
+### Make certain to add both DFS1 & DFS2 to the DFS Replication Group:
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/0bc430c5-b757-4eb5-8000-0a5097f38d24)
+
+### DFS01 is Primary Member
+
+### Please read the part re: primary member. Now, read it again and then write that down on your arm for good luck.
+* DFS01-LILY
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/e6a2c11a-20bc-4c41-a3f1-8b8195f5ff19)
+
+### Full Mesh with default settings to connect all DFS parties involved.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/188f1917-3284-4e59-b547-db7770526362)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8d58a461-63b7-4f9f-acd4-c793dfd195f4)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/d31e45df-19f5-4dd3-a1f0-dcc8072c20a1)
+
+
+### All things in life should be green with checkmarks:
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/c715008f-a8e9-480a-be45-8874aab2c53e)
+
+
+### Back on **WKS01**, you should be able to access the test file three ways: DFS1’s share, DFS2’s share, and via the new SYS265 DFS share:
+
+
+
+
+
 
 
 
