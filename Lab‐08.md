@@ -314,9 +314,7 @@ Right-click new namespace > New Folder
 * In Server Manager > All servers > right click DFS01-Lily for Computer Management > Shares
 * Click on dfs1 and stop sharing
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/67196559-d481-45cf-bc3a-2dae5b033e29)
-
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/a1aa3f30-ec38-4253-bddc-575de33143ca)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/8ba291b3-94a8-4c30-aa29-fe408c8495a9)
 
 ***
 
@@ -324,6 +322,17 @@ Right-click new namespace > New Folder
 * Name of share - \\lily.local\dfsshare\sys265
 * Name of directory 1 - `\\dfs01-lily.lily.local\dfs1`
 * Name of directory 2 - `\\dfs02-lily.lily.local\dfs2`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/4c1dc2ab-e10d-48fa-8329-7eaa2a091323)
+
+***
+
+## `Deliverable 5.`  
+
+### A) Explain briefly why DFS1’s local share is down and DFS2’s share & the DFS share are online? 
+
+### B) Also briefly explain why when the dfs share is initially assessed that only one of your test files appears?   
+
 
 
 
