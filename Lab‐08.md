@@ -330,9 +330,13 @@ Right-click new namespace > New Folder
 ## `Deliverable 5.`  
 
 ### A) Explain briefly why DFS1’s local share is down and DFS2’s share & the DFS share are online? 
+* When looking at my DFS share, deleting one of the independent folder targets (DFS1) isn't going to delete the namespace itself. When it comes to DFS, it works against fault tolerance, which is when I accidentally delete one of the folder targets, that's why my DFS2 is still reachable. Namespace resolution is also helpful as it directs a user to an available folder target. If one is down, then there is another folder users can be directed to. 
+* [Fault Tolerance](https://www.fortinet.com/resources/cyberglossary/fault-tolerance)
+* [Namespace Resolution](https://www.techtarget.com/searchnetworking/tip/The-role-of-name-resolution-in-networking)
 
 ### B) Also briefly explain why when the dfs share is initially assessed that only one of your test files appears?   
-
+* There are a few reasons why only one test file could appear. For the example done in this lab, I manually deleted the dfs1 share and showed that DFS could no longer display the files inside. A different example could be focused on the cache, where the DFS may have stored information about shared files and structures but is not up to date with any changes, which can lead to inconsistencies. Another example could be permissions, as my lily.pouliot-adm user could have not had permission to access certain shared files or the share was not configured properly and did not allow permission with users that need to access the folders. 
+* [Server-Side Caching vs. Client-Side Caching](https://edgemesh.com/blog/difference-between-server-side-caching-and-client-side-caching-and-which-is-good-for-your-website)
 
 
 
