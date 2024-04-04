@@ -339,6 +339,15 @@ Right-click new namespace > New Folder
 * [Server-Side Caching vs. Client-Side Caching](https://edgemesh.com/blog/difference-between-server-side-caching-and-client-side-caching-and-which-is-good-for-your-website)
 
 
+***
+
+## `Conduct the following tests.`
+
+### With DFS1 still down, add a file to \\dfs2\dfs2 called dfs2-test2.txt
+
+### Re-run the ls test above on both \\dfs2\dfs2 and on \\yourname.local\dfsshare\sys265
+
+### Reconnect DFS1 and do the ls test on \\dfs1\dfs1
 
 
 
