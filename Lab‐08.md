@@ -348,6 +348,13 @@ Right-click new namespace > New Folder
 ### Re-run the ls test above on both \\dfs2\dfs2 and on \\yourname.local\dfsshare\sys265
 
 ### Reconnect DFS1 and do the ls test on \\dfs1\dfs1
+* Hang out for a bit before running the ls test 
+
+***
+
+## `Deliverable 6.  Provide a screenshot that illustrates this test`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/assets/113251856/639ab800-7e94-4161-b83a-c846ad4001d3)
 
 
 
