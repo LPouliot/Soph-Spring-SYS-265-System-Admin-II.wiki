@@ -78,7 +78,9 @@ These build instructions should be integrated into your tech-journal and should 
 
 # Documents
 
-### [Group Project Offical Repository](https://github.com/JNicholls2026/SYS-265-Puppet-Automation-with-OpenAFS/wiki)
+### Forked the Repo and added it to my own Repositories 
+
+### [Group Project Offical Repository (Just in case)](https://github.com/JNicholls2026/SYS-265-Puppet-Automation-with-OpenAFS/wiki)
 
 ### [Notes created for the project](https://docs.google.com/document/d/1YHRQ57ltE4w2cIxBoh0IoCTjGG6ItWMg9dDcs4W9fFg/edit)
 
