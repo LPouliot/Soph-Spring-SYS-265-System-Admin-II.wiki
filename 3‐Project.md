@@ -74,7 +74,7 @@ These build instructions should be integrated into your tech-journal and should 
 
 # Group:
 
-### Savannah Ciak and James Nihcolls
+### Savannah Ciak and James Nicholls
 
 # Documents
 
