@@ -40,6 +40,7 @@
 * pass - Ch@mpl@1n!22
 
 ### The resource I used here was Miranda Pagarelski's Github If I was unsure what to do. It can be found [here](https://github.com/mirpag/Tech_Journal/wiki/Docker#configure-static-ip-address)
+* For Firewall ports in Ubuntu, a resource can be found [here](https://ubuntu.com/server/docs/firewalls)
 
 ### Change your directory to /etc/netplan
 
