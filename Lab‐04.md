@@ -434,8 +434,6 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7797e03b-8730-4d78-ac64-39d831acdce2)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/977a30d6-5d9f-499c-8391-a1f8b36f0693)
-
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/3f020690-395a-4ad2-a12d-37b31882b129)
 
 
