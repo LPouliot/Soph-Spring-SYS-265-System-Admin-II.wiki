@@ -175,7 +175,6 @@ Right-click on “This PC” when typing it into the search bar, Click “Proper
 ### `Set up a new local administrator account, which you will use for the rest of the term.`
 * Add a new local user and don’t forget those password reminders
 * `NEW USER - Lily-Admin`
-* `NEW PASS - Lily`
 * Password Never Expires
 * Hit create
 
@@ -201,7 +200,7 @@ Right-click on “This PC” when typing it into the search bar, Click “Proper
 
 ### `Logout and Login again`
 * User - Lily-Admin
-* Pass - Lily
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/e16484fb-3982-4fdd-a29e-af4245bdb56d)
 
@@ -244,7 +243,6 @@ Follow the FW wizard and make the following changes:
 * Primary DNS Server  -  `8.8.8.8`
 * Uncheck block RFC1918 Private Networks (Step 4)
 * If you change the password, take steps to remember it
-* ADMIN PASS - `Lily`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/5c760e3a-7872-43f2-83c4-16d9d6d31278)
 
@@ -270,7 +268,7 @@ Your Windows 10 system, WKS01, should be able to ping your LAN's default gateway
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/13dc962f-c10d-4b60-94de-93140855dfd9)
 
 `Change and record the new administrator password for the Server Core machine. Using sconfig, configure the following:`
-* NEW PASS - `Gu!nea(ove22`
+
 
 Network Settings
 * IP:  `10.0.5.5`
@@ -326,7 +324,7 @@ On AD01, invoke Powershell and use the CLI to install Active Directory and creat
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/991ed420-b7fe-427c-9fff-1b63b6a50dd6)
 
 Install the Forest with the following command:
-* PASS - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/76a0a39e-a6fe-4db5-a6cb-ad7428f178a5)
 
@@ -358,7 +356,7 @@ It should be configured with Network Adapter 1 on SYS265-LAN-your.name just like
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/51ff461f-3949-451c-9f2c-3216878787e7)
 
 If you are asked for an activation key, skip that option.
-* PASSWORD - `Gu!nea(ove22`
+
 
 Things to do:
 * Using sconfig from command prompt, make updates manual
@@ -409,7 +407,7 @@ After changing the server name, reboot the server and then join your Active Dire
 
 Steps taken to fix this since it was not working (not letting me into the domain)
 * THIS IS THE USER THAT I AM TRYING TO GET INTO
-* PASSWORD - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/305ef108-daa8-4078-b328-991ff6f2d325)
 
@@ -421,7 +419,7 @@ Steps taken to fix this since it was not working (not letting me into the domain
 
 **logged out and got into my other account through mgmt01-lily:**
 * USER - `lily\administrator`
-* PASS - `Gu!nea(ove22`
+
 
 ### `On MGMT01, figure out how to Install the following Features on mgmt01:`
 
@@ -479,7 +477,7 @@ Add your -adm account to the Domain Admins group
 
 Creating the lily.pouliot normal user 
 * Full Login - `lily.pouliot@lily.local`
-* PASS - `Gu!nea(ove22`
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/7a465f9c-e95f-48b0-87a5-dc7bd9c62e76)
 
@@ -488,7 +486,7 @@ Creating the lily.pouliot normal user
 Creating the lily.pouliot-adm domain adamin user 
 * then adding the -adm account to the Domain Admins group
 * Full Login - `lily.pouliot-adm@lily.local`
-* PASS - `Gu!nea(ove22`
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/b86317ac-cead-403a-9e39-bbfef70e1eca)
 
@@ -572,7 +570,7 @@ The result! Refresh if needed!
 
 **On MGMT01, logout and then re-login as your lily.pouliot-adm@lily.local account.**
 * This is just a test to see if it works
-* PASS - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/6d57463d-9073-44fa-8cff-c600e2b87403)
 
@@ -604,7 +602,7 @@ Go ahead and join wks01 to the domain as your Named Domain user.
 ### I kept getting an error that it wouldn't let me join
 * I then went to Ethernet0 > Properties > IPV4 Version 4 (TCP/IP) Properties
 * Changed the DNS server to 10.0.5.5
-* PASS - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/9a462dd5-9f91-4197-982c-db1edfc1d64e)
 
