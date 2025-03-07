@@ -46,13 +46,13 @@ ADDING TO LAN
 
 **Changing the password for the account that is currently there**
 * User - root
-* Pass - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/8ba4b812-4736-4d52-a60d-2b10e6c47e79)
 
 **Adding a User**
 * User - lily
-* Pass - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7bc3e62-9777-4231-8597-4d65d2869f97)
 
@@ -90,7 +90,7 @@ Figure out how to `enable` SNMP services on pfSense.  Fill out the SNMP Daemon s
 
 **NEW PASS**
 * User - Admin
-* Pass - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/4f7821b9-c9a6-43a5-a588-ec9a479dfef3)
 
@@ -148,7 +148,7 @@ You should have a newly provisioned CentOS7 Linux server called nmon01
 
 **Adding a User**
 * User - lily
-* Pass - Gu!nea(ove22
+
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SYS-265-03-System-Admin-2/assets/113251856/a7bc3e62-9777-4231-8597-4d65d2869f97)
 
